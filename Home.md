@@ -2,4 +2,4 @@ MRtrix provides a set of tools to perform diffusion-weighted MRI white matter tr
 
 For further information, please see the following pages:
 
-[License information](license)
+[Acknowledgements and license](license)
