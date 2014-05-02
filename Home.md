@@ -8,7 +8,7 @@ For further information, please see the following pages:
 
 A support forum will soon be created for general discussion and user questions. The information on where this is hosted will be updated as soon as it is live.
 
-For development issues and bug reports, please use MRtrix3's issue tracking page.
+For development issues and bug reports, please use [MRtrix3's issue tracking page](https://github.com/jdtournier/mrtrix3/issues).
 
 ### Supported platforms
 
