@@ -46,6 +46,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 ### Build MRtrix3:
 
 1. Set up the required environment variables. From the same Git Bash terminal, type (or copy/paste) the following:
+
         cd ..
         export QTDIR=$(pwd)/Qt-5.2.0-x86_64
         export GSLDIR=$(pwd)/gsl-1.15
