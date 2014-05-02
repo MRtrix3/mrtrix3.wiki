@@ -22,11 +22,7 @@ If you wish to include results generated using the MRtrix package in a publicati
 
 > Fibre-tracking was performed using the MRtrix package (J-D Tournier, Brain Research Institute, Melbourne, Australia, [http://www.brain.org.au/software/](http://www.brain.org.au/software/)) (Tournier et al. 2012)
 
-Other relevant references include:
-
-* Tournier et al. 2004 for the general concept of spherical deconvolution.
-* Tournier et al. 2007 for the particular implementation of constrained spherical deconvolution (as included in MRtrix and performed using csdeconv).
-* Calamante et al. 2010 for track density imaging (TDI).
+Any other relevant references will be listed on the specific application's page.
 
 ### Warranty
 
