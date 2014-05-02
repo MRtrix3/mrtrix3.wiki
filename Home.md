@@ -10,6 +10,11 @@ A support forum will soon be created for general discussion and user questions. 
 
 For development issues and bug reports, please use [MRtrix3's issue tracking page](https://github.com/jdtournier/mrtrix3/issues).
 
+
+### Development
+
+For those interested in using MRtrix3 as a base to develop their own applications, please consult the [Doxygen-generated developer documentation](http://jdtournier.github.io/mrtrix3-dev-doc/).
+
 ### Supported platforms
 
 MRtrix should compile and run on any Unix-like system, provided the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system.
