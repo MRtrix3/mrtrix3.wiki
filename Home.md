@@ -25,7 +25,7 @@ MRtrix should compile and run on any Unix-like system, provided the GNU Scientif
 
 If you wish to include results generated using the MRtrix package in a publication, please include a line such as the following to acknowledge this work:
 
-> Fibre-tracking was performed using the MRtrix package (J-D Tournier, Brain Research Institute, Melbourne, Australia, [http://www.brain.org.au/software/](https://github.com/jdtournier/mrtrix3)) (Tournier et al. 2012)
+> Fibre-tracking was performed using the MRtrix package (J-D Tournier, Brain Research Institute, Melbourne, Australia, https://github.com/jdtournier/mrtrix3) (Tournier et al. 2012)
 
 Any other relevant references will be listed on the specific application's page.
 
