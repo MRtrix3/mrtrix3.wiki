@@ -15,10 +15,14 @@ For development issues and bug reports, please use [MRtrix3's issue tracking pag
 
 For those interested in using MRtrix3 as a base to develop their own applications, please consult the [Doxygen-generated developer documentation](http://jdtournier.github.io/mrtrix3-dev-doc/).
 
-### Supported platforms
+### Supported platforms & Installation
 
-MRtrix should compile and run on any Unix-like system, provided the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system.
+MRtrix should compile and run on any Unix-like system, provided the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system. 
 
+For installation instructions, please refer to the corresponding platform's instructions:
+- [GNU/Linux](Installing\ on\ Linux)
+- [MS Windows](Installing\ on\ Windows)
+- [MacOS X](Installing\ on\ MacOSX)
 
 
 ### Acknowledging this work
