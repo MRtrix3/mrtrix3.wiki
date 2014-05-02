@@ -29,7 +29,7 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
         git clone https://github.com/jdtournier/mrtrix3.git
 
-or if you have set up your SSH keys (for collaborators):
+    or if you have set up your SSH keys (for collaborators):
 
         git clone git@github.com:jdtournier/mrtrix3.git
 
