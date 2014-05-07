@@ -1,6 +1,6 @@
 This page describes the recommended processing steps for taking advantage of the Anatomically-Constrained Tractography (ACT) framework, the image format used, and the commands available for manipulating these data.   There are also instructions for anyone looking to make use of alternative tissue segmentation approaches.
 
-### Literature
+### References
 
 For full details on ACT, please refer to the following journal article:
 
