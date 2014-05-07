@@ -6,6 +6,7 @@ For further information, please see the following pages:
 
 ### Common tasks
 
+* [Basic DWI processing](Tutorial-DWI-processing)
 * [Anatomically Constrained Tractography (ACT)](Anatomically-Constrained-Tractography-(ACT))
 * [SIFT: Spherical-deconvolution informed filtering of tractograms](SIFT)
 * [Structural connectome construction](Structural-connectome-construction)
