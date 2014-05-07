@@ -2,6 +2,14 @@ SIFT, or 'Spherical-deconvolution Informed Filtering of Tractograms', is a novel
 
 The actual usage of SIFT can be found in the help page of the `tcksift` command. In this page I'll outline some issues that are worth thinking about if you are looking to apply this method. 
 
+### References
+
+For full details on SIFT, please refer to the following journal article:
+
+> [Smith, R. E., Tournier, J.-D. J.-D. J.-D. J.-D., Calamante, F., & Connelly, A. (2013). SIFT: Spherical-deconvolution informed filtering of tractograms. NeuroImage, 67, 298–312. doi:10.1016/j.neuroimage.2012.11.049](http://www.ncbi.nlm.nih.gov/pubmed/23238430)
+
+If you use SIFT in your research, please cite the article above in your manuscripts.
+
 ## DWI bias field correction
 
 DWI volumes often have a non-negligible _B1_ bias field, mostly due to high-density receiver coils. If left uncorrected, SIFT will incorrectly interpret this as a spatially-varying fibre density. Therefore bias field correction is highly recommended. We generally estimate the bias field based on the mean _b=0_ image, and apply the estimated field to all DWI volumes. Unfortunately our internal script for handling this step is dependent on ITK, so we haven't included it in MRtrix. If anybody would like to code up a bias field correction binary for MRtrix you're more than welcome to  :-P.
