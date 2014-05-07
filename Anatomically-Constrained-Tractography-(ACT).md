@@ -6,7 +6,7 @@ For full details on ACT, please refer to the following journal article:
 
 > [Smith, R. E., Tournier, J.-D., Calamante, F., & Connelly, A. (2012). Anatomically-constrained tractography: Improved diffusion MRI streamlines tractography through effective use of anatomical information. NeuroImage, 62(3), 1924–1938. doi:10.1016/j.neuroimage.2012.06.005](http://www.ncbi.nlm.nih.gov/pubmed/22705374)
 
-If you use ACT in your research, please reference the above article.
+If you use ACT in your research, please cite the article above.
 
 
 ## Pre-processing steps
