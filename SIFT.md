@@ -6,7 +6,7 @@ The actual usage of SIFT can be found in the help page of the `tcksift` command.
 
 For full details on SIFT, please refer to the following journal article:
 
-> [Smith, R. E., Tournier, J.-D. J.-D. J.-D. J.-D., Calamante, F., & Connelly, A. (2013). SIFT: Spherical-deconvolution informed filtering of tractograms. NeuroImage, 67, 298–312. doi:10.1016/j.neuroimage.2012.11.049](http://www.ncbi.nlm.nih.gov/pubmed/23238430)
+> [Smith, R. E., Tournier, J.-D., Calamante, F., & Connelly, A. (2013). SIFT: Spherical-deconvolution informed filtering of tractograms. NeuroImage, 67, 298–312. doi:10.1016/j.neuroimage.2012.11.049](http://www.ncbi.nlm.nih.gov/pubmed/23238430)
 
 If you use SIFT in your research, please cite the article above in your manuscripts.
 
