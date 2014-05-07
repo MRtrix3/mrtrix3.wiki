@@ -42,14 +42,14 @@ Also: Beware of running this command on systems with distributed network file st
 
 If you can't perform DWI susceptibility distortion correction, it severely limits how accurately you can estimate the structural connectome. If this is the case for you, below is a few points that are worth considering.
 
-* **Non-linear registration**
+### Non-linear registration
 
 Rather than actually correcting the DWI geometric distortions, some people try to do a non-linear registration between DWI and T1 images. In general I'm against this: the registration is fairly ill-posed due to the differing contrasts, and an off-the-shelf non-linear registration will have too many degrees of freedom. Pursue at your own risk.
 
-* **Grey matter parcellation**
+### Grey matter parcellation
 
 With good spatial alignment, parcellations that highlight only the cortial ribbon (e.g. FreeSurfer) are highly accurate and effective, and the assignment of streamlines to those parcellations will also be robust if ACT is used. But without these, residual registration errors may have a large influence, and assigning streamlines to parcellations only as thick as the cortex may also be erroneous (streamlines may terminate prior to the parcel, or travel through and extend well beyond it). A parcellation with large-volume nodes that is based on atlas registration (e.g. AAL) is likely more appropriate in this case.
 
-* **Assignment of streamlines to parcellation nodes**
+### Assignment of streamlines to parcellation nodes
 
 Without ACT, streamlines will terminate pretty much anywhere within the DWI brain mask. Not only this, but they may traverse multiple parcellation nodes, turn around within a node and traverse elsewhere, terminate just prior to entering a node, all sorts of weirdness. I have provided a few assignment mechanisms that you can experiment with - run `tck2connectome -help` to see the list and parameters for each. Alternatively if anyone has a better idea for how this could potentially be done, I'd love to hear it.
