@@ -11,6 +11,16 @@ For further information, please see the following pages:
 * [SIFT: Spherical-deconvolution informed filtering of tractograms](SIFT)
 * [Structural connectome construction](Structural-connectome-construction)
 
+### Supported platforms & Installation
+
+MRtrix should compile and run on any Unix-like system, provided the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system. 
+
+For installation instructions, please refer to the corresponding platform's instructions:
+- [GNU/Linux](Installing\ on\ Linux)
+- [MS Windows](Installing\ on\ Windows)
+- [MacOS X](Installing\ on\ MacOSX)
+
+
 ### Support
 
 A support forum will soon be created for general discussion and user questions. The information on where this is hosted will be updated as soon as it is live.
@@ -22,14 +32,6 @@ For development issues and bug reports, please use [MRtrix3's issue tracking pag
 
 For those interested in using MRtrix3 as a base to develop their own applications, please consult the [Doxygen-generated developer documentation](http://jdtournier.github.io/mrtrix3-dev-doc/).
 
-### Supported platforms & Installation
-
-MRtrix should compile and run on any Unix-like system, provided the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system. 
-
-For installation instructions, please refer to the corresponding platform's instructions:
-- [GNU/Linux](Installing\ on\ Linux)
-- [MS Windows](Installing\ on\ Windows)
-- [MacOS X](Installing\ on\ MacOSX)
 
 
 ### Acknowledging this work
