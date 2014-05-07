@@ -6,9 +6,9 @@ This page describes the recommended processing steps for taking advantage of the
 
 For the anatomical information to be incorporated accurately during the tractography reconstruction process, any geometric distortions present in the diffusion images must be corrected. The FSL 5.0 commands `topup` and `eddy` are effective in performing this correction based on a reversed phase-encode acquisition, though their interfaces can be difficult to figure out. Our current strategy is to acquire a pair of _b=0_ images, the first with phase encode A>>P and the second P>>A, followed by the DWI acquisition with phase encode A>>P; the provided script `revpe_distcorr` interfaces with FSL to perform the distortion correction in this particular case. For alternative acquisitions, appropriate modification of the `revpe_distcorr` script may be an effective way to handle this processing step.
 
-- Image registration
+### Image registration
 
-    My personal preference is to register the T1-contrast anatomical image to the diffusion image series before any further processing of the T1 image is performed. By registering the T1 image to the diffusion series rather than the other way around, reorientation of the diffusion gradient table is not necessary; and by doing this registration before subsequent T1 processing, any subsequent images derived from the T1 are inherently aligned with the diffusion image series. This registration should be rigid-body only; if the DWI distortion correction is effective, a higher-order registration is likely to only introduce errors.
+My personal preference is to register the T1-contrast anatomical image to the diffusion image series before any further processing of the T1 image is performed. By registering the T1 image to the diffusion series rather than the other way around, reorientation of the diffusion gradient table is not necessary; and by doing this registration before subsequent T1 processing, any subsequent images derived from the T1 are inherently aligned with the diffusion image series. This registration should be rigid-body only; if the DWI distortion correction is effective, a higher-order registration is likely to only introduce errors.
 
 ### DWI pre-processing
 
