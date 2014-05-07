@@ -21,11 +21,13 @@ Once the necessary pre-processing steps are completed, using ACT is simple: just
 ## The 5TT format
 
 When the ACT framework is invoked, it expects the tissue information to be provided in a particular format; this is referred to as the 'five-tissue-type (5TT)' format. This is a 4D, 32-bit floating-point image, where the dimension of the fourth axis is 5. These five volumes correspond to the different tissue types; in all brain voxels, the sum of these three volumes should be 1.0, and outside the brain it should be zero. The tissue type volumes must appear in the following order for the anatomical priors to be applied correctly during tractography:
+
 0. Cortical grey matter
 1. Sub-cortical grey matter
 2. White matter
 3. CSF
 4. Pathological tissue
+
 The first four of these are described in the ACT NeuroImage paper. The fifth can be optionally used to manually delineate regions of the brain where the architecture of the tissue present is unclear, and therefore the type of anatomical priors to be applied are also unknown. For any streamline entering such a region, _no anatomical priors are applied_ until the streamline either exists that region, or stops due to some other streamlines termination criterion.
 
 The following binaries are provided for working with the 5TT format:
