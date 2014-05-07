@@ -18,7 +18,7 @@ In previous versions of MRtrix a heuristic was used to derive this mask; a dedic
 
 Note that if you are working with ex-vivo data, this command will likely not give the desired results.
 
-- **Response function estimation**
+### Response function estimation
 
 To perform spherical deconvolution, the DWI signal emanating from a single coherently-oriented fibre bundle must be estimated. Again, in previous versions of MRtrix this was achieved using a heuristic, whereas now a dedicated command is provided:
 
