@@ -30,7 +30,7 @@ A factor in structural connectome production commonly overlooked or not reported
 
 ## SIFT and the structural connectome
 
-If you are generating structural connectomes, you should be using [SIFT](https://github.com/jdtournier/mrtrix3/wiki/SIFT). End of discussion.
+If you are generating structural connectomes, you should be using [SIFT](https://github.com/jdtournier/mrtrix3/wiki/SIFT). Please refer to the relevant page for details.
 
 ## Extracting pathways of interest from a connectome
 
