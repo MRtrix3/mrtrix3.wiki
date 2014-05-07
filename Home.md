@@ -21,6 +21,11 @@ For installation instructions, please refer to the corresponding platform's inst
 - [MacOS X](Installing\ on\ MacOSX)
 
 
+### Important considerations
+
+* [SH basis is now orthonormal](Orthonormal-SH-basis)
+* [new terminology: dixels & fixels](There's-a-Dixel-in-my-Fixel%3F!%3F!%3F!)
+
 ### Support
 
 A support forum will soon be created for general discussion and user questions. The information on where this is hosted will be updated as soon as it is live.
