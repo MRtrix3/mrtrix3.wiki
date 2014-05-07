@@ -10,6 +10,10 @@ For the anatomical information to be incorporated accurately during the tractogr
 
 My personal preference is to register the T1-contrast anatomical image to the diffusion image series before any further processing of the T1 image is performed. By registering the T1 image to the diffusion series rather than the other way around, reorientation of the diffusion gradient table is not necessary; and by doing this registration before subsequent T1 processing, any subsequent images derived from the T1 are inherently aligned with the diffusion image series. This registration should be rigid-body only; if the DWI distortion correction is effective, a higher-order registration is likely to only introduce errors.
 
+- DWI pre-processing
+
+Because the anatomical image is used to limit the spatial extent of streamlines propagation rather than a binary mask derived from the diffusion image series, I highly recommend dilating the DWI brain mask prior to computing FODs; this is to make sure that any errors in derivation of the DWI mask do not leave gaps in the FOD data within the brain white matter, and therefore result in erroneous streamlines termination.
+
 - Tissue segmentation
 
 So far I have had success with using FSL tools to also perform the anatomical image segmentation; FAST is not perfect, but in most cases it's good enough, and most alternative software I tried provided binary mask images only, which is not ideal. The `act_anat_prepare_fsl` script interfaces with FSL to generate the necessary image data from the raw T1 image, using BET, FAST and FIRST. Note that this script automatically crops the inferior quarter of the image, as this was necessary with our T1 data for BET to operate correctly; if your anatomical images do not extent this far inferior, you may need to modify the script. See the '5TT format' section below for more details if you wish to use other segmentation software.
