@@ -11,6 +11,11 @@ For further information, please see the following pages:
 * [SIFT: Spherical-deconvolution informed filtering of tractograms](SIFT)
 * [Structural connectome construction](Structural-connectome-construction)
 
+### Important considerations
+
+* [SH basis is now orthonormal](Orthonormal-SH-basis)
+* [new terminology: dixels & fixels](There's-a-Dixel-in-my-Fixel%3F!%3F!%3F!)
+
 ### Supported platforms & Installation
 
 MRtrix should compile and run on any Unix-like system, provided the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system. 
@@ -20,11 +25,6 @@ For installation instructions, please refer to the corresponding platform's inst
 - [MS Windows](Installing\ on\ Windows)
 - [MacOS X](Installing\ on\ MacOSX)
 
-
-### Important considerations
-
-* [SH basis is now orthonormal](Orthonormal-SH-basis)
-* [new terminology: dixels & fixels](There's-a-Dixel-in-my-Fixel%3F!%3F!%3F!)
 
 ### Support
 
