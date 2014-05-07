@@ -2,7 +2,7 @@ This tutorial will hopefully provide enough information for a novice user to get
 
 For all MRtrix commands, additional information on the command usage and available command-line options can be found by invoking the command with the `-help` option.
 
-- **DWI geometric distortion correction**
+### DWI geometric distortion correction
 
 If the user has access to reversed phase-encode spin-echo image data, this can be used to correct the susceptibility-induced geometric distortions present in the diffusion images, as well as any eddy current-induced distortions and inter-volume subject motion. Procedures for this correct are not yet implemented in MRtrix, though we do provide a script for interfacing with the relevant tools:
 
@@ -10,7 +10,7 @@ If the user has access to reversed phase-encode spin-echo image data, this can b
 
 (see the header of the `scripts/revpe_distcorr` file for more details)
 
-- **DWI brain mask estimation**
+### DWI brain mask estimation
 
 In previous versions of MRtrix a heuristic was used to derive this mask; a dedicated command is now provided:
 
@@ -24,19 +24,19 @@ To perform spherical deconvolution, the DWI signal emanating from a single coher
 
 `dwi2response <Input DWI> <Output response text file> -mask <Input DWI mask>`
 
-- **Fibre Orientation Distribution estimation**
+### Fibre Orientation Distribution estimation
 
 This command performs Constrained Spherical Deconvolution (CSD) based on the response function estimated previously.
 
 `dwi2fod <Input DWI> <Input response text file> <Output FOD image> -mask <Input DWI mask>`
 
-- **Whole-brain streamlines tractography**
+### Whole-brain streamlines tractography
 
 For the sake of this tutorial, we will perform whole-brain streamlines tractography, using default reconstruction parameters.
 
 `tckgen <Input FOD image> <Output track file> -seed_image <Input DWI mask> -mask <Input DWI mask> -number <Number of tracks>`
 
-- **Track Density Imaging (TDI)**
+### Track Density Imaging (TDI)
 
 TDI can be useful for visualising the results of tractography, particularly when a very large number of streamlines is generated.
 
