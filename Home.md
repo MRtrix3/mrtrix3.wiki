@@ -7,6 +7,7 @@ For further information, please see the following pages:
 ### Common tasks
 
 [Anatomically Constrained Tractography (ACT)](Anatomically-Constrained-Tractography-(ACT))
+[SIFT: Spherical-deconvolution informed filtering of tractograms](SIFT)
 
 ### Support
 
