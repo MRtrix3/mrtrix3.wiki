@@ -30,7 +30,7 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
 2. Make sure the Qt5 tools are in your PATH (and also the GSL ones if not in a standard location):
 
-        export PATH=/path/to/Qt5/5.2.0/clang/bin:$PATH
+        export PATH=/path/to/Qt5/5.2.0/clang_64/bin:$PATH
 
 3. Configure the MRtrix install:
 
