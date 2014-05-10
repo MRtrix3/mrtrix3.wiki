@@ -8,7 +8,7 @@ These instructions should allow you to set up MRtrix on MacOSX Mavericks.
 
 - Install the GNU Scientific Library - the simplest way is probably via [MacPorts](http://www.macports.org/), although [Homebrew](http://brew.sh/) is another possibility. Alternatively, you can [download the GSL source code and compile it yourself](http://www.brianomeara.info/tutorials/brownie/gsl), it's a fairly quick process. 
 
-- Download and install [Qt5.2](http://download.qt-project.org/official_releases/qt/5.2/5.2.0/qt-mac-opensource-5.2.0-clang-offline.dmg) or higher. You can choose to install it system-wide or just in your home folder, whichever suits - just remember where you installed it.
+- Download and install [Qt5.2.0](http://download.qt-project.org/official_releases/qt/5.2/5.2.0/qt-mac-opensource-5.2.0-clang-offline.dmg). We advise you to select this version, as we have experienced issues with the more recent 5.2.1 version. If you already have the newer version installed, you can try the workaround described in issue #38. You can choose to install it system-wide or just in your home folder, whichever suits - just remember where you installed it.
 
 
 ### Git setup
