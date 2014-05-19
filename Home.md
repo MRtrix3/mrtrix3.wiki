@@ -33,7 +33,7 @@ For development issues and bug reports, please use [MRtrix3's issue tracking pag
 
 ### Development
 
-For those interested in using MRtrix3 as a base to develop their own applications, please consult the [Doxygen-generated developer documentation](http://jdtournier.github.io/mrtrix3-dev-doc/).
+For those interested in contributing to MRtrix3, or just using it as a base to develop their own applications, please consult the [Doxygen-generated developer documentation](http://jdtournier.github.io/mrtrix3-dev-doc/).
 
 
 
