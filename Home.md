@@ -12,7 +12,7 @@ MRtrix provides a set of tools to perform diffusion-weighted MRI white matter tr
 ### Important considerations
 
 * [SH basis is now orthonormal](Orthonormal-SH-basis)
-* [New terminology: dixels & fixels](There's-a-Dixel-in-my-Fixel%3F!%3F!%3F!)
+* [New terminology: dixels & fixels](Dixels-and-Fixels)
 
 ### Supported platforms & Installation
 
