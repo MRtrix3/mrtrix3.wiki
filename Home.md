@@ -26,7 +26,7 @@ For installation instructions, please refer to the corresponding platform's inst
 
 ### Support
 
-Support and general discussion is hosted on the [MRtrix3 Google+ Community page](https://plus.google.com/u/0/communities/111072048088633408015). Please address all MRtrix3-related queries there. 
+Support and general discussion is hosted on the [MRtrix3 Google+ Community page](https://plus.google.com/u/0/communities/111072048088633408015). Please address all MRtrix3-related queries there. You will need to create a Google+ account if you don't already have one.
 
 Note that issues regarding the previous 0.2.X version of MRtrix should still be addressed to the current [NITRC-hosted mailing list](http://www.nitrc.org/mailman/listinfo/mrtrix-discussion).
 
