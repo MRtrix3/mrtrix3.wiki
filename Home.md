@@ -26,9 +26,11 @@ For installation instructions, please refer to the corresponding platform's inst
 
 ### Support
 
-A support forum will soon be created for general discussion and user questions. The information on where this is hosted will be updated as soon as it is live.
+Support and general discussion is hosted on the [MRtrix3 Google+ Community page](https://plus.google.com/u/0/communities/111072048088633408015). Please address all MRtrix3-related queries there. 
 
-For development issues and bug reports, please use [MRtrix3's issue tracking page](https://github.com/jdtournier/mrtrix3/issues).
+Note that issues regarding the previous 0.2.X version of MRtrix should still be addressed to the current [NITRC-hosted mailing list](http://www.nitrc.org/mailman/listinfo/mrtrix-discussion).
+
+For development issues and bug reports, please use [MRtrix3's issue tracking page](https://github.com/jdtournier/mrtrix3/issues) on GitHub.
 
 
 ### Development
