@@ -4,23 +4,9 @@ Included in this new version of MRtrix are some useful tools for generating stru
 
 Parcellations are typically provided as an integer image, where each integer corresponds to a particular node, and voxels where there is no parcellation node have a value of 0. However, for all of the parcellation schemes I've looked at thus far, the values used for the nodes do not increase monotonically from 1, but rather have some non-linear distribution; a text file (or 'lookup table') is then provided that links node indices to structure names. This is however undesirable for connectome construction; it would be preferable for the node indices to increase monotonically from 1, so that each integer value corresponds to a row/column position in the connectome matrix.
 
-This functionality is provided in the command `labelconfig`. It takes as its input a parcellation image that has been provided by some other software package, and re-configures the label indices; this is done so that the code that actually generates the connectome can be 'dumb and blind', i.e. the integer values at the streamline endpoints correspond to the row & column of the connectome matrix that should be incremented. In addition, this processing chain design provides flexibility in terms of both the source of the parcellation data, and the way in which the user wishes to customise the layout of their connectome. Let me explain further.
+This functionality is provided in the command `labelconfig`. It takes as its input a parcellation image that has been provided by some other software package, and re-configures the label indices; this is done so that the code that actually generates the connectome can be 'dumb and blind', i.e. the integer values at the streamline endpoints correspond to the row & column of the connectome matrix that should be incremented. In addition, this processing chain design provides flexibility in terms of both the source of the parcellation data, and the way in which the user wishes to customise the layout of their connectome.
 
-The command `labelconfig` takes as input the parcellation image, and the lookup table corresponding to the software from which the parcellation was obtained (using the appropriate `-lut_*` option). Based on these data, a structure name is then associated with both a node index, and a spatial image location & extent. A connectome 'configuration file' is also provided, which associates each structure name to the desired integer value. The `labelconfig` command uses this information to map the _existing_ integer value for each structure in the input image to the _desired_ index for that structure in the output image.
-
-This allows a number of operations to be performed:
-
-* Specify which nodes are to be used in generating the connectome, and which are to be omitted (simply by omitting the structure name from the configuration file).
-
-* Merge multiple nodes from the input file into a single node (simply provide the same index for those underlying structures to be merged in the configuration file).
-
-* Specify the order in which you want the nodes to appear within the connectome matrix.
-
-* When interpreting the resulting connectome matrices, the configuration file automatically provides the structure name for each row / column.
-
-Some example configuration files are provided in the directory `src/dwi/tractography/connectomics/example_configs/`. If you are using either FreeSurfer or AAL parcellations, one of these should be adequate for many users. If you are looking to either customise the layout of your connectomes, or make use of parcellations from an alternative source, cross-referencing these example files with the lookup tables provided by the corresponding software may help in understanding the role that this command plays to help you in designing a configuration file.
-
-A small note: if you wish to omit nodes from your connectome (e.g. the cerebellar hemispheres), you may be better off making these nodes the largest indices in your connectome, and then removing them retrospectively, rather than omitting them from the parcellation image entirely. If you were to do the latter, streamlines that would otherwise be assigned to your unwanted nodes may instead be erroneously assigned to the nearest node that _is_ part of your connectome.
+The operation of the `labelconfig` command is now demonstrated in [its own dedicated page](https://github.com/jdtournier/mrtrix3/wiki/labelconfig-worked-example).
 
 ## Generating the connectome
 
