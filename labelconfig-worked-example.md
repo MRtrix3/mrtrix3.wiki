@@ -49,13 +49,13 @@ This is what the actual command call looks like:
 And this is what the resulting image looks like:
 ![labelconfig_after](https://cloud.githubusercontent.com/assets/5637955/3505537/dd15fe80-0660-11e4-92d6-cd9cc94d1acd.png)
 
-The integer labels of the underlying grey matter parcels have been _re-configured_ based on the contents of the configuration file (hence the name `labelconfig`).
+The integer labels of the underlying grey matter parcels have been _re-configured_ based on the contents of the configuration file (hence the name `labelconfig`). They now increase monotonically from 1 to the maximum index, with no 'gaps' (i.e. ununsed integer values) in between. Therefore, when you construct your connectome using `tck2connectome`, the connectome matrix will only be as big as it needs to be to store all of the node-node connectivity information.
 
 ## Design rationale
 
 Making this step of re-indexing parcels explicit in connectome construction has a few distinct advantages:
 * You can use parcellations from any software / atlas: just define an appropriate configuration file, and provide the structure look-up table file (should come with the software / atlas download).
-* tck2connectome can be 'dumb and blind': it reads the integer indices at either end of the streamline, and that's the row/column of the connectome matrix that needs to be incremented.
+* `tck2connectome` can be 'dumb and blind': it reads the integer indices at either end of the streamline, and that's the row/column of the connectome matrix that needs to be incremented.
 * You can have your grey matter parcels appear in any order in your matrices: just define a new config file. This is less likely to lead to heartache than re-ordering the rows and columns in e.g. Matlab.
 * You can remove structures from the connectome, or merge multiple structures into a single parcel, just by setting the node indices appropriately in the config file.
 * Looking at your matrices and need to find out what structure corresponds to a particular row/column? Just look at the config file!
@@ -67,4 +67,4 @@ Obviously if your parcellation image already has node indices that increase mono
 Some notes for anybody that wishes to define their own configuration files (either for re-ordering nodes, changing selection of nodes, or using parcellations from alternative sources):
 
 * If you wish to omit nodes from your connectome (e.g. the cerebellar hemispheres), you may be better off making these nodes the largest indices in your connectome and then cropping them from the connectome retrospectively, rather than omitting them from the parcellation image entirely. If you were to do the latter, streamlines that would otherwise be assigned to your unwanted nodes may instead be erroneously assigned to the nearest node that is part of your connectome (exactly what happens here will depend on the streamline-node assignment mechanism used).
-* The command labelconfig is capable of reading in atlas look-up tables in a number of formats (see the command's help page). If you have an atlas from a different source, where the look-up table does not conform to any of these formats, a parser will need to be added to the MRtrix code. Contact me directly if this is the case.
+* The command `labelconfig` is capable of reading in atlas look-up tables in a number of formats (see the command's help page). If you have an atlas from a different source, where the look-up table does not conform to any of these formats, a parser will need to be added to the MRtrix code. Contact me directly if this is the case.
