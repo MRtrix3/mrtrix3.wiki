@@ -6,7 +6,7 @@ For this example, let's imagine that we're going to generate a structural connec
 
 ![labelconfig_before](https://cloud.githubusercontent.com/assets/5637955/3505536/d67b65ba-0660-11e4-80a2-3906a9f047be.png)
 
-Looking at the raw image itself, each node possesses a particular intensity, corresponding to a particular integer value. If we focus on the superior frontal gyrus in the right hemisphere, we can see that the image intensity is 2028 for this structure. This immediately presents a problem for constructing a connectome: if any streamline encountering this region were written to row/column 2028, our connectome would be enormous, and consist mostly of zeroes. Therefore, what we'd prefer is to map this structure to a particular row/column index.
+Looking at the raw image itself, each node possesses a particular intensity, corresponding to a particular integer value. If we focus on the superior frontal gyrus in the right hemisphere, we can see that the image intensity is 2028 for this structure. This immediately presents a problem for constructing a connectome: if any streamline encountering this region were written to row/column 2028, our connectome would be enormous, and consist mostly of zeroes (as most numbers between 0 and 2028 are not present in the image). Therefore, what we'd prefer is to map the unique integer index of this structure to a particular row/column index of the connectome.
 
 Now looking at the file FreeSurferColorLUT.txt provided with FreeSurfer, we see the following:
 ```
