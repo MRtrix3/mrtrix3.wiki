@@ -43,6 +43,7 @@ The following is what the `labelconfig` command is actually going to do under th
 4. Write the integer index stored in the _connectome configuration file_ for this structure to the voxel in the output image
 
 This is what the actual command call looks like:
+
 `labelconfig $FSLDIR/subjects/bert/mri/aparc+aseg.mgz ~/mrtrix3/src/dwi/tractography/connectomics/example_configs/fs_default.txt bert_parcels.mif -lut_freesurfer $FSLDIR/FreeSurferColourLUT.txt`
 
 And this is what the resulting image looks like:
