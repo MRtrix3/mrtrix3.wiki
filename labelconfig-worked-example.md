@@ -1,5 +1,7 @@
 The `labelconfig` step in [structural connectome construction](https://github.com/jdtournier/mrtrix3/wiki/Structural-connectome-construction) has proven to be a hurdle for many. It may be a 'unique' step in so far as that other software packages probably deal with this step implicitly, but in MRtrix we prefer things to be explicit and modular. So here I'll go through an example to demonstrate exactly what this command does.
 
+## Worked example
+
 For this example, let's imagine that we're going to generate a structural connectome for Bert, the quintessential FreeSurfer subject. Also, we're going to generate the connectome based on the Desikan-Killiany atlas. The default FreeSurfer pipeline provides the volumetric image aparc+aseg.mgz; this is the file that will be used to define the nodes of our connectome.
 
 ![labelconfig_before](https://cloud.githubusercontent.com/assets/5637955/3505536/d67b65ba-0660-11e4-80a2-3906a9f047be.png)
@@ -48,6 +50,8 @@ And this is what the resulting image looks like:
 
 The integer labels of the underlying grey matter parcels have been _re-configured_ based on the contents of the configuration file (hence the name `labelconfig`).
 
+## Design rationale
+
 Making this step of re-indexing parcels explicit in connectome construction has a few distinct advantages:
 * You can use parcellations from any software / atlas: just define an appropriate configuration file, and provide the structure look-up table file (should come with the software / atlas download).
 * tck2connectome can be 'dumb and blind': it reads the integer indices at either end of the streamline, and that's the row/column of the connectome matrix that needs to be incremented.
@@ -57,7 +61,9 @@ Making this step of re-indexing parcels explicit in connectome construction has 
 
 Obviously if your parcellation image already has node indices that increase monotonically from 1, and you're happy enough with the numerical order of the nodes, you don't actually need to use `labelconfig` at all.
 
-Some notes for anybody that wishes to define their own configuration files:
+## Custom design connectomes
+
+Some notes for anybody that wishes to define their own configuration files (either for re-ordering nodes, changing selection of nodes, or using parcellations from alternative sources):
 
 * If you wish to omit nodes from your connectome (e.g. the cerebellar hemispheres), you may be better off making these nodes the largest indices in your connectome and then cropping them from the connectome retrospectively, rather than omitting them from the parcellation image entirely. If you were to do the latter, streamlines that would otherwise be assigned to your unwanted nodes may instead be erroneously assigned to the nearest node that is part of your connectome (exactly what happens here will depend on the streamline-node assignment mechanism used).
 * The command labelconfig is capable of reading in atlas look-up tables in a number of formats (see the command's help page). If you have an atlas from a different source, where the look-up table does not conform to any of these formats, a parser will need to be added to the MRtrix code. Contact me directly if this is the case.
