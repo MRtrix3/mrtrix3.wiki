@@ -54,7 +54,7 @@ The integer labels of the underlying grey matter parcels have been _re-configure
 ## Design rationale
 
 Making this step of re-indexing parcels explicit in connectome construction has a few distinct advantages:
-* You can use parcellations from any software / atlas: just define an appropriate configuration file, and provide the structure look-up table file (should come with the software / atlas download).
+* You can use parcellations from any software / atlas: just define an appropriate configuration file, and provide the structure look-up table file using one of the `-lut_` options in `labelconfig` (should come with the software / atlas download).
 * `tck2connectome` can be 'dumb and blind': it reads the integer indices at either end of the streamline, and that's the row/column of the connectome matrix that needs to be incremented.
 * You can have your grey matter parcels appear in any order in your matrices: just define a new config file. This is less likely to lead to heartache than re-ordering the rows and columns in e.g. Matlab.
 * You can remove structures from the connectome, or merge multiple structures into a single parcel, just by setting the node indices appropriately in the config file.
