@@ -1,8 +1,8 @@
 Due to the interest in the `afdconnectivity` command, I thought I'd explain the reasoning behind the approach, the rationale behind the improvements made in commit 40ccdb62, and the argument for why we recommend the use of SIFT as an alternative if possible.
 
-The `afdconnectivity` command was originally written as a 'hack' for a colleague who wanted to obtain quantitative measures of 'connectivity' in the absence of EPI distortion correction. Without EPI distortion correction [ACT](https://github.com/jdtournier/mrtrix3/wiki/Anatomically-Constrained-Tractography-(ACT)) cannot be applied, and consequently streamlines may terminate within white matter. Streamline count (as a measure of connectivity) between two grey matter regions will therefore not include those streamlines that terminate in white matter.
+The `afdconnectivity` command was originally written as a 'hack' for a colleague who wanted to obtain quantitative measures of 'connectivity' in the absence of EPI distortion correction. Without EPI distortion correction [ACT](https://github.com/jdtournier/mrtrix3/wiki/Anatomically-Constrained-Tractography-(ACT)) cannot be applied, and consequently streamlines may terminate within white matter. Streamline count (as a measure of connectivity) between two grey matter regions will therefore not include those streamlines that terminate in white matter (and therefore the estimated connectivity may not be accurate).
 
-The reasoning behind the afdconnectivity command is as follows:
+The afdconnectivity command attempts to get around this issue by estimating a measure of 'connectivity' as follows:
 
 * The integral of a discrete lobe of an FOD ('[fixel](https://github.com/jdtournier/mrtrix3/wiki/Dixels-and-Fixels)') is proportional to the volume of the MR-visible tissue (intra-cellular at high _b_-value) aligned in that direction.
 
