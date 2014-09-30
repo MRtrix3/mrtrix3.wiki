@@ -44,7 +44,7 @@ The following is what the `labelconfig` command is actually going to do under th
 
 This is what the actual command call looks like:
 
-`labelconfig $FSLDIR/subjects/bert/mri/aparc+aseg.mgz ~/mrtrix3/src/dwi/tractography/connectomics/example_configs/fs_default.txt bert_parcels.mif -lut_freesurfer $FSLDIR/FreeSurferColourLUT.txt`
+`labelconfig $FREESURFER_HOME/subjects/bert/mri/aparc+aseg.mgz ~/mrtrix3/src/dwi/tractography/connectomics/example_configs/fs_default.txt bert_parcels.mif -lut_freesurfer $FREESURFER_HOME/FreeSurferColorLUT.txt`
 
 And this is what the resulting image looks like:
 ![labelconfig_after](https://cloud.githubusercontent.com/assets/5637955/3505537/dd15fe80-0660-11e4-92d6-cd9cc94d1acd.png)
