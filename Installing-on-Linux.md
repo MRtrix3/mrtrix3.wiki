@@ -14,11 +14,11 @@ For RPM-based distros (Fedora, CentOS):
 
 For Arch Linux:
 
-    sudo pacman -Syu git
+    sudo pacman -Syu git python gcc zlib gsl qt5-tools qt5-svg
 
 ### Git setup
 
-Set up your git environment as per the [Git instructions page](getting-started-with-git)
+Set up your git environment as per the [Git instructions page](https://help.github.com/articles/set-up-git/#setting-up-git)
 
 
 
