@@ -29,7 +29,7 @@ All following lines are in the format `key: value`, with the value entry extendi
 
 - **datatype** [required] 
 
-    the datatype used to store individual voxel values. Valid data types are listed in this section. For example: `datatype: UInt16LE`
+    the datatype used to store individual voxel values. Valid data types are listed in [this section](Data-Types-supported-in-MRtrix). For example: `datatype: UInt16LE`
 
 - **file** [required]
 
