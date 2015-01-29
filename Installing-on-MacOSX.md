@@ -47,25 +47,19 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
 ### Set up MRtrix3:
 
-1. Create an MRtrix configuration file:
-
-        echo "NumberOfThreads: #" > ~/.mrtrix.conf
-
-    Replace '#' with the number of threads your CPU supports.
-
-2. Set your PATH in the shell startup file:
+1. Set your PATH in the shell startup file:
 
         echo PATH=$(pwd)/bin:\$PATH >> ~/.bashrc
 
-3. Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
+2. Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
 
-4. type `mrview` to check that everything works
+3. type `mrview` to check that everything works
 
  
 
 ### Keeping MRtrix3 up to date:
 
-1. If updates are provided, you can update your installation by opening a Git Bash terminal in the mrtrix3 folder, and typing:
+1. You can update your installation at any time by opening a Git Bash terminal in the mrtrix3 folder, and typing:
 
         git pull
         ./build
