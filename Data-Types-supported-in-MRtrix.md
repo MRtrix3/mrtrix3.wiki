@@ -1,4 +1,4 @@
-MRtrix applications can read & write data in any of the common data types. The MRtrix image file format can be used to store images in any of these formats, while other image format may only support a subset of these data types. When a data type is requested that isn't supported by the image format, a hopefully suitable alternative data type will be used instead. 
+MRtrix applications can read & write data in any of the common data types. The MRtrix image file format can be used to store images in any of these formats, while other image formats may only support a subset of these data types. When a data type is requested that isn't supported by the image format, a hopefully suitable alternative data type will be used instead. 
 
 Below is a list of the supported data type and their specifiers for use on the command-line. Note that MRtrix is not sensitive to the case of the specifier: `uint16le` will work just as well as `UInt16LE`.
 
