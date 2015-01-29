@@ -1,22 +1,45 @@
 These instructions should allow you to set up MRtrix on Linux.
 
-### Install Dependencies:
+## Install Dependencies:
 
-The installation procedure will depend on your system. 
+The installation procedure will depend on your system. Package names may changes between distributions, and between different releases of the same distribution. The commands below are suggestions based on what has been reported to work in the past, but may need to be amended. See below for hints on how to proceed in this case.
 
-For Ubuntu Linux:
+- Ubuntu Linux (and derivatives, e.g. Linux Mint):
 
-    sudo apt-get install git g++ python libgsl0-dev zlib1g-dev libqt4-dev libgl1-mesa-dev
+        sudo apt-get install git g++ python libgsl0-dev zlib1g-dev libqt4-opengl-dev libgl1-mesa-dev
 
-For RPM-based distros (Fedora, CentOS):
+- RPM-based distros (Fedora, CentOS):
 
-    sudo yum install git g++ python gsl-devel zlib-devel libqt4-devel libgl1-mesa-dev
+        sudo yum install git g++ python gsl-devel zlib-devel libqt4-devel libgl1-mesa-dev
 
-For Arch Linux:
+- Arch Linux:
 
-    sudo pacman -Syu git python gcc zlib gsl qt5-tools qt5-svg
+        sudo pacman -Syu git python gcc zlib gsl qt5-tools qt5-svg
 
-### Git setup
+#### If this doesn't work:
+
+You may find that your package installer is unable to find the packages listed, or that the subsequent steps fail due to missing dependencies (particularly the `./configure` command). In this case, you will need to search the package database and find the correct names for these packages:
+
+- git
+
+- your compiler (gcc or clang)
+
+- Python version >2.6
+
+- the zlib compression library and its corresponding development header/include files
+
+- the GNU Scientific Library and its corresponding development header/include files 
+
+- Qt version >4.7, its corresponding development header/include files, and the executables required to compile the code. Note this will most likely be broken up into several packages, depending on how your distribution has chosen to distribute this. You will need to get those that provide:
+    - Qt Core
+    - Qt GUI
+    - Qt OpenGL
+    - Qt SVG
+    - the qmake, rcc & moc executables (these will probably be included in one of the other packages)
+
+
+
+## Git setup
 
 Set up your git environment as per the [Git instructions page](https://help.github.com/articles/set-up-git/#setting-up-git)
 
@@ -46,7 +69,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
 
 
-### Set up MRtrix3:
+## Set up MRtrix3:
 
 1. Create an MRtrix configuration file:
 
@@ -64,7 +87,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
  
 
-### Keeping MRtrix3 up to date:
+## Keeping MRtrix3 up to date:
 
 1. If updates are provided, you can update your installation by opening a Git Bash terminal in the mrtrix3 folder, and typing:
 
