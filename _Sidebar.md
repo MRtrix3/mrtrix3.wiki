@@ -20,3 +20,4 @@
 - [[MRtrix Image formats (.mif & .mih)]]
 - [[MRtrix Sparse image formats (.msf & .msh)]]
 - [[afdconnectivity discussion]]
+- [[Data Types supported in MRtrix]]
