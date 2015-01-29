@@ -30,12 +30,7 @@ You may find that your package installer is unable to find the packages listed, 
 
 - the GNU Scientific Library and its corresponding development header/include files 
 
-- Qt version >4.7, its corresponding development header/include files, and the executables required to compile the code. Note this will most likely be broken up into several packages, depending on how your distribution has chosen to distribute this. You will need to get those that provide:
-    - Qt Core
-    - Qt GUI
-    - Qt OpenGL
-    - Qt SVG
-    - the qmake, rcc & moc executables (these will probably be included in one of the other packages)
+- Qt version >4.7, its corresponding development header/include files, and the executables required to compile the code. Note this will most likely be broken up into several packages, depending on how your distribution has chosen to distribute this. You will need to get those that provide these Qt modules: Core, GUI, OpenGL, SVG, and the qmake, rcc & moc executables (note these will probably be included in one of the other packages).
 
 
 
