@@ -14,7 +14,7 @@ The installation procedure will depend on your system. Package names may changes
 
 - Arch Linux:
 
-        sudo pacman -Syu git python gcc zlib gsl qt5-tools qt5-svg
+        sudo pacman -Syu git python gcc zlib gsl qt5-svg
 
 #### If this doesn't work:
 
