@@ -36,7 +36,7 @@ You may find that your package installer is unable to find the packages listed, 
 
     CXX=g++-4.9 LD=g++4.9 ./configure
 
-#### If this still doesn't work
+#### If this _really_ doesn't work
 
 If for whatever reasons you need to install MRtrix3 on a system with older dependencies, and you are unable to update the software (e.g. you want to run MRtrix3 on a centrally-managed HPC cluster), you can as a last resort use the procedure described in the [standalone installation](#standalone-installation) section.
 
@@ -98,7 +98,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
 ## Standalone installation
 
-In some cases, users need to install MRtrix3 on systems running older distributions, over which they have little or no control, for example centrally-managed HPC clusters. To address this problem, MRtrix3 now includes the `package_mrtrix` script, which is designed to package an existing and fully-functional installation from one system, so that it can be installed as a fully self-contained standalone package on another system. What this means is that you can now compile MRtrix3 on a modern distro (within a virtual machine for example), package it up, and install it on any Linux system without worrying about dependencies.
+In some cases, users need to install MRtrix3 on systems running older distributions, over which they have little or no control, for example centrally-managed HPC clusters. In such cases, there genuinely is no way to install the dependencies required to compile and run MRtrix3. To address this problem, MRtrix3 now includes the `package_mrtrix` script, which is designed to package an existing and fully-functional installation from one system, so that it can be installed as a self-contained standalone package on another system. What this means is that you can now compile MRtrix3 on a modern distro (within a virtual machine for example), package it up, and install it on any Linux system without worrying about dependencies.
 
 **Note:** this is *not* the recommended way to install MRtrix3, and may not work for your system. This is provided on a best-effort basis, as a convenience for users who genuinely have no alternative. 
 
@@ -123,7 +123,7 @@ For a 32-bit build, substituting ARCH='i686' or similar should suffice.
 
 - **GUI support:** while this approach collates all the X11 libraries that are needed to launch the program, it is likely that these will then dynamically attempt to load further libraries that reside on your system. Unfortunately, this can introduce binary compatibility issues, and cause the GUI components to abort. This might happen even if your system does have OpenGL 3.3 support. There is unfortunately no simple solution to this.
 
-- **Installation on remote systems:** bear in mind that running the GUI components over a remote X11 connection is not possible, since the GLX protocol does not support OpenGL 3 and above. You may be able to use an OpenGL-capable VNC connection, but if that is not possible, there is little point in installing the GUI components on the remote server. The recommendation would be to configure with the `-nogui` option to skip the GUI components. You should always be able to access your data over the network (e.g. using SAMBA or SSHFS), and display the images locally. 
+- **Installation on remote systems:** bear in mind that running the GUI components over a remote X11 connection is not possible, since the GLX protocol does not support OpenGL 3 and above. You may be able to use an OpenGL-capable VNC connection, but if that is not possible, there is little point in installing the GUI components on the remote server. The recommendation would be to configure with the `-nogui` option to skip the GUI components. You should also be able to access your data over the network (e.g. using SAMBA or SSHFS), in which case you would be able to display the images by running MRView locally and loading the images over the shared network drives. 
 
 #### Instructions:
 
@@ -135,13 +135,14 @@ First, obtain the code and extract or clone it on a modern distribution (Arch, U
     ./build
     ./package_mrtrix -standalone
 
-Then copy the resulting `mrtrix3.tar.gz` file to the desired location on target system and type (note this assumes that you're running the BASH shell):
+Then copy the resulting `mrtrix3.tar.gz` file to the desired location on the target system (maybe your own home folder) and type (note this assumes that you're running the BASH shell):
 
     tar xfz mrtrix3.tar.gz
+
+To make the MRtrix3 command available on the command-line, the `bin/` folder needs to be added to your PATH:
+
     export PATH=$(pwd)/mrtrix3/bin:$PATH
 
-To make sure MRtrix3 is in the PATH by default, you should add the relevant line to your PATH:
+The above will only set your PATH for the current session. To make this the default for new sessions, you should add the relevant line to your `~/.bashrc` file:
 
     echo export PATH=$(pwd)/mrtrix3/bin:\$PATH >> ~/.bashrc
-
-At that point, the MRtrix3 commands should be available for use at the command-line.
