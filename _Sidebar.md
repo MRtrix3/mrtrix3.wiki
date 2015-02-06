@@ -4,6 +4,7 @@
 - [[Installing on Linux]]
 - [[Installing on MacOSX]]
 - [[Installing on Windows]]
+- [[Installing on HPC clusters]]
 
 **Tutorials & Examples**
 - [[Tutorial DWI processing]]
