@@ -16,7 +16,7 @@ MRtrix provides a set of tools to perform diffusion-weighted MRI white matter tr
 
 ### Supported platforms & Installation
 
-MRtrix should compile and run on any Unix-like system, provided the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system. 
+MRtrix should compile and run on any Unix-like system, provided the compiler is compliant with the C++11 standard, and that the GNU Scientific Library, Qt (version >= 4.8) and a working implementation of OpenGL (version > 3) are available on that system. 
 
 For installation instructions, please refer to the corresponding platform's instructions:
 - [GNU/Linux](Installing\ on\ Linux)
@@ -57,4 +57,3 @@ MRtrix is free software: you can redistribute it and/or modify it under the term
 
 MRtrix is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html) for more details.
 You should have received a copy of [GNU General Public License](http://www.gnu.org/copyleft/gpl.html) along with MRtrix. If not, see [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/).
-
