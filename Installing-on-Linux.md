@@ -38,7 +38,7 @@ You may find that your package installer is unable to find the packages listed, 
 
 #### If this still doesn't work
 
-If for whatever reasons you need to install MRtrix3 on a system with older dependencies, and you are unable to update the software (e.g. you want to run MRtrix3 on a centrally-managed HPC cluster), you can as a last resort use the procedure described in the [standalone installation](#Standalone installation) section.
+If for whatever reasons you need to install MRtrix3 on a system with older dependencies, and you are unable to update the software (e.g. you want to run MRtrix3 on a centrally-managed HPC cluster), you can as a last resort use the procedure described in the [standalone installation](#Standalone-installation) section.
 
 ## Git setup
 
