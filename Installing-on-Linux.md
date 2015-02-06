@@ -32,9 +32,13 @@ You may find that your package installer is unable to find the packages listed, 
 
 - Qt version >4.7, its corresponding development header/include files, and the executables required to compile the code. Note this will most likely be broken up into several packages, depending on how your distribution has chosen to distribute this. You will need to get those that provide these Qt modules: Core, GUI, OpenGL, SVG, and the qmake, rcc & moc executables (note these will probably be included in one of the other packages).
 
-*Note:* the compiler included in Ubuntu 12.04 and other older distributions is no longer capable of compiling MRtrix3, as it now requires C++11 support. The solution is to use a newer compiler as provided by the [Ubuntu toolchain PPA](https://launchpad.net/~ubuntu-toolchain-r/+archive/ubuntu/test) - follow the link for instructions on how to add the PPA. Once the PPA has been added, you'll need to issue a `sudo apt-get update`, followed by `sudo apt-get install gcc-4.9`. You will probably also need to tell `./configure` to use this compiler, for example (see `./configure -help` for further options):
+**Note:** the compiler included in Ubuntu 12.04 and other older distributions is no longer capable of compiling MRtrix3, as it now requires C++11 support. The solution is to use a newer compiler as provided by the [Ubuntu toolchain PPA](https://launchpad.net/~ubuntu-toolchain-r/+archive/ubuntu/test) - follow the link for instructions on how to add the PPA. Once the PPA has been added, you'll need to issue a `sudo apt-get update`, followed by `sudo apt-get install gcc-4.9`. You will probably also need to tell `./configure` to use this compiler (see `./configure -help` for further options):
 
     CXX=g++-4.9 LD=g++4.9 ./configure
+
+#### If this still doesn't work
+
+If for whatever reasons you need to install MRtrix3 on a system with older dependencies, and you are unable to update the software (e.g. you want to run MRtrix3 on a centrally-managed HPC cluster), you can as a last resort use the procedure described in the [standalone installation](#Standalone installation) section.
 
 ## Git setup
 
@@ -90,3 +94,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
         ./configure
 
     and re-run step 1 again.
+
+
+## Standalone installation
+
