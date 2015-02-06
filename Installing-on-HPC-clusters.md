@@ -2,9 +2,9 @@ These instructions outline a few issues specific to high-performance computing s
 
 ## Installing MRtrix3
 
-Most HPC clusters will run some flavour of GNU/Linux. You should be able to contact the cluster administrator and ask him to follow the instructions for [installation on Linux](installing-on-linux) and install all the required dependencies.
+Most HPC clusters will run some flavour of GNU/Linux. You should be able to contact the cluster administrator and ask him to look through the instructions for [installation on Linux](installing-on-linux). If your sysadmin is able to install the required dependencies (the preferred option), you should be able to build MRtrix3 using the [normal route](installing-on-linux). 
 
-However, it is not uncommon for HPC systems to run stable, and hence relatively old distributions, with outdated dependencies. This is particularly problematic since MRtrix3 relies on recent technologies (C++11, OpenGL 3.3), which are only available on recent distributions. Your sysadmin may be able to install the required dependencies  for you (the preferred option), in which case you should be able to build MRtrix3 using the [normal route](installing-on-linux). 
+However, it is not uncommon for HPC systems to run stable, and hence relatively old distributions, with outdated dependencies. This is particularly problematic since MRtrix3 relies on recent technologies (C++11, OpenGL 3.3), which are only available on recent distributions. 
 
 However, there is a good chance these dependencies simply cannot be installed (certainly not without a huge amount of effort on the part of your sysadmin). In such cases, you can try [building a standalone installation](installing-on-linux#standalone-installation). 
 
