@@ -135,11 +135,11 @@ First, obtain the code and extract or clone it on a modern distribution (Arch, U
     ./build
     ./package_mrtrix -standalone
 
-Then copy the resulting `mrtrix3.tar.gz` file to the desired location on the target system (maybe your own home folder) and type (note this assumes that you're running the BASH shell):
+Then copy the resulting `mrtrix3.tar.gz` file to the desired location on the target system (maybe your own home folder) and type:
 
     tar xfz mrtrix3.tar.gz
 
-To make the MRtrix3 command available on the command-line, the `bin/` folder needs to be added to your PATH:
+To make the MRtrix3 command available on the command-line, the `bin/` folder needs to be added to your PATH (note this assumes that you're running the BASH shell):
 
     export PATH=$(pwd)/mrtrix3/bin:$PATH
 
