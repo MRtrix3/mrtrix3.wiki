@@ -22,3 +22,4 @@
 - [[MRtrix Sparse image formats (.msf & .msh)]]
 - [[afdconnectivity discussion]]
 - [[Data Types supported in MRtrix]]
+- [[MRtrix0.2 MRtrix3 equivalent commands]]
