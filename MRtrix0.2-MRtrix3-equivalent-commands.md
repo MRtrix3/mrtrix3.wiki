@@ -2,6 +2,8 @@ For those users moving to MRtrix3 from the old MRtrix 0.2.x software, hopefully 
 
 And as always, type the binary name with no arguments to see the help file for the command.
 
+---
+
 `MRtrix 0.2.x      -> MRtrix3`
 
 `average           -> mrmath` (use `mean` statistic as second argument, and `-axis` option)
