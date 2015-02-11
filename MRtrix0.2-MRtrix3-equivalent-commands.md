@@ -14,7 +14,7 @@ disp_profile | shview
 dwi2SH | amp2sh
 dwi2tensor | dwi2tensor
 erode | maskfilter | use `erode` or `dilate` as second argument
-estimate_response | sh2response *or* dwi2response | see instructions for both; `dwi2response` is more automated
+estimate_response | sh2response<br>dwi2response | see instructions for both; `dwi2response` is more automated
 filter_tracks | tckedit
 find_SH_peaks | sh2peaks
 gen_ROI | *no equivalent* 
