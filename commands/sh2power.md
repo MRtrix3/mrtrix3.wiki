@@ -1,0 +1,44 @@
+## Synopsis
+
+    sh2power [ options ]  SH power
+
+- *SH*: the input spherical harmonics coefficients image.
+- *power*: the output power image.
+
+## Description
+
+compute the power contained within each harmonic degree.
+
+
+## Options
+
+#### Standard options
+
++ **-info**<br>display information messages.
+
++ **-quiet**<br>do not display information messages or progress status.
+
++ **-debug**<br>display debugging messages.
+
++ **-force**<br>force overwrite of output files.
+
++ **-nthreads number**<br>use this number of threads in multi-threaded applications
+
++ **-failonwarn**<br>terminate program if a warning is produced
+
++ **-help**<br>display this information page and exit.
+
++ **-version**<br>display version information and exit.
+
+---
+
+MRtrix 0.3.12-176-g887c7b92, built Feb 16 2015
+
+
+
+**Author:** J-Donald Tournier (jdtournier@gmail.com)
+
+**Copyright:** Copyright (C) 2008 Brain Research Institute, Melbourne, Australia.
+This is free software; see the source for copying conditions.
+There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
