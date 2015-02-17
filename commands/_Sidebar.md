@@ -1,144 +1,144 @@
 **Commands**
 
-[[5tt2gmwmi]]
+- [[5tt2gmwmi]]
   
-[[5tt2vis]]
+- [[5tt2vis]]
   
-[[5ttedit]]
+- [[5ttedit]]
   
-[[5ttgen]]
+- [[5ttgen]]
   
-[[afdconnectivity]]
+- [[afdconnectivity]]
   
-[[amp2sh]]
+- [[amp2sh]]
   
-[[dcmedit]]
+- [[dcmedit]]
   
-[[dcminfo]]
+- [[dcminfo]]
   
-[[dirflip]]
+- [[dirflip]]
   
-[[dirgen]]
+- [[dirgen]]
   
-[[dirmerge]]
+- [[dirmerge]]
   
-[[dirorder]]
+- [[dirorder]]
   
-[[dirsplit]]
+- [[dirsplit]]
   
-[[dirstat]]
+- [[dirstat]]
   
-[[dwi2adc]]
+- [[dwi2adc]]
   
-[[dwi2fod]]
+- [[dwi2fod]]
   
-[[dwi2mask]]
+- [[dwi2mask]]
   
-[[dwi2qbi]]
+- [[dwi2qbi]]
   
-[[dwi2response]]
+- [[dwi2response]]
   
-[[dwi2tensor]]
+- [[dwi2tensor]]
   
-[[dwiextract]]
+- [[dwiextract]]
   
-[[fixel2sh]]
+- [[fixel2sh]]
   
-[[fixel2voxel]]
+- [[fixel2voxel]]
   
-[[fixelmult]]
+- [[fixelmult]]
   
-[[fixelthreshold]]
+- [[fixelthreshold]]
   
-[[fod2fixel]]
+- [[fod2fixel]]
   
-[[gen_planar_ROI]]
+- [[gen_planar_ROI]]
   
-[[label2colour]]
+- [[label2colour]]
   
-[[labelconfig]]
+- [[labelconfig]]
   
-[[maskfilter]]
+- [[maskfilter]]
   
-[[mesh2pve]]
+- [[mesh2pve]]
   
-[[mrcalc]]
+- [[mrcalc]]
   
-[[mrcat]]
+- [[mrcat]]
   
-[[mrclusterstats]]
+- [[mrclusterstats]]
   
-[[mrconnect]]
+- [[mrconnect]]
   
-[[mrconvert]]
+- [[mrconvert]]
   
-[[mrcrop]]
+- [[mrcrop]]
   
-[[mrfilter]]
+- [[mrfilter]]
   
-[[mrinfo]]
+- [[mrinfo]]
   
-[[mrmath]]
+- [[mrmath]]
   
-[[mrresize]]
+- [[mrresize]]
   
-[[mrstats]]
+- [[mrstats]]
   
-[[mrthreshold]]
+- [[mrthreshold]]
   
-[[mrtransform]]
+- [[mrtransform]]
   
-[[mrview]]
+- [[mrview]]
   
-[[peaks2amp]]
+- [[peaks2amp]]
   
-[[sh2amp]]
+- [[sh2amp]]
   
-[[sh2peaks]]
+- [[sh2peaks]]
   
-[[sh2power]]
+- [[sh2power]]
   
-[[sh2response]]
+- [[sh2response]]
   
-[[shbasis]]
+- [[shbasis]]
   
-[[shconv]]
+- [[shconv]]
   
-[[shview]]
+- [[shview]]
   
-[[tck2connectome]]
+- [[tck2connectome]]
   
-[[tckedit]]
+- [[tckedit]]
   
-[[tckfixcount]]
+- [[tckfixcount]]
   
-[[tckgen]]
+- [[tckgen]]
   
-[[tckimport]]
+- [[tckimport]]
   
-[[tckinfo]]
+- [[tckinfo]]
   
-[[tckmap]]
+- [[tckmap]]
   
-[[tcknodeextract]]
+- [[tcknodeextract]]
   
-[[tcknormalise]]
+- [[tcknormalise]]
   
-[[tcksift]]
+- [[tcksift]]
   
-[[tckstats]]
+- [[tckstats]]
   
-[[tensor2metric]]
+- [[tensor2metric]]
   
-[[transformcalc]]
+- [[transformcalc]]
   
-[[tsfdivide]]
+- [[tsfdivide]]
   
-[[tsfinfo]]
+- [[tsfinfo]]
   
-[[tsfmult]]
+- [[tsfmult]]
   
-[[tsfthreshold]]
+- [[tsfthreshold]]
   
-[[warpinit]]
+- [[warpinit]]
   
