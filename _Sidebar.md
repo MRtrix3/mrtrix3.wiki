@@ -16,6 +16,7 @@
     - [[labelconfig worked example]]
 
 **Miscellaneous Information, Hints & Tips**
+- [Full list of MRtrix3 commands](MRtrix3-commands)
 - [[Orthonormal SH basis]]
 - [[Dixels and Fixels]]
 - [[MRtrix Image formats (.mif & .mih)]]
