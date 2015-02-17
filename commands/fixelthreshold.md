@@ -35,7 +35,7 @@ Threshold the values in a fixel image
 
 ---
 
-MRtrix 0.3.12-176-g887c7b92, built Feb 16 2015
+MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
 
 
 

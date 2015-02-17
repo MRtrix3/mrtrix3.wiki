@@ -38,7 +38,7 @@ Note that this command can be used to create 3 separate X,Y,Z images directly (w
 
 ---
 
-MRtrix 0.3.12-176-g887c7b92, built Feb 16 2015
+MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
 
 
 

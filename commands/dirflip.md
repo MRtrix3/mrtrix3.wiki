@@ -36,7 +36,7 @@ optimise the polarity of the directions in a scheme with respect to a unipolar e
 
 ---
 
-MRtrix 0.3.12-176-g887c7b92, built Feb 16 2015
+MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
 
 
 
