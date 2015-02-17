@@ -1,144 +1,72 @@
-**Commands**
-
-- [[5tt2gmwmi]]
-  
-- [[5tt2vis]]
-  
-- [[5ttedit]]
-  
-- [[5ttgen]]
-  
-- [[afdconnectivity]]
-  
-- [[amp2sh]]
-  
-- [[dcmedit]]
-  
-- [[dcminfo]]
-  
-- [[dirflip]]
-  
-- [[dirgen]]
-  
-- [[dirmerge]]
-  
-- [[dirorder]]
-  
-- [[dirsplit]]
-  
-- [[dirstat]]
-  
-- [[dwi2adc]]
-  
-- [[dwi2fod]]
-  
-- [[dwi2mask]]
-  
-- [[dwi2qbi]]
-  
-- [[dwi2response]]
-  
-- [[dwi2tensor]]
-  
-- [[dwiextract]]
-  
-- [[fixel2sh]]
-  
-- [[fixel2voxel]]
-  
-- [[fixelmult]]
-  
-- [[fixelthreshold]]
-  
-- [[fod2fixel]]
-  
-- [[gen_planar_ROI]]
-  
-- [[label2colour]]
-  
-- [[labelconfig]]
-  
-- [[maskfilter]]
-  
-- [[mesh2pve]]
-  
-- [[mrcalc]]
-  
-- [[mrcat]]
-  
-- [[mrclusterstats]]
-  
-- [[mrconnect]]
-  
-- [[mrconvert]]
-  
-- [[mrcrop]]
-  
-- [[mrfilter]]
-  
-- [[mrinfo]]
-  
-- [[mrmath]]
-  
-- [[mrresize]]
-  
-- [[mrstats]]
-  
-- [[mrthreshold]]
-  
-- [[mrtransform]]
-  
-- [[mrview]]
-  
-- [[peaks2amp]]
-  
-- [[sh2amp]]
-  
-- [[sh2peaks]]
-  
-- [[sh2power]]
-  
-- [[sh2response]]
-  
-- [[shbasis]]
-  
-- [[shconv]]
-  
-- [[shview]]
-  
-- [[tck2connectome]]
-  
-- [[tckedit]]
-  
-- [[tckfixcount]]
-  
-- [[tckgen]]
-  
-- [[tckimport]]
-  
-- [[tckinfo]]
-  
-- [[tckmap]]
-  
-- [[tcknodeextract]]
-  
-- [[tcknormalise]]
-  
-- [[tcksift]]
-  
-- [[tckstats]]
-  
-- [[tensor2metric]]
-  
-- [[transformcalc]]
-  
-- [[tsfdivide]]
-  
-- [[tsfinfo]]
-  
-- [[tsfmult]]
-  
-- [[tsfthreshold]]
-  
-- [[warpinit]]
-  
+**Commands**<br>
+[[5tt2gmwmi]]<br>
+[[5tt2vis]]<br>
+[[5ttedit]]<br>
+[[5ttgen]]<br>
+[[afdconnectivity]]<br>
+[[amp2sh]]<br>
+[[dcmedit]]<br>
+[[dcminfo]]<br>
+[[dirflip]]<br>
+[[dirgen]]<br>
+[[dirmerge]]<br>
+[[dirorder]]<br>
+[[dirsplit]]<br>
+[[dirstat]]<br>
+[[dwi2adc]]<br>
+[[dwi2fod]]<br>
+[[dwi2mask]]<br>
+[[dwi2qbi]]<br>
+[[dwi2response]]<br>
+[[dwi2tensor]]<br>
+[[dwiextract]]<br>
+[[fixel2sh]]<br>
+[[fixel2voxel]]<br>
+[[fixelmult]]<br>
+[[fixelthreshold]]<br>
+[[fod2fixel]]<br>
+[[gen_planar_ROI]]<br>
+[[label2colour]]<br>
+[[labelconfig]]<br>
+[[maskfilter]]<br>
+[[mesh2pve]]<br>
+[[mrcalc]]<br>
+[[mrcat]]<br>
+[[mrclusterstats]]<br>
+[[mrconnect]]<br>
+[[mrconvert]]<br>
+[[mrcrop]]<br>
+[[mrfilter]]<br>
+[[mrinfo]]<br>
+[[mrmath]]<br>
+[[mrresize]]<br>
+[[mrstats]]<br>
+[[mrthreshold]]<br>
+[[mrtransform]]<br>
+[[mrview]]<br>
+[[peaks2amp]]<br>
+[[sh2amp]]<br>
+[[sh2peaks]]<br>
+[[sh2power]]<br>
+[[sh2response]]<br>
+[[shbasis]]<br>
+[[shconv]]<br>
+[[shview]]<br>
+[[tck2connectome]]<br>
+[[tckedit]]<br>
+[[tckfixcount]]<br>
+[[tckgen]]<br>
+[[tckimport]]<br>
+[[tckinfo]]<br>
+[[tckmap]]<br>
+[[tcknodeextract]]<br>
+[[tcknormalise]]<br>
+[[tcksift]]<br>
+[[tckstats]]<br>
+[[tensor2metric]]<br>
+[[transformcalc]]<br>
+[[tsfdivide]]<br>
+[[tsfinfo]]<br>
+[[tsfmult]]<br>
+[[tsfthreshold]]<br>
+[[warpinit]]<br>
