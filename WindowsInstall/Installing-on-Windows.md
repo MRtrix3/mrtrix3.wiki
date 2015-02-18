@@ -1,6 +1,6 @@
 These instructions should allow you to set up a 64-bit install of MRtrix on Windows.
 
-### Install dependencies
+## Install dependencies
 
 1. Download the required dependencies. To extract these archives, you'll need to use a suitable utility, such as [IZArc](http://www.izarc.org/), the [7-zip utility](http://www.7-zip.org/), or its command-line equivalent [p7zip](http://p7zip.sourceforge.net/):
       * [a 64-bit build of Qt 5.2](http://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/Qt-Builds/x64-Qt-5.2.0%2BQtCreator-3.0.0-%28gcc-4.8.2-seh%29.7z/download) - note this conveniently also includes some of the other required dependencies: the MinGW64 compiler, the pthreads library, zlib, and Python 2.7.
@@ -11,7 +11,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 3. Rename the GSL-extracted folder from 'x86_64-w64-mingw32' to 'gsl-1.15' - otherwise the following instructions _won't work_ (the commands will not run, claiming a missing DLL file)
 
 
-### Install Git
+## Install Git
 
 1. Download [Git for Windows](http://git-scm.com/download/win)
 
@@ -34,7 +34,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
         git clone https://github.com/jdtournier/mrtrix3.git
 
 
-### Set up Qt5:
+## Set up Qt5
 
 1. Update the Qt libraries to use their new path - this is necessary for Qt to find its plugins/ and other folders, without which it simply won't work (note you'll need to run this again if you ever move the Qt folder anywhere else). From the same Git Bash terminal, type (or copy/paste) the following:
 
@@ -43,7 +43,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 
 
 
-### Build MRtrix3:
+## Build MRtrix3
 
 1. Set up the required environment variables. From the same Git Bash terminal, type (or copy/paste) the following:
 
@@ -70,7 +70,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 
 
 
-### Set up MRtrix3:
+## Set up MRtrix3
 
 1. Set your PATH in the shell startup file:
 
@@ -82,7 +82,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 
  
 
-### Keeping MRtrix3 up to date:
+## Keeping MRtrix3 up to date
 
 1. You can update your installation at any time by opening a Git Bash terminal in the mrtrix3 folder, and typing:
 
