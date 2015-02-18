@@ -49,7 +49,7 @@ There are however a few notable differences:
 
         $ mrconvert -de in.mif out.nii.gz
 
-    but will conflict with the `-dataype` option if shortened any further:
+    but will conflict with the `-datatype` option if shortened any further:
 
         $ mrconvert -d in.mif out.nii.gz 
         mrconvert: [ERROR] several matches possible for option "-d": "-datatype, "-debug"
