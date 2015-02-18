@@ -1,4 +1,4 @@
-These instructions should allow you to set up MRtrix on Linux.
+These instructions should allow you to set up MRtrix on Linux. If you have followed these instructions and are running into problems, either with the configure, build or runtime operation of MRtrix3, you may find the [troubleshooting on Linux](troubleshooting-on-Linux) page useful. 
 
 ## Install Dependencies:
 
@@ -47,7 +47,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
 
 
-### Build MRtrix3:
+## Build MRtrix3:
 
 1. Clone the MRtrix3 repository:
 
