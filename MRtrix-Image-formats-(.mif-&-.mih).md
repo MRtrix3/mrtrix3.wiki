@@ -4,7 +4,7 @@ These MRtrix-specific image formats are closely related. They consist of a text 
 - extendability: any information can be stored in the header, and will simply be ignored by the application if not recognised.
 - arbitrary data organisation: voxel values can be stored in any order, making it simple to ensure for example that all FOD coefficients for a given voxel are stored contiguously on file.
 
-Note that MRtrix now includes MatLab® functions to read and write MRtrix image files, and to load MRtrix tracks files. These are located in the matlab subfolder.
+Note that MRtrix now includes MatLab® functions to read and write MRtrix image files, and to load MRtrix tracks files. These are located in the `matlab` subfolder.
 
 ## Header structure
 
