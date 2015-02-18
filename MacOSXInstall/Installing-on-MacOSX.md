@@ -1,4 +1,4 @@
-These instructions should allow you to set up MRtrix on MacOSX Mavericks.
+These instructions should allow you to set up MRtrix on MacOSX Mavericks. If you have followed these instructions and are running into problems, either with the configure, build or runtime operation of MRtrix3, you may find the [troubleshooting on Linux](troubleshooting-on-MacOSX) page useful. 
 
 ## Install Dependencies
 
