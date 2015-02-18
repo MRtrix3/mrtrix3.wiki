@@ -1,11 +1,4 @@
 [[Home]]
-  
-### Install dependencies
-### Install Git
-### Set up Qt5:
-### Build MRtrix3:
-### Set up MRtrix3:
-### Keeping MRtrix3 up to date:
 
 **[[Installing on MicroSoft Windows]]**
 
