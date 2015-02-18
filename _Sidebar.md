@@ -15,12 +15,17 @@
 - [[Structural connectome construction]]
     - [[labelconfig worked example]]
 
-**Miscellaneous Information, Hints & Tips**
+**General Information**
+- [Design principles and usage](MRtrix3-general-design-principles)
+- [Frequently asked questions](FAQ)
 - [Full list of MRtrix3 commands](MRtrix3-commands)
-- [[Orthonormal SH basis]]
-- [[Dixels and Fixels]]
+- [[Data Types supported in MRtrix]]
 - [[MRtrix Image formats (.mif & .mih)]]
 - [[MRtrix Sparse image formats (.msf & .msh)]]
+
+
+**Discussion topics**
+- [Spherical Harmonic basis is now orthonormal](Orthonormal-SH-basis)
+- [[Dixels and Fixels]]
 - [[afdconnectivity discussion]]
-- [[Data Types supported in MRtrix]]
-- [[MRtrix 0.2 equivalent commands]]
+
