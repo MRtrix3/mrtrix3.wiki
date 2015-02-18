@@ -38,6 +38,22 @@ MRtrix3 generally follows a relatively standard Unix syntax, namely:
 
 > **command** _\[options\]_ argument1 argument2 ...
 
+There are however a few notable differences:
+
+- options do not need to be provided in full, as long as the initial part of
+  the option provided is sufficient to unambiguously identify it. For example:
+    
+        $ mrconvert -debug in.mif out.nii.gz
+
+    is the same as:
+
+        $ mrconvert -de in.mif out.nii.gz
+
+    but will conflict with the `-dataype` option if shortened any further:
+
+        $ mrconvert -d in.mif out.nii.gz 
+        mrconvert: [ERROR] several matches possible for option "-d": "-datatype, "-debug"
+
 
 ## Coordinate system
 
@@ -57,9 +73,3 @@ provided with reference to this coordinate system.
 
 
 
-
-This is allowed by the use of a flexible
-  data input/output backend in the MRtrix3 library, shared across all
-  applications. Note that some applications may require data to be stored in the
-  MRtrix format if no other format is capable of storing the additional
-  information (metadata) required by the application in the image header.
