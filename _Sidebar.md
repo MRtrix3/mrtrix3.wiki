@@ -17,7 +17,7 @@
 
 **General Information**
 - [Design principles and usage](MRtrix3-general-design-principles)
-- [Frequently asked questions](FAQ)
+- [[Frequently asked questions (FAQ)]]
 - [Full list of MRtrix3 commands](MRtrix3-commands)
 - [[Data Types supported in MRtrix]]
 - [[MRtrix Image formats (.mif & .mih)]]
