@@ -1,6 +1,6 @@
 These instructions should allow you to set up MRtrix on MacOSX Mavericks.
 
-### Install Dependencies:
+## Install Dependencies
 
 - Update MacOSX to version 10.9 (Mavericks) or higher - OpenGL 3.3 will typically not work on older versions
 
@@ -11,14 +11,14 @@ These instructions should allow you to set up MRtrix on MacOSX Mavericks.
 - Download and install [Qt5.2.0](http://download.qt-project.org/official_releases/qt/5.2/5.2.0/qt-mac-opensource-5.2.0-clang-offline.dmg). We advise you to select this version, as we have experienced issues with the more recent 5.2.1 version. If you already have the newer version installed, you can try the workaround described in issue [#38](https://github.com/jdtournier/mrtrix3/issues/38). You can choose to install it system-wide or just in your home folder, whichever suits - just remember where you installed it.
 
 
-### Git setup
+## Git setup
 
 Set up your git environment as per the [Git instructions page](getting-started-with-git)
 
 
 
 
-### Build MRtrix3:
+## Build MRtrix3
 
 1. Clone the MRtrix3 repository:
 
@@ -45,7 +45,7 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
 
 
-### Set up MRtrix3:
+## Set up MRtrix3
 
 1. Set your PATH in the shell startup file:
 
@@ -57,7 +57,7 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
  
 
-### Keeping MRtrix3 up to date:
+## Keeping MRtrix3 up to date
 
 1. You can update your installation at any time by opening a Git Bash terminal in the mrtrix3 folder, and typing:
 
