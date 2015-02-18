@@ -56,7 +56,7 @@ There are however a few notable features specific to MRtrix:
 
 - options can typically occur anywhere on the command-line, in any order - they do not usually need to precede the arguments. However, there are a few commands where the order does matter, particularly [[mrcalc]].
 
-- options often expect arguments in the form of _number sequences_ or _floating-point lists of numbers_. The former consists or a series of integers separated by commas or colons, with colons indicating a range, optionally with an increment (of different from 1). For example:<br>
+- options often expect arguments in the form of _number sequences_ or _floating-point lists of numbers_. The former consists or a series of integers separated by commas or colons, with colons indicating a range, optionally with an increment (if different from 1). For example:<br>
     `1,4,8` => [ 1 5 8 ]<br>
     `3,6:12,2` => [ 3 6 7 8 9 10 11 12 2 ]<br>
     `1:3:10,8:2:0`=> [ 1 4 7 10 8 6 4 2 0 ]<br>
