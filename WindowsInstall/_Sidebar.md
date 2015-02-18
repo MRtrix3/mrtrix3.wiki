@@ -1,6 +1,6 @@
 [[Home]]
 
-**[[Installing on MicroSoft Windows]]**
+**[Installing on MicroSoft Windows](Installing-on-Windows)**
 
 - [Install Dependencies](#install-dependencies)
 - [Install Git](#install-git)
