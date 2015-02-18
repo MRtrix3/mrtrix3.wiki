@@ -1,6 +1,6 @@
 These instructions should allow you to set up MRtrix on Linux. If you have followed these instructions and are running into problems, either with the configure, build or runtime operation of MRtrix3, you may find the [troubleshooting on Linux](troubleshooting-on-Linux) page useful. 
 
-## Install Dependencies:
+## Install Dependencies
 
 The installation procedure will depend on your system. Package names may changes between distributions, and between different releases of the same distribution. The commands below are suggestions based on what has been reported to work in the past, but may need to be amended. See below for hints on how to proceed in this case.
 
@@ -16,7 +16,7 @@ The installation procedure will depend on your system. Package names may changes
 
         sudo pacman -Syu git python gcc zlib gsl qt5-svg
 
-#### If this doesn't work:
+#### If this doesn't work
 
 You may find that your package installer is unable to find the packages listed, or that the subsequent steps fail due to missing dependencies (particularly the `./configure` command). In this case, you will need to search the package database and find the correct names for these packages:
 
@@ -47,7 +47,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
 
 
-## Build MRtrix3:
+## Build MRtrix3
 
 1. Clone the MRtrix3 repository:
 
@@ -70,7 +70,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
 
 
-## Set up MRtrix3:
+## Set up MRtrix3
 
 1. Set your PATH in the shell startup file (amend if you use tcsh or some other shell):
 
@@ -82,7 +82,7 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
  
 
-## Keeping MRtrix3 up to date:
+## Keeping MRtrix3 up to date
 
 1. You can update your installation at any time by opening a terminal in the mrtrix3 folder, and typing:
 
@@ -125,7 +125,7 @@ For a 32-bit build, substituting ARCH='i686' or similar should suffice.
 
 - **Installation on remote systems:** bear in mind that running the GUI components over a remote X11 connection is not possible, since the GLX protocol does not support OpenGL 3 and above. You may be able to use an OpenGL-capable VNC connection, but if that is not possible, there is little point in installing the GUI components on the remote server. The recommendation would be to configure with the `-nogui` option to skip the GUI components. You should also be able to access your data over the network (e.g. using SAMBA or SSHFS), in which case you would be able to display the images by running MRView locally and loading the images over the shared network drives. 
 
-#### Instructions:
+#### Instructions
 
 First, obtain the code and extract or clone it on a modern distribution (Arch, Ubuntu 14.04, Mint 17, ..., potentially with a virtual machine if required). Then, from the main `mrtrix3` folder:
 
