@@ -1,6 +1,6 @@
 [[Home]]
   
-**Installing on Linux**<br>
+**[[Installing on Linux]]**
 
 - [Install Dependencies](#install-dependencies)
     - [If this doesn't work](#if-this-doesnt-work)
