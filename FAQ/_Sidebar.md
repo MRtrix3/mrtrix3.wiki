@@ -1,8 +1,7 @@
 [[Home]]
   
-**Frequently Asked questions**<br>
+**Frequently Asked questions**
 
-- [[Processing of-HCP data]]<br>
-- [[Generating TW-FC maps]]<br>
-- [[Including spinal projections in connectome]]<br>
-
+- [[Processing of-HCP data]]
+- [[Generating TW-FC maps]]
+- [[Including spinal projections in connectome]]
