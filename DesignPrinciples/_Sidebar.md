@@ -2,8 +2,8 @@
   
 **[[MRtrix3 general design principles]]**
 
-- [Command-line usage](#command-line-usage)
-- [Coordinate system](#coordinate-system)
+- [Command-line usage](MRtrix3-general-design-principles#command-line-usage)
+- [Coordinate system](MRtrix3-general-design-principles#coordinate-system)
 
 **[[Supported image file formats]]**
 
