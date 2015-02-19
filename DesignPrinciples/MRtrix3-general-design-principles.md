@@ -20,7 +20,7 @@ The features that are relevant to the end user are:
 - ability to [load multiple images as a single multi-dimensional
   dataset](#Combining-multiple-images-into-one-dataset);
 
-- efficient use of [Unix pipelines for complex workflows](#Unix-pipelines);
+- efficient use of [Unix pipelines for complex workflows](Unix-pipelines);
 
 - high performance on modern multi-core systems, with multi-threading used
   extensively throughout MRtrix3;
@@ -36,33 +36,53 @@ The features that are relevant to the end user are:
 
 MRtrix3 generally follows a relatively standard Unix syntax, namely: 
 
-> **command** _\[options\]_ argument1 argument2 ...
+```ShellSession
+$ command [options] argument1 argument2 ...
+```
 
-There are however a few notable features specific to MRtrix:
+If you need to become familiar with using the command-line, there are plenty of tutorials online to get you starts (e.g. [this tutorial at LinuxCommand](http://linuxcommand.org/lc3_learning_the_shell.php)). 
 
-- options do not need to be provided in full, as long as the initial part of
-  the option provided is sufficient to unambiguously identify it. For example:
-    
-        $ mrconvert -debug in.mif out.nii.gz
+There are however a few notable features specific to MRtrix, which are outlined below.
 
-    is the same as:
+##### Using short option names
 
-        $ mrconvert -de in.mif out.nii.gz
+Options do not need to be provided in full, as long as the initial part of
+the option provided is sufficient to unambiguously identify it. For example:
 
-    but will conflict with the `-datatype` option if shortened any further:
+```ShellSession
+$ mrconvert -debug in.mif out.nii.gz
+```
 
-        $ mrconvert -d in.mif out.nii.gz 
-        mrconvert: [ERROR] several matches possible for option "-d": "-datatype, "-debug"
+is the same as:
 
-- options can typically occur anywhere on the command-line, in any order - they do not usually need to precede the arguments. However, there are a few commands where the order does matter, particularly [[mrcalc]].
+```ShellSession
+$ mrconvert -de in.mif out.nii.gz
+```
 
-- options often expect arguments in the form of _number sequences_ or _floating-point lists of numbers_. The former consists or a series of integers separated by commas or colons, with colons indicating a range, optionally with an increment (if different from 1). For example:<br>
-    `1,4,8` => [ 1 5 8 ]<br>
-    `3,6:12,2` => [ 3 6 7 8 9 10 11 12 2 ]<br>
-    `1:3:10,8:2:0`=> [ 1 4 7 10 8 6 4 2 0 ]<br>
-    Note that the sign of the increment does not matter, it will always run in the direction required.<br>
-    Floating-point lists consist of a comma-separated list of numbers, for example:<br>
-    `2.47,-8.2223,1.45e-3`
+but will conflict with the `-datatype` option if shortened any further:
+
+```ShellSession
+$ mrconvert -d in.mif out.nii.gz 
+mrconvert: [ERROR] several matches possible for option "-d": "-datatype, "-debug"
+```
+
+##### Ordering of options on the command-line
+
+Options can typically occur anywhere on the command-line, in any order - they do not usually need to precede the arguments. However, there are a few commands where the order does matter, particularly [[mrcalc]].
+
+##### Number sequences and floating-point lists
+
+Options often expect arguments in the form of _number sequences_ or _floating-point lists of numbers_. The former consists or a series of integers separated by commas or colons (no spaces), with colons indicating a range, optionally with an increment (if different from 1). For example:
+
+- `1,4,8` &#8658; [ 1 5 8 ]
+- `3,6:12,2` &#8658; [ 3 6 7 8 9 10 11 12 2 ]
+- `1:3:10,8:2:0` &#8658; [ 1 4 7 10 8 6 4 2 0 ]
+   
+Note that the sign of the increment does not matter, it will always run in the direction required.
+
+Likewise, floating-point lists consist of a comma-separated list of numbers, for example:
+
+- `2.47,-8.2223,1.45e-3`
 
 ## Coordinate system
 
@@ -78,7 +98,3 @@ followed by MRtrix applications is as follows:
 
 All coordinates or vector components supplied to MRtrix applications should be
 provided with reference to this coordinate system.
-
-
-
-
