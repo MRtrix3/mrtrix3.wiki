@@ -86,9 +86,7 @@ Likewise, floating-point lists consist of a comma-separated list of numbers, for
 
 ## Coordinate system
 
-All MRtrix applications will consistently use the same coordinate system. Note
-that this frame of reference differs from the DICOM standard. The convention
-followed by MRtrix applications is as follows:
+All MRtrix applications will consistently use the same coordinate system, which is identical to the [NIfTI](http://nifti.nimh.nih.gov/nifti-1) standard. Note that this frame of reference differs from the [DICOM standard](https://www.dabsoft.ch/dicom/3/C.7.6.2.1.1/) (typically the x & y axis are reversed). The convention followed by MRtrix applications is as follows:
 
  dimensional | description 
  ---- | ---- 
