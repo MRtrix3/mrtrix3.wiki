@@ -40,7 +40,7 @@ MRtrix3 generally follows a relatively standard Unix syntax, namely:
 $ command [options] argument1 argument2 ...
 ```
 
-If you need to become familiar with using the command-line, there are plenty of tutorials online to get you starts (e.g. [this tutorial at LinuxCommand](http://linuxcommand.org/lc3_learning_the_shell.php)). 
+If you need to become familiar with using the command-line, there are plenty of tutorials online to get you started (e.g. [this tutorial at LinuxCommand](http://linuxcommand.org/lc3_learning_the_shell.php)). 
 
 There are however a few notable features specific to MRtrix, which are outlined below.
 
