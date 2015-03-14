@@ -29,6 +29,6 @@ tck | track file
 tsf | track scalar file
 peaks | 4D image assumed to contain 3xN peak vectors
 fixel | sparse image assumed to contain 3xN_i fixel vectors
-5tt | 4D image assumed to contain 4 x volume fractions
+5tt | 4D image assumed to contain 5 x volume fractions
 label | 3D integer image assumed to contain anatomical labels
 warp | 4D image assumed to contain deformation field (3 volumes)
