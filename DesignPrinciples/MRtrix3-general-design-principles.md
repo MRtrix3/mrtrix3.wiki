@@ -18,7 +18,7 @@ The features that are relevant to the end user are:
   format). 
 
 - ability to [load multiple images as a single multi-dimensional
-  dataset](#Combining-multiple-images-into-one-dataset);
+  dataset](Supported-image-file-formats#multi-file-numbered-image-support);
 
 - efficient use of [Unix pipelines for complex workflows](Unix-pipelines);
 
