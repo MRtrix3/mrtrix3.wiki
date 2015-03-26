@@ -64,7 +64,7 @@ The spherical harmonic coefficients are stored as follows. First, since the sign
 
 ---
 
-MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
+MRtrix 0.3.12-288-g93f2e08e, built Mar 26 2015
 
 
 

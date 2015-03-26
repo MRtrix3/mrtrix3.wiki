@@ -35,7 +35,7 @@ an application to threshold and invert track scalar files
 
 ---
 
-MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
+MRtrix 0.3.12-288-g93f2e08e, built Mar 26 2015
 
 
 
