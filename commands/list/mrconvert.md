@@ -32,13 +32,17 @@ If used correctly, this program can be a very useful workhorse. In addition to c
 
 + **-datatype spec**<br>specify output image data type. Valid choices are: float32, float32le, float32be, float64, float64le, float64be, int64, uint64, int64le, uint64le, int64be, uint64be, int32, uint32, int32le, uint32le, int32be, uint32be, int16, uint16, int16le, uint16le, int16be, uint16be, cfloat32, cfloat32le, cfloat32be, cfloat64, cfloat64le, cfloat64be, int8, uint8, bit.
 
-#### DW gradient encoding options
+#### DW gradient table import options
 
 + **-grad encoding**<br>specify the diffusion-weighted gradient scheme used in the acquisition. The program will normally attempt to use the encoding stored in the image header. This should be supplied as a 4xN text file with each line is in the format [ X Y Z b ], where [ X Y Z ] describe the direction of the applied gradient, and b gives the b-value in units of s/mm^2.
 
 + **-fslgrad bvecs bvals**<br>specify the diffusion-weighted gradient scheme used in the acquisition in FSL bvecs/bvals format.
 
-+ **-bvalue_scaling mode**<br>specifies whether the b-values should be scaled by the square of the corresponding DW gradient norm, as often required for multi-shell or DSI DW acquisition schemes. The default action can also be set in the MRtrix config file, under the BValueScaling entry. Valid choices are yes/no, true/false, 0/1.
+#### DW gradient table export options
+
++ **-export_grad_mrtrix path**<br>export the diffusion-weighted gradient table to file in MRtrix format
+
++ **-export_grad_fsl bvecs_path bvals_path**<br>export the diffusion-weighted gradient table to files in FSL (bvecs / bvals) format
 
 #### Standard options
 
@@ -60,7 +64,7 @@ If used correctly, this program can be a very useful workhorse. In addition to c
 
 ---
 
-MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
+MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
 
 
 

@@ -50,6 +50,8 @@ overlay.load path<br>  Loads the specified image on the overlay tool.
 
 overlay.opacity value<br>  Sets the overlay opacity to floating value [0-1].
 
+overlay.colourmap index<br>  Sets the colourmap of the overlay as indexed in the colourmap dropdown menu.
+
 tractography.load path<br>  Load the specified tracks file into the tractography tool
 
 capture.folder path<br>  Set the output folder for the screen capture tool
@@ -91,7 +93,7 @@ Tournier, J.-D.; Calamante, F. & Connelly, A. MRtrix: Diffusion tractography in 
 
 ---
 
-MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
+MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
 
 
 

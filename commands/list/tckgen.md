@@ -80,19 +80,19 @@ perform streamlines tractography.
 
 + **-seed_gmwmi seed_image**<br>seed from the grey matter - white matter interface (only valid if using ACT framework)
 
-+ **-seed_dynamic fod_image**<br>determine seed points dynamically using the SIFT model (must NOT provide any other seeding mechanism)
++ **-seed_dynamic fod_image**<br>determine seed points dynamically using the SIFT model (must not provide any other seeding mechanism). Note that while this seeding mechanism improves the distribution of reconstructed streamlines density, it should NOT be used as a substitute for the SIFT method itself.
 
 + **-max_seed_attempts count**<br>set the maximum number of times that the tracking algorithm should attempt to find an appropriate tracking direction from a given seed point
 
 + **-output_seeds path**<br>output the seed location of all successful streamlines to a file
 
-#### DW gradient encoding options
+#### DW gradient table import options
 
 + **-grad encoding**<br>specify the diffusion-weighted gradient scheme used in the acquisition. The program will normally attempt to use the encoding stored in the image header. This should be supplied as a 4xN text file with each line is in the format [ X Y Z b ], where [ X Y Z ] describe the direction of the applied gradient, and b gives the b-value in units of s/mm^2.
 
 + **-fslgrad bvecs bvals**<br>specify the diffusion-weighted gradient scheme used in the acquisition in FSL bvecs/bvals format.
 
-+ **-bvalue_scaling mode**<br>specifies whether the b-values should be scaled by the square of the corresponding DW gradient norm, as often required for multi-shell or DSI DW acquisition schemes. The default action can also be set in the MRtrix config file, under the BValueScaling entry. Valid choices are yes/no, true/false, 0/1.
++ **-bvalue_scaling mode**<br>specifies whether the b-values should be scaled by the square of the corresponding DW gradient norm, as often required for multi-shell or DSI DW acquisition schemes. The default action can also be set in the MRtrix config file, under the BValueScaling entry. Valid choices are yes/no, true/false, 0/1 (default: true).
 
 #### Standard options
 
@@ -138,7 +138,7 @@ References based on command-line options:
 
 ---
 
-MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
+MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
 
 
 

@@ -31,7 +31,7 @@ fix a streamlines .tck file where the 'count' field has not been set correctly.
 
 ---
 
-MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
+MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
 
 
 

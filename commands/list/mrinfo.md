@@ -45,9 +45,23 @@ The command can also write the diffusion gradient table from a single input imag
 
 + **-transform**<br>the image transform
 
-+ **-dwgrad**<br>the diffusion-weighting gradient table
++ **-dwgrad**<br>the diffusion-weighting gradient table, as stored in the header (i.e. without any interpretation, scaling of b-values, or normalisation of gradient vectors)
 
-#### Options to export the diffusion weighting gradient table to file
++ **-shells**<br>list the average b-value of each shell
+
++ **-shellcounts**<br>list the number of volumes in each shell
+
+#### DW gradient table import options
+
++ **-grad encoding**<br>specify the diffusion-weighted gradient scheme used in the acquisition. The program will normally attempt to use the encoding stored in the image header. This should be supplied as a 4xN text file with each line is in the format [ X Y Z b ], where [ X Y Z ] describe the direction of the applied gradient, and b gives the b-value in units of s/mm^2.
+
++ **-fslgrad bvecs bvals**<br>specify the diffusion-weighted gradient scheme used in the acquisition in FSL bvecs/bvals format.
+
++ **-bvalue_scaling mode**<br>specifies whether the b-values should be scaled by the square of the corresponding DW gradient norm, as often required for multi-shell or DSI DW acquisition schemes. The default action can also be set in the MRtrix config file, under the BValueScaling entry. Valid choices are yes/no, true/false, 0/1 (default: true).
+
++ **-validate**<br>verify that DW scheme matches the image, and sanitise the information as would normally be done within an MRtrix application (i.e. scaling of b-value by gradient norm, normalisation of gradient vectors)
+
+#### DW gradient table export options
 
 + **-export_grad_mrtrix path**<br>export the diffusion-weighted gradient table to file in MRtrix format
 
@@ -73,7 +87,7 @@ The command can also write the diffusion gradient table from a single input imag
 
 ---
 
-MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
+MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
 
 
 

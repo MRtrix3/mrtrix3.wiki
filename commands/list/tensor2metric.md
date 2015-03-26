@@ -49,7 +49,7 @@ Basser, P. J.; Mattiello, J. & Lebihan, D. MR diffusion tensor spectroscopy and 
 
 ---
 
-MRtrix 0.3.11-267-g100badaa, built Feb 17 2015
+MRtrix 0.3.12-287-g98196f47, built Mar 26 2015
 
 
 
