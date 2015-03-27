@@ -8,4 +8,6 @@
 
 **[[Supported image file formats]]**
 
+**[The MRtrix configuration file](MRtrix-configuration-file)**
 
+- [Full list of configuration options](List-of-configuration-file-options)
