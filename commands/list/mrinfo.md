@@ -87,7 +87,7 @@ The command can also write the diffusion gradient table from a single input imag
 
 ---
 
-MRtrix 0.3.12-289-g9f72836f, built Mar 27 2015
+MRtrix 0.3.12-292-g6f632bc3, built Mar 27 2015
 
 
 

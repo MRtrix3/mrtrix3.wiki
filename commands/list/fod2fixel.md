@@ -57,7 +57,7 @@ Reference for the FOD segmentation method:<br>Smith, R. E.; Tournier, J.-D.; Cal
 
 ---
 
-MRtrix 0.3.12-289-g9f72836f, built Mar 27 2015
+MRtrix 0.3.12-292-g6f632bc3, built Mar 27 2015
 
 
 
