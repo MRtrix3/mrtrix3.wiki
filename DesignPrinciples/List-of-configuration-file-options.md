@@ -142,7 +142,7 @@
     _default: 0 (false)_<br>
     Whether the screen update should synchronise with the monitor's vertical refresh (to avoid tearing artefacts). 
 
-- **rackWriterBufferSize**<br>
+- **TrackWriterBufferSize**<br>
     _default: 16777216_<br>
     The size of the write-back buffer (in bytes) to use when writing track files. MRtrix will store the output tracks in a relatively large buffer to limit the number of write() calls, avoid associated issues such as file fragmentation. 
 
