@@ -36,7 +36,7 @@ Currently, this command's only function is to convert the transformation matrix 
 
 ---
 
-MRtrix 0.3.12-288-g93f2e08e, built Mar 26 2015
+MRtrix 0.3.12-289-g9f72836f, built Mar 27 2015
 
 
 

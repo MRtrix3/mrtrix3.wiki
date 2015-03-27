@@ -40,7 +40,7 @@ Generates an whole brain mask from a DWI image.All diffusion weighted and b=0 vo
 
 ---
 
-MRtrix 0.3.12-288-g93f2e08e, built Mar 26 2015
+MRtrix 0.3.12-289-g9f72836f, built Mar 27 2015
 
 
 
