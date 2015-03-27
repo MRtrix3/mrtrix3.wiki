@@ -19,7 +19,7 @@
     modifier key to select rotate mode in MRView. Valid choices include shift, alt, ctrl, meta (on MacOSX: shift, alt, ctrl, cmd). 
 
 - **NumberOfThreads**<br>
-    _default: nnumber of threads provided by hardware_<br>
+    _default: number of threads provided by hardware_<br>
     set the default number of CPU threads to use for multi-threading. 
 
 - **TerminalColor**<br>
