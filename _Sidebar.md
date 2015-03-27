@@ -19,9 +19,11 @@
 - [Design principles and usage](MRtrix3-general-design-principles)
 - [[Frequently asked questions (FAQ)]]
 - [Full list of MRtrix3 commands](MRtrix3-commands)
+- [The MRtrix configuration file](MRtrix-configuration-file)
 - [[Data Types supported in MRtrix]]
 - [[MRtrix Image formats (.mif & .mih)]]
 - [[MRtrix Sparse image formats (.msf & .msh)]]
+
 
 
 **Discussion topics**
