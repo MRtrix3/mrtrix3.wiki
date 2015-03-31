@@ -19,10 +19,10 @@ The simplest approach to this problem is to build so-called [static executables]
 First, obtain the code and extract or clone it on a modern distribution (Arch, Ubuntu 14.04, Mint 17, ..., potentially with a virtual machine if required). Then, from the main mrtrix3 folder:
 
 ```ShellSession
-$ ./build clean
-$ git pull
-$ ARCH=x86-64 ./configure -static [-nogui]
-$ ./build
+./build clean
+git pull
+ARCH=x86-64 ./configure -static [-nogui]
+./build
 ```
 
 Note that this requires the availability of static versions of the required libraries. This is generally not a problem, most distributions will provide those by default, with the exception of Qt. If you require a static build of MRView, you will most likely need to build a [static version of Qt](http://doc.qt.io/qt-5/linux-deployment.html#building-qt-statically) beforehand. Use the `-nogui` option to skip installation of GUI components, which rely on Qt.
