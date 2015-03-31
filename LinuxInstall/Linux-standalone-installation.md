@@ -23,6 +23,8 @@ $ ./build
 
 Note that this requires the availability of static versions of the required libraries. This is generally not a problem, most distributions will provide those by default, with the exception of Qt. If you require a static build of MRView, you will most likely need to build a [static version of Qt](http://doc.qt.io/qt-5/linux-deployment.html#building-qt-statically) beforehand. 
 
+You can then copy the contents of the `bin/` folder onto target systems, make sure their location is listed in the `PATH`, and start using these commands. 
+
 ## Standalone packager
 
 In the rare cases where the [static build](#Static-build) procedure above doesn't work for you, MRtrix3 now includes the `package_mrtrix` script, which is designed to package an existing and fully-functional installation from one system, so that it can be installed as a self-contained standalone package on another system. What this means is that you can now compile MRtrix3 on a modern distro (within a virtual machine for example), package it up, and install it on any Linux system without worrying about dependencies.
