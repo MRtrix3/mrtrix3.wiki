@@ -1,6 +1,31 @@
 ## Standalone installation on Linux
 
-In some cases, users need to install MRtrix3 on systems running older distributions, over which they have little or no control, for example centrally-managed HPC clusters. In such cases, there genuinely is no way to install the dependencies required to compile and run MRtrix3. To address this problem, MRtrix3 now includes the `package_mrtrix` script, which is designed to package an existing and fully-functional installation from one system, so that it can be installed as a self-contained standalone package on another system. What this means is that you can now compile MRtrix3 on a modern distro (within a virtual machine for example), package it up, and install it on any Linux system without worrying about dependencies.
+In some cases, users need to install MRtrix3 on systems running older distributions, over which they have little or no control, for example centrally-managed HPC clusters. In such cases, there genuinely is no way to install the dependencies required to compile and run MRtrix3. There are two ways to address this problem: [static executables](#Static-build), and the [standalone packager](#Standalone-packager). With both approaches, you can compile MRtrix3 on a modern distro (within a virtual machine for example), package it up, and install it on any Linux system without worrying about dependencies.
+
+## Important: setting the CPU architecture
+
+By default, `configure` will cause the build script to generate code suitable to run on your current CPU (using the `-march=native` option). This means the executables will likely _not run_ on a different CPUs with different instruction sets, resulting in 'illegal instruction' runtime errors. If you intend to run MRtrix3 on a variety of different systems with a range of CPUs, or you have no idea what the CPU is on your target system, it is safest to specify a generic architecture when configuring MRtrix3, before invoking `./build`. For example, assuming a 64-bit build is needed:
+
+    ARCH='x86-64' ./configure
+    ./build
+
+For a 32-bit build, substituting ARCH='i686' or similar should suffice. 
+
+
+## Static build
+
+The simplest approach to this problem is to build so-called [static executables](http://en.wikipedia.org/wiki/Static_library), which have no run-time dependencies. This can be accomplished by generating a static configuration before building the software, using these commands:
+
+```ShellSession
+$ ARCH=x86-64 ./configure -static
+$ ./build
+```
+
+Note that this requires the availability of static versions of the required libraries. This is generally not a problem, most distributions will provide those by default, with the exception of Qt. If you require a static build of MRView, you will most likely need to build a [static version of Qt](http://doc.qt.io/qt-5/linux-deployment.html#building-qt-statically) beforehand. 
+
+## Standalone packager
+
+In the rare cases where the [static build](#Static-build) procedure above doesn't work for you, MRtrix3 now includes the `package_mrtrix` script, which is designed to package an existing and fully-functional installation from one system, so that it can be installed as a self-contained standalone package on another system. What this means is that you can now compile MRtrix3 on a modern distro (within a virtual machine for example), package it up, and install it on any Linux system without worrying about dependencies.
 
 **Note:** this is *not* the recommended way to install MRtrix3, and may not work for your system. This is provided on a best-effort basis, as a convenience for users who genuinely have no alternative. 
 
@@ -8,16 +33,6 @@ In some cases, users need to install MRtrix3 on systems running older distributi
 
 The `package_mrtrix` script is included in the top-level folder of the MRtrix3 package (if you don't have it, use `git pull` to update). In essence, all it does is collate all the dynamic libraries necessary for runtime operation into a single compressed archive, which you can then copy over and extract onto target systems. For a truly standalone installation, you need to add the `-standalone` option, which will also include any system libraries required for runtime operation from your current system, making them available on any target system. 
 
-#### Prerequisites
-
-Before invoking `package_mrtrix`, you need to have already successfully configured and built MRtrix3. 
-
-**Important:** by default, _configure_ will cause the build script to generate code suitable to run on your current CPU (using the `-march=native` option). This means the executables will likely _not run_ on a different CPUs with different instruction sets, resulting in 'illegal instruction' runtime errors. If you intend to run MRtrix3 on a variety of different systems with a range of CPUs, or you have no idea what the CPU is on your target system, it is safest to specify a generic architecture when configuring MRtrix3, before invoking `./build`. For example, assuming a 64-bit build is needed:
-
-    ARCH='x86-64' ./configure
-    ./build
-
-For a 32-bit build, substituting ARCH='i686' or similar should suffice. 
 
 #### Limitations
 
