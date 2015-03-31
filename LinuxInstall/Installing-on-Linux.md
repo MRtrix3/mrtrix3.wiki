@@ -78,9 +78,9 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
 2. Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
 
-3. type `mrview` to check that everything works
+3. Type `mrview` to check that everything works
 
- 
+4. You may also want to have a look through the [MRtrix configuration options](MRtrix-configuration-file), and set anything you think might be required on your system.  
 
 ## Keeping MRtrix3 up to date
 
