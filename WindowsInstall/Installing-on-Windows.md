@@ -80,7 +80,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 
 3. type `mrview` to check that everything works
 
- 
+4. You may also want to have a look through the [MRtrix configuration options](MRtrix-configuration-file), and set anything you think might be required on your system.  
 
 ## Keeping MRtrix3 up to date
 
