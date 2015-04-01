@@ -21,6 +21,7 @@
 [[dwi2adc]]<br>
 [[dwi2fod]]<br>
 [[dwi2mask]]<br>
+[[dwi2noise]]<br>
 [[dwi2qbi]]<br>
 [[dwi2response]]<br>
 [[dwi2tensor]]<br>

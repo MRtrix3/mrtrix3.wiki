@@ -40,11 +40,11 @@ generate an appropriate response function from the image data for spherical deco
 
 #### Thresholds for single-fibre voxel selection
 
-+ **-volume_ratio value**<br>required volume ratio between largest FOD lobe and the sum of all other positive lobes in the voxel
++ **-volume_ratio value**<br>maximal volume ratio between the sum of all other positive lobes in the voxel, and the largest FOD lobe (default = 0.15)
 
-+ **-dispersion_multiplier value**<br>dispersion of FOD lobe must not exceed some threshold as determined by this factor and FOD dispersion statistics. The threshold is: (mean + (multiplier * (mean - min))). Criterion is only applied in second pass of RF estimation.
++ **-dispersion_multiplier value**<br>dispersion of FOD lobe must not exceed some threshold as determined by this multiplier and the FOD dispersion in other single-fibre voxels. The threshold is: (mean + (multiplier * (mean - min))); default = 1.0. Criterion is only applied in second pass of RF estimation.
 
-+ **-integral_multiplier value**<br>integral of FOD lobe must not be outside some range as determined by this factor and FOD lobe integral statistics. The range is: (mean +- (multiplier * stdev)). Criterion is only applied in second pass of RF estimation.
++ **-integral_multiplier value**<br>integral of FOD lobe must not be outside some range as determined by this multiplier and FOD lobe integral in other single-fibre voxels. The range is: (mean +- (multiplier * stdev)); default = 2.0. Criterion is only applied in second pass of RF estimation.
 
 #### Standard options
 
@@ -70,7 +70,7 @@ Tax, C. M.; Jeurissen, B.; Vos, S. B.; Viergever, M. A. & Leemans, A. Recursive 
 
 ---
 
-MRtrix 0.3.12-292-g6f632bc3, built Mar 27 2015
+MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
 
 
 

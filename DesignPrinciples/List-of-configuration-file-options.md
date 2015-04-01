@@ -46,10 +46,6 @@
     _default: 1,1,3_<br>
     The default position vector to use for the light in OpenGL renders 
 
-- **MRTRIX_TMPFILE_PREFIX**<br>
-    _default: `mrtrix-tmp-`_<br>
-    The prefix to use for the basename of temporary files. This will be used to generate a unique filename for the temporary file, by adding random characters to this prefix, followed by a suitable suffix (depending on file type). Note that this prefix can also be manipulated using the `MRTRIX_TMPFILE_PREFIX` environment variable, without editing the config file. 
-
 - **MRViewColourBarHeight**<br>
     _default: 100_<br>
     The height of the colourbar in MRView, in pixels. 
@@ -131,18 +127,22 @@
     A boolean value to indicate whether colours should be used in the terminal. 
 
 - **TmpFileDir**<br>
-    _default: `.`_<br>
+    _default: `/tmp` (on Unix), `.` (on Windows)_<br>
     The prefix for temporary files (as used in pipelines). By default, these files get written to the current folder, which may cause performance issues when operating over distributed file systems. In this case, it may be better to specify `/tmp/` here. 
+
+- **TmpFilePrefix**<br>
+    _default: `mrtrix-tmp-`_<br>
+    The prefix to use for the basename of temporary files. This will be used to generate a unique filename for the temporary file, by adding random characters to this prefix, followed by a suitable suffix (depending on file type). Note that this prefix can also be manipulated using the `MRTRIX_TMPFILE_PREFIX` environment variable, without editing the config file. 
 
 - **ToolbarStyle**<br>
     _default: 2_<br>
     The style of the main toolbar buttons in MRView. See Qt's documentation for Qt::ToolButtonStyle. 
 
-- **VSync**<br>
-    _default: 0 (false)_<br>
-    Whether the screen update should synchronise with the monitor's vertical refresh (to avoid tearing artefacts). 
-
 - **TrackWriterBufferSize**<br>
     _default: 16777216_<br>
     The size of the write-back buffer (in bytes) to use when writing track files. MRtrix will store the output tracks in a relatively large buffer to limit the number of write() calls, avoid associated issues such as file fragmentation. 
+
+- **VSync**<br>
+    _default: 0 (false)_<br>
+    Whether the screen update should synchronise with the monitor's vertical refresh (to avoid tearing artefacts). 
 

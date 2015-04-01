@@ -32,7 +32,7 @@ compute the power contained within each harmonic degree.
 
 ---
 
-MRtrix 0.3.12-292-g6f632bc3, built Mar 27 2015
+MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
 
 
 

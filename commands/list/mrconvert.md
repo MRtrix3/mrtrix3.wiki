@@ -20,10 +20,6 @@ If used correctly, this program can be a very useful workhorse. In addition to c
 
 + **-axes axes**<br>specify the axes from the input image that will be used to form the output image. This allows the permutation, ommission, or addition of axes into the output image. The axes should be supplied as a comma-separated list of axes. Any ommitted axes must have dimension 1. Axes can be inserted by supplying -1 at the corresponding position in the list.
 
-+ **-zero**<br>replace non-finite values with zeros.
-
-+ **-prs**<br>assume that the DW gradients are specified in the PRS frame (Siemens DICOM only).
-
 #### Stride options
 
 + **-stride spec**<br>specify the strides of the output data in memory, as a comma-separated list. The actual strides produced will depend on whether the output image format can support it.
@@ -64,7 +60,7 @@ If used correctly, this program can be a very useful workhorse. In addition to c
 
 ---
 
-MRtrix 0.3.12-292-g6f632bc3, built Mar 27 2015
+MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
 
 
 
