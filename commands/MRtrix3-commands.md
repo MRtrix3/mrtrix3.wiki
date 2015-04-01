@@ -22,7 +22,7 @@ mr | generic image
 mask | binary mask image
 dwi | 4D image assumed to contain DWI data and associated gradient information (either in header or through external enc or bvecs/bvals files)
 sh | 4D image assumed to contain SH coefficients
-amp | 4D image assumed to contain
+amp | 4D image assumed to contain amplitudes sampled on the sphere
 fod | 4D image assumed to contain SH coefficients for the fibre orientation distribution
 dcm | DICOM data
 tck | track file
@@ -32,3 +32,4 @@ fixel | sparse image assumed to contain 3xN_i fixel vectors
 5tt | 4D image assumed to contain 5 x volume fractions
 label | 3D integer image assumed to contain anatomical labels
 warp | 4D image assumed to contain deformation field (3 volumes)
+dir | a text file containing directions as [ az el ] pairs (one per line)
