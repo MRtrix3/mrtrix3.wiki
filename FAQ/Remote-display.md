@@ -46,7 +46,7 @@ anyway...
 
 There are a number of options available to deal with this, each with their
 own idiosyncraties. The simplest is to render locally (option 1), the other
-option require a fair bit of setting up on the server, and potentially also on
+options require a fair bit of setting up on the server, and potentially also on
 the clients. 
 
 #### 1. Use MRView locally
