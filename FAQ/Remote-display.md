@@ -32,7 +32,7 @@ So it is not possible to use `mrview` or `shview` over a standard remote X11
 connection.
 
 
-## Why does MRtrix3 use OpenGL 3.3 if it come with such limitations
+## Why does MRtrix3 use OpenGL 3.3 if it come with such limitations?
 
 Because it's clearly the most future-proof option. The [older OpenGL versions
 are deprecated](https://www.opengl.org/wiki/Fixed_Function_Pipeline), and not
