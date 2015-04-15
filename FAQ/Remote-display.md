@@ -38,7 +38,7 @@ Because it's clearly the most future-proof option. The [older OpenGL versions
 are deprecated](https://www.opengl.org/wiki/Fixed_Function_Pipeline), and not
 recommended for modern applications. The OpenGL 3.3 API is much closer to the
 way modern graphics hardware works, and can therefore provide better
-performance. Finally, as explained above, X11 will eventually no phased out
+performance. Finally, as explained above, X11 will eventually be phased out
 anyway...
 
 
