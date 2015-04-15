@@ -70,7 +70,7 @@ be [SSHFS](http://en.wikipedia.org/wiki/SSHFS), since it shouldn't require any
 additional setup on the server (assuming users already have an SSH account),
 and is readily available on all platforms (using
 [Win-SSHFS](https://code.google.com/p/win-sshfs/) on Windows,
-[OSXFuse](http://osxfuse.github.io/) on Mac).
+[OSXFuse](http://osxfuse.github.io/) on MacOSX).
 
 
 #### 2. Use an OpenGL-capable VNC server
