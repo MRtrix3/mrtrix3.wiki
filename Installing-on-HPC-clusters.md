@@ -6,6 +6,10 @@ Most HPC clusters will run some flavour of GNU/Linux. You should be able to cont
 
 However, it is not uncommon for HPC systems to run stable, and hence relatively old distributions, with outdated dependencies. This is particularly problematic since MRtrix3 relies on recent technologies (C++11, OpenGL 3.3), which are only available on recent distributions. There is therefore a good chance these dependencies simply cannot be installed (certainly not without a huge amount of effort on the part of your sysadmin). In such cases, you can try [building a standalone installation](installing-on-linux#standalone-installation). 
 
+## Remote display
+
+Most people would expect to be able to run MRView on the server using X11 forwarding. Unfortunately, this will not work without some effort - please refer to the [remote display FAQ entry](Remote-display) for details.
+
 ## Configuration 
 
 There are a number of parameters that can be set in the configuration file that are highly relevant in a HPC environment, particularly when the user's home folder is stored over a network-based filesystem (as is often the case). The MRtrix3 configuration file is located either system-wide in `/etc/mrtrix.conf`, and/or in each user's home folder in `~/.mrtrix.conf`. Entries consist of `key: value` entries, one per line, stored as ASCII text. 
