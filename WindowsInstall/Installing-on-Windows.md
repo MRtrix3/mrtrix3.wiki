@@ -31,7 +31,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 
 5. Clone the MRtrix3 repository:
 
-        git clone https://github.com/jdtournier/mrtrix3.git
+        git clone https://github.com/MRtrix3/mrtrix3.git
 
 
 ## Set up Qt5
