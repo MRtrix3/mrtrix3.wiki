@@ -1,4 +1,4 @@
-The `labelconfig` step in [structural connectome construction](https://github.com/jdtournier/mrtrix3/wiki/Structural-connectome-construction) has proven to be a hurdle for many. It may be a 'unique' step in so far as that other software packages probably deal with this step implicitly, but in MRtrix we prefer things to be explicit and modular. So here I'll go through an example to demonstrate exactly what this command does.
+The `labelconfig` step in [[structural connectome construction]] has proven to be a hurdle for many. It may be a 'unique' step in so far as that other software packages probably deal with this step implicitly, but in MRtrix we prefer things to be explicit and modular. So here I'll go through an example to demonstrate exactly what this command does.
 
 ## Worked example
 
