@@ -30,12 +30,12 @@ Support and general discussion is hosted on the [MRtrix3 Google+ Community page]
 
 Note that issues regarding the previous 0.2.X version of MRtrix should still be addressed to the current [NITRC-hosted mailing list](http://www.nitrc.org/mailman/listinfo/mrtrix-discussion).
 
-For development issues and bug reports, please use [MRtrix3's issue tracking page](https://github.com/jdtournier/mrtrix3/issues) on GitHub.
+For development issues and bug reports, please use [MRtrix3's issue tracking page](https://github.com/MRtrix3/mrtrix3/issues) on GitHub.
 
 
 ### Development
 
-For those interested in contributing to MRtrix3, or just using it as a base to develop their own applications, please consult the [Doxygen-generated developer documentation](http://jdtournier.github.io/mrtrix3-dev-doc/).
+For those interested in contributing to MRtrix3, or just using it as a base to develop their own applications, please consult the [Doxygen-generated developer documentation](http://MRtrix3.github.io/mrtrix3-dev-doc/).
 
 
 
@@ -43,7 +43,7 @@ For those interested in contributing to MRtrix3, or just using it as a base to d
 
 If you wish to include results generated using the MRtrix package in a publication, please include a line such as the following to acknowledge this work:
 
-> Fibre-tracking was performed using the MRtrix package (J-D Tournier, Brain Research Institute, Melbourne, Australia, https://github.com/jdtournier/mrtrix3) (Tournier et al. 2012)
+> Fibre-tracking was performed using the MRtrix package (J-D Tournier, Brain Research Institute, Melbourne, Australia, https://github.com/MRtrix3/mrtrix3) (Tournier et al. 2012)
 
 Any other relevant references will be listed on the specific application's page.
 
