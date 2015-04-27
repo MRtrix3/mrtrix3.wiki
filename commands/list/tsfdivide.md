@@ -33,7 +33,7 @@ an application to divide corresponding values in track scalar files
 
 ---
 
-MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
+MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
 
 
 

@@ -9,7 +9,7 @@
 
 convert a set of amplitudes (defined along a set of corresponding directions) to their spherical harmonic representation. The spherical harmonic decomposition is calculated by least-squares linear fitting.
 
-The directions can be defined either as a DW gradient scheme (for example to compute the SH representation of the DW signal) or a set of [az el] pairs as output by the gendir command. The DW gradient scheme or direction set can be supplied within the input image header or using the -gradient or -directions option. Note that if a direction set and DW gradient scheme can be found, the direction set will be used by default.
+The directions can be defined either as a DW gradient scheme (for example to compute the SH representation of the DW signal) or a set of [az el] pairs as output by the dirgen command. The DW gradient scheme or direction set can be supplied within the input image header or using the -gradient or -directions option. Note that if a direction set and DW gradient scheme can be found, the direction set will be used by default.
 
 Note that this program makes use of implied symmetries in the diffusion profile. First, the fact the signal attenuation profile is real implies that it has conjugate symmetry, i.e. Y(l,-m) = Y(l,m)* (where * denotes the complex conjugate). Second, the diffusion profile should be antipodally symmetric (i.e. S(x) = S(-x)), implying that all odd l components should be zero. Therefore, this program only computes the even elements.
 
@@ -24,7 +24,7 @@ The spherical harmonic coefficients are stored as follows. First, since the sign
 
 + **-normalise**<br>normalise the DW signal to the b=0 image
 
-+ **-directions file**<br>the directions corresponding to the input amplitude image used to sample AFD. By default this option is not required providing the direction set is supplied in the amplitude image. This should be supplied as a list of directions [az el], as generated using the gendir command
++ **-directions file**<br>the directions corresponding to the input amplitude image used to sample AFD. By default this option is not required providing the direction set is supplied in the amplitude image. This should be supplied as a list of directions [az el], as generated using the dirgen command
 
 + **-rician noise**<br>correct for Rician noise induced bias, using noise map supplied
 
@@ -64,7 +64,7 @@ The spherical harmonic coefficients are stored as follows. First, since the sign
 
 ---
 
-MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
+MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
 
 
 

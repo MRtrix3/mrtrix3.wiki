@@ -39,7 +39,7 @@ Smith, R. E.; Tournier, J.-D.; Calamante, F. & Connelly, A. Anatomically-constra
 
 ---
 
-MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
+MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
 
 
 

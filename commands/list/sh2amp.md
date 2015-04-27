@@ -3,7 +3,7 @@
     sh2amp [ options ]  input directions output
 
 - *input*: the input image consisting of spherical harmonic (SH) coefficients.
-- *directions*: the list of directions along which the SH functions will be sampled, generated using the gendir command
+- *directions*: the list of directions along which the SH functions will be sampled, generated using the dirgen command
 - *output*: the output image consisting of the amplitude of the SH functions along the specified directions.
 
 ## Description
@@ -45,7 +45,7 @@ Evaluate the amplitude of an image of spherical harmonic functions along the spe
 
 ---
 
-MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
+MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
 
 
 

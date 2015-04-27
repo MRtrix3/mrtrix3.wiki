@@ -40,7 +40,7 @@ Note that if the input image is 4D then the default behaviour is to connect comp
 
 ---
 
-MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
+MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
 
 
 

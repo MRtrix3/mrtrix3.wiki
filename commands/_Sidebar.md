@@ -59,6 +59,7 @@
 [[shconv]]<br>
 [[shview]]<br>
 [[tck2connectome]]<br>
+[[tck2vtk]]<br>
 [[tckedit]]<br>
 [[tckfixcount]]<br>
 [[tckgen]]<br>
@@ -70,6 +71,8 @@
 [[tcksift]]<br>
 [[tckstats]]<br>
 [[tensor2metric]]<br>
+[[testing_diff_data]]<br>
+[[testing_gen_data]]<br>
 [[transformcalc]]<br>
 [[tsfdivide]]<br>
 [[tsfinfo]]<br>

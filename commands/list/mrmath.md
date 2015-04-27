@@ -3,14 +3,14 @@
     mrmath [ options ]  input [ input ... ] operation output
 
 - *input*: the input image.
-- *operation*: the operation to apply, one of: mean, sum, product, rms, var, std, min, max, absmax, magmax.
+- *operation*: the operation to apply, one of: mean, median, sum, product, rms, var, std, min, max, absmax, magmax.
 - *output*: the output image.
 
 ## Description
 
 compute summary statistic on image intensities either across images, or along a specified axis for a single image. Supported operations are:
 
-mean, sum, product, rms (root-mean-square value), var (unbiased variance), std (unbiased standard deviation), min, max, absmax (maximum absolute value), magmax (value with maximum absolute value, preserving its sign).
+mean, median, sum, product, rms (root-mean-square value), var (unbiased variance), std (unbiased standard deviation), min, max, absmax (maximum absolute value), magmax (value with maximum absolute value, preserving its sign).
 
 See also 'mrcalc' to compute per-voxel operations.
 
@@ -39,7 +39,7 @@ See also 'mrcalc' to compute per-voxel operations.
 
 ---
 
-MRtrix 0.3.12-304-g9979917d, built Apr  1 2015
+MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
 
 
 
