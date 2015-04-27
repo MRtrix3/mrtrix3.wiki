@@ -51,11 +51,11 @@ Set up your git environment as per the [Git instructions page](https://help.gith
 
 1. Clone the MRtrix3 repository:
 
-        git clone https://github.com/jdtournier/mrtrix3.git
+        git clone https://github.com/MRtrix3/mrtrix3.git
 
     or if you have set up your SSH keys (for collaborators):
 
-        git clone git@github.com:jdtournier/mrtrix3.git
+        git clone git@github.com:MRtrix3/mrtrix3.git
 
 2. Configure the MRtrix install:
 
