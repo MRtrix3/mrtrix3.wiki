@@ -6,17 +6,17 @@ Parcellations are typically provided as an integer image, where each integer cor
 
 This functionality is provided in the command `labelconfig`. It takes as its input a parcellation image that has been provided by some other software package, and re-configures the label indices; this is done so that the code that actually generates the connectome can be 'dumb and blind', i.e. the integer values at the streamline endpoints correspond to the row & column of the connectome matrix that should be incremented. In addition, this processing chain design provides flexibility in terms of both the source of the parcellation data, and the way in which the user wishes to customise the layout of their connectome.
 
-The operation of the `labelconfig` command is now demonstrated in [its own dedicated page](https://github.com/jdtournier/mrtrix3/wiki/labelconfig-worked-example).
+The operation of the `labelconfig` command is now demonstrated in [its own dedicated page](labelconfig-worked-example).
 
 ## Generating the connectome
 
 The command `tck2connectome` is responsible for converting the tractogram into a connectome matrix, based on the provided parcellation image. By default, the streamline count is used as the connectivity metric; run `tck2connectome -help` to see alternative heuristics / measures.
 
-A factor in structural connectome production commonly overlooked or not reported in the literature is the mechanism used to assign streamlines to grey matter parcels. If done incorrectly this can have a large influence on the resulting connectomes. This is one aspect where [Anatomically-Constrained Tractography (ACT)](https://github.com/jdtournier/mrtrix3/wiki/Anatomically-Constrained-Tractography-(ACT)) really shines; because streamlines can only terminate precisely at the grey matter - white matter interface, within sub-cortical grey matter, or at the inferior edge of the image, this assignment becomes relatively trivial. The default assignment mechanism is a radial search outwards from the streamline termination point, out to a maximum radius of 2mm; and the streamline endpoint is only assigned to the first non-zero node index. If you do not have the image data necessary to use the ACT framework, see the 'No DWI distortion correction available' section below.
+A factor in structural connectome production commonly overlooked or not reported in the literature is the mechanism used to assign streamlines to grey matter parcels. If done incorrectly this can have a large influence on the resulting connectomes. This is one aspect where [Anatomically-Constrained Tractography (ACT)](Anatomically-Constrained-Tractography-(ACT)) really shines; because streamlines can only terminate precisely at the grey matter - white matter interface, within sub-cortical grey matter, or at the inferior edge of the image, this assignment becomes relatively trivial. The default assignment mechanism is a radial search outwards from the streamline termination point, out to a maximum radius of 2mm; and the streamline endpoint is only assigned to the first non-zero node index. If you do not have the image data necessary to use the ACT framework, see the 'No DWI distortion correction available' section below.
 
 ## SIFT and the structural connectome
 
-If you are generating structural connectomes, you should be using [SIFT](https://github.com/jdtournier/mrtrix3/wiki/SIFT). Please refer to the relevant page for details.
+If you are generating structural connectomes, you should be using [[SIFT]]. Please refer to the relevant page for details.
 
 ## Extracting pathways of interest from a connectome
 
