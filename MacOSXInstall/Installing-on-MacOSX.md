@@ -8,7 +8,7 @@ These instructions should allow you to set up MRtrix on MacOSX Mavericks. If you
 
 - Install the GNU Scientific Library - the simplest way is probably via [MacPorts](http://www.macports.org/), although [Homebrew](http://brew.sh/) is another possibility. Alternatively, you can [download the GSL source code and compile it yourself](http://www.brianomeara.info/tutorials/brownie/gsl), it's a fairly quick process. 
 
-- Download and install [Qt 5.4.0](http://download.qt.io/official_releases/qt/5.4/5.4.0/qt-opensource-mac-x64-clang-5.4.0.dmg). We advise you to avoid version 5.2.1, as we have experienced issues with it (if you need to use it, you can try the workaround described in issue [#38](https://github.com/jdtournier/mrtrix3/issues/38). You can choose to install it system-wide or just in your home folder, whichever suits - just remember where you installed it.
+- Download and install [Qt 5.4.0](http://download.qt.io/official_releases/qt/5.4/5.4.0/qt-opensource-mac-x64-clang-5.4.0.dmg). We advise you to avoid version 5.2.1, as we have experienced issues with it (if you need to use it, you can try the workaround described in issue [#38](https://github.com/MRtrix3/mrtrix3/issues/38). You can choose to install it system-wide or just in your home folder, whichever suits - just remember where you installed it.
 
 
 ## Git setup
@@ -22,11 +22,11 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
 1. Clone the MRtrix3 repository:
 
-        git clone https://github.com/jdtournier/mrtrix3.git
+        git clone https://github.com/MRtrix3/mrtrix3.git
 
     or if you have set up your SSH keys (for collaborators):
 
-        git clone git@github.com:jdtournier/mrtrix3.git
+        git clone git@github.com:MRtrix3/mrtrix3.git
 
 2. Make sure the Qt5 tools are in your PATH (and also the GSL ones if not in a standard location):
 
