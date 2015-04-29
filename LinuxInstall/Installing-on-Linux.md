@@ -34,7 +34,7 @@ You may find that your package installer is unable to find the packages listed, 
 
 **Note:** the compiler included in Ubuntu 12.04 and other older distributions is no longer capable of compiling MRtrix3, as it now requires C++11 support. The solution is to use a newer compiler as provided by the [Ubuntu toolchain PPA](https://launchpad.net/~ubuntu-toolchain-r/+archive/ubuntu/test) - follow the link for instructions on how to add the PPA. Once the PPA has been added, you'll need to issue a `sudo apt-get update`, followed by `sudo apt-get install g++-4.9`. You will probably also need to tell `./configure` to use this compiler (see `./configure -help` for further options):
 
-    CXX=g++-4.9 LD=g++4.9 ./configure
+    CXX=g++-4.9 LD=g++-4.9 ./configure
 
 #### If this _really_ doesn't work
 
