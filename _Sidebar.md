@@ -30,4 +30,5 @@
 - [Spherical Harmonic basis is now orthonormal](Orthonormal-SH-basis)
 - [[Dixels and Fixels]]
 - [[afdconnectivity discussion]]
+- [[Response function estimation]]
 
