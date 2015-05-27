@@ -25,7 +25,7 @@ The actual files within these compressed downloads that we will make use of are:
 
 ## Diffusion image processing
 
-1. Convert the diffusion images into a non-compressed format (allows immediate memory-mapping for any command that reads from the image), embed the diffusion gradient encoding information within the image header, and extract only those volumes corresponding to _b_=0 and the largest _b_-value shell:
+1. Convert the diffusion images into a non-compressed format (not strictly necessary, but will make subsequent processing faster), embed the diffusion gradient encoding information within the image header, and extract only those volumes corresponding to _b_=0 and the largest _b_-value shell:
 
    `dwiextract data.nii.gz DWI.mif -fslgrad bvecs bvals -shell 0,3000`
    
