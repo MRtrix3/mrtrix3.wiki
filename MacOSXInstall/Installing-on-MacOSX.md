@@ -28,9 +28,9 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
         git clone git@github.com:MRtrix3/mrtrix3.git
 
-2. Make sure the Qt5 tools are in your PATH (and also the GSL ones if not in a standard location):
+2. Make sure the Qt5 tools are in your PATH, and also the GSL ones if not in a standard location (edit as appropriate):
 
-        export PATH=/path/to/Qt5/5.2.0/clang_64/bin:$PATH
+        export PATH=/path/to/Qt5/5.4.1/clang_64/bin:$PATH
 
 3. Configure the MRtrix install:
 
