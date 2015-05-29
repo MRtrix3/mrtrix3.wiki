@@ -103,7 +103,7 @@ The actual files within these compressed downloads that we will make use of are:
 
 3. Map streamlines to the parcellated image to produce a connectome:
 
-   `tck2connectome 10M_SIFT.tck nodes_fix.mif connectome.csv`
+   `tck2connectome 10M_SIFT.tck nodes_fixSGM.mif connectome.csv`
    
    _Coming soon: Connectome visualisation in MRtrix_
 
