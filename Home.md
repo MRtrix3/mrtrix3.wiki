@@ -8,6 +8,7 @@ MRtrix provides a set of tools to perform diffusion-weighted MRI white matter tr
 * [Anatomically Constrained Tractography (ACT)](Anatomically-Constrained-Tractography-(ACT))
 * [SIFT: Spherical-deconvolution informed filtering of tractograms](SIFT)
 * [Structural connectome construction](Structural-connectome-construction)
+* [Generating a connectome from HCP diffusion & structural data](ISMRM2015-HCP-demonstration)
 
 ### Important considerations
 
