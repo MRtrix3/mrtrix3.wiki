@@ -24,7 +24,7 @@ Work is underway to solve these issues, but there's nothing available yet. For t
 
 The combination of high spatial resolution and high receiver coil density results in a pretty high noise level in the middle of the brain. This in turn can trick an intensity-based segmentation like FSL's FAST into mislabeling things; it just doesn't have the prior information necessary to disentangle what's in there. I haven't looked into this in great detail, but I would very much like to hear if users have discovered more optimal parameters for FAST, or alternative segmentation software, for which they have been impressed by the results.
 
-#### Why does SIFT crashes on my system even though it's got heaps of RAM?
+#### Why does SIFT crash on my system even though it's got heaps of RAM?
 
 The main memory requirement for SIFT is that for every streamline, it must store a list of every [fixel](Dixels-and-Fixels) traversed, with an associated streamline length through each voxel. With a spatial resolution approximately double that of 'standard' DWI, the number of unique fixels traversed by each streamline will go up by a factor of around 3, with a corresponding increase in RAM usage. There is literally nothing I can do to reduce the RAM usage of SIFT; it's fully optimised.
 
