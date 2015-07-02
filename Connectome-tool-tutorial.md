@@ -14,7 +14,7 @@ The connectome still however has a binary appearance; every edge in the connecto
 
 Hopefully, this simple demonstration will be enough to highlight the design principle of this tool, and therefore the frame of mind necessary to use it effectively:
 
-*What _data_ do I want to determine a specific _visual property_ of my connectome?*
+**What _data_ do I want to determine a specific _visual property_ of my connectome?**
 
 There is tremendous power in separating these two entities. For instance, consider a use case where I have performed network-based group statistics, and wish to visualise my result. I may choose to threshold the connectome edges based on statistical significance, but set the width of the connections based on the mean connection strength to get an idea of the density of connections in the detected network, but set the colour of each edge based on the effect size to see which components of the network are most affected. I can even automatically hide any nodes that are not involved in the detected network by selecting "Node visualisation" - "Visibility" - 'Degree >= 1'.
 
