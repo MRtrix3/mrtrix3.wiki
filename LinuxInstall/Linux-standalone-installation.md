@@ -37,7 +37,7 @@ In the rare cases where the [static build](#Static-build) procedure above doesn'
 
 #### What it does
 
-The `package_mrtrix` script is included in the top-level folder of the MRtrix3 package (if you don't have it, use `git pull` to update). In essence, all it does is collate all the dynamic libraries necessary for runtime operation into a single compressed archive, which you can then copy over and extract onto target systems. For a truly standalone installation, you need to add the `-standalone` option, which will also include any system libraries required for runtime operation from your current system, making them available on any target system. 
+The `package_mrtrix` script is included in the top-level folder of the MRtrix3 package (if you don't have it, use `git pull` to update). In essence, all it does is collate all the dynamic libraries necessary for runtime operation into a single folder, which you can then copy over and extract onto target systems. For a truly standalone installation, you need to add the `-standalone` option, which will also include any system libraries required for runtime operation from your current system, making them available on any target system. 
 
 
 #### Limitations
@@ -58,11 +58,7 @@ First, obtain the code and extract or clone it on a modern distribution (Arch, U
     ./build
     ./package_mrtrix -standalone
 
-Then copy the resulting `mrtrix3.tar.gz` file to the desired location on the target system (maybe your own home folder) and type:
-
-    tar xfz mrtrix3.tar.gz
-
-To make the MRtrix3 command available on the command-line, the `bin/` folder needs to be added to your PATH (note this assumes that you're running the BASH shell):
+Then copy the resulting `_package/mrtrix3` folder to the desired location on the target system (maybe your own home folder). To make the MRtrix3 command available on the command-line, the `bin/` folder needs to be added to your PATH (note this assumes that you're running the BASH shell):
 
     export PATH=$(pwd)/mrtrix3/bin:$PATH
 
