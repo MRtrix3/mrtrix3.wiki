@@ -9,6 +9,7 @@
 **Tutorials & Examples**
 - [[Tutorial DWI processing]]
 - [[ISMRM2015 HCP demonstration]]
+- [[Connectome tool tutorial]]
 
 **Advanced Workflows**
 - [[Anatomically Constrained Tractography (ACT)]]
