@@ -25,16 +25,16 @@ The actual files within these compressed downloads that we will make use of are:
 
 ## Diffusion image processing
 
-1. Convert the diffusion images into a non-compressed format (not strictly necessary, but will make subsequent processing faster), embed the diffusion gradient encoding information within the image header, and extract only those volumes corresponding to _b_=0 and the largest _b_-value shell:
+1. Convert the diffusion images into a non-compressed format (not strictly necessary, but will make subsequent processing faster), embed the diffusion gradient encoding information within the image header, extract only those volumes corresponding to _b_=0 and the largest _b_-value shell, re-arrange the data strides to make volume data contiguous in memory for each voxel and convert to floating-point representation (makes data access faster in subsequent commands):
 
-   `dwiextract data.nii.gz DWI.mif -fslgrad bvecs bvals -shell 0,3000`
+   `dwiextract data.nii.gz - -fslgrad bvecs bvals -shell 0,3000 | mrconvert - DWI.mif -datatype float32 -stride 0,0,0,1`
+   
+   (If you are not familiar with the '|' piping symbol, read more about it [here](DesignPrinciples/Unix-Pipelines))
    
 2. Generate a mean _b_=0 image (useful for visualisation):
 
    `dwiextract DWI.mif - -bzero | mrmath - mean meanb0.mif -axis 3`
    
-   (If you are not familiar with the '|' piping symbol, read more about it [here](DesignPrinciples/Unix-Pipelines))
-
 3. [Estimate the response function](Response-function-estimation); note that we erode the brain mask first, as this prevents voxels near the edge of the brain from potentially being erroneously selected as single-fibre voxels:
 
    `maskfilter nodif_brain_mask.nii.gz erode - -npass 6 | dwi2response DWI.mif response.txt -mask - -lmax 8 -sf sf_mask.mif`
