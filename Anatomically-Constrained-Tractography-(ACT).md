@@ -31,6 +31,8 @@ So far I have had success with using FSL tools to also perform the anatomical im
 
 Once the necessary pre-processing steps are completed, using ACT is simple: just provide the tissue-segmented image to the `tckgen` command using the `-act` option.
 
+In addition, since the propagation and termination of streamlines is primarily handled by the 5TT image, it is no longer necessary to provide a mask using the `-mask` option. In fact, for whole-brain tractography, it is recommend that you _not_ provide such an image when using ACT: depending on the accuracy of the DWI brain mask, its inclusion may only cause erroneous termination of streamlines inside the white matter due to exiting this mask. If the mask encompasses all of the white matter, then its inclusion does not provide any additional information to the tracking algorithm.
+
 ## The 5TT format
 
 When the ACT framework is invoked, it expects the tissue information to be provided in a particular format; this is referred to as the 'five-tissue-type (5TT)' format. This is a 4D, 32-bit floating-point image, where the dimension of the fourth axis is 5. These five volumes correspond to the different tissue types; in all brain voxels, the sum of these three volumes should be 1.0, and outside the brain it should be zero. The tissue type volumes must appear in the following order for the anatomical priors to be applied correctly during tractography:
