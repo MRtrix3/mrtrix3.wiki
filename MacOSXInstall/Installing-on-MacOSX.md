@@ -1,5 +1,19 @@
 These instructions should allow you to set up MRtrix on MacOSX Mavericks. If you have followed these instructions and are running into problems, either with the configure, build or runtime operation of MRtrix3, you may find the [troubleshooting on Linux](troubleshooting-on-MacOSX) page useful. 
 
+## Check requirements
+
+To install MRtrix3, you will need the following: 
+
+- a [C++11](https://en.wikipedia.org/wiki/C%2B%2B11) compliant compiler ([clang](http://clang.llvm.org/) on MacOSX)
+- [Python](https://www.python.org/) version >= 2.6
+- The [zlib](http://www.zlib.net/) compression library
+- The [GNU Scientific Library (GSL)](http://www.gnu.org/software/gsl/)
+- [Qt](http://www.qt.io/) version >= 5.1 _[GUI components only]_ - important: versions prior to this will _not_ work
+
+**IMPORTANT:** to run the GUI components of MRtrix3 (`mrview` & `shview`), you will also need:
+
+- an [OpenGL](https://en.wikipedia.org/wiki/OpenGL) 3.3 compliant graphics card and corresponding software driver - thankfully OpenGL 3.3 is supported across the entire MacOSX range with OS versions >= 10.9.
+
 ## Install Dependencies
 
 - Update MacOSX to version 10.9 (Mavericks) or higher - OpenGL 3.3 will typically not work on older versions
