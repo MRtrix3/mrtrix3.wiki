@@ -1,5 +1,21 @@
 These instructions should allow you to set up MRtrix on Linux. If you have followed these instructions and are running into problems, either with the configure, build or runtime operation of MRtrix3, you may find the [troubleshooting on Linux](troubleshooting-on-Linux) page useful. 
 
+## Check requirements
+
+To install MRtrix3, you will need the following: 
+
+- a [C++11](https://en.wikipedia.org/wiki/C%2B%2B11) compliant compiler (GCC version >= 4.8, clang)
+- [Python](https://www.python.org/) version >= 2.6
+- The [zlib](http://www.zlib.net/) compression library
+- The [GNU Scientific Library (GSL)](http://www.gnu.org/software/gsl/)
+- [Qt](http://www.qt.io/) version >= 4.7 _[GUI components only]_
+
+**IMPORTANT:** to run the GUI components of MRtrix3 (`mrview` & `shview`), you will also need:
+
+- an [OpenGL](https://en.wikipedia.org/wiki/OpenGL) 3.3 compliant graphics card and corresponding software driver
+
+Note that this implies you _cannot run the GUI components over a remote X11 connection_, since it can't support OpenGL 3.3 rendering - see the [remote display section](Remote-display) for details. 
+
 ## Install Dependencies
 
 The installation procedure will depend on your system. Package names may changes between distributions, and between different releases of the same distribution. The commands below are suggestions based on what has been reported to work in the past, but may need to be amended. See below for hints on how to proceed in this case.
