@@ -22,7 +22,7 @@ You may find that your package installer is unable to find the packages listed, 
 
 - git
 
-- your compiler (gcc 4.7 or above, or clang)
+- your compiler (gcc 4.8 or above, or clang)
 
 - Python version >2.6
 
