@@ -8,3 +8,4 @@ If previous versions of Qt were already installed on the system, they can someti
 - `./configure` reports using the older version, but `./build` completes without errors. However, MRView crashes, complaining about OpenGL version not being sufficient.
 - `./configure` reports the correct version of Qt, but `./build` fails with various error messages (typically related to refined macros, with previous definitions elsewhere in the code).
 
+TODO - add solutions...
