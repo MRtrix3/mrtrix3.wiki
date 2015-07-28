@@ -1,5 +1,21 @@
 These instructions should allow you to set up a 64-bit install of MRtrix on Windows.
 
+## Check requirements
+
+To install MRtrix3, you will need the following: 
+
+- a [C++11](https://en.wikipedia.org/wiki/C%2B%2B11) compliant compiler ([MinGW](http://www.mingw.org/) on Windows)
+- [Python](https://www.python.org/) version >= 2.6
+- The [zlib](http://www.zlib.net/) compression library
+- The [GNU Scientific Library (GSL)](http://www.gnu.org/software/gsl/)
+- [Qt](http://www.qt.io/) version >= 4.7 _[GUI components only]_
+
+Note: all of these dependencies are included in the Qt installation, apart from the GSL. 
+
+**IMPORTANT:** to run the GUI components of MRtrix3 (`mrview` & `shview`), you will also need:
+
+- an [OpenGL](https://en.wikipedia.org/wiki/OpenGL) 3.3 compliant graphics card and corresponding software driver
+
 ## Install dependencies
 
 1. Download the required dependencies. To extract these archives, you'll need to use a suitable utility, such as [IZArc](http://www.izarc.org/), the [7-zip utility](http://www.7-zip.org/), or its command-line equivalent [p7zip](http://p7zip.sourceforge.net/):
