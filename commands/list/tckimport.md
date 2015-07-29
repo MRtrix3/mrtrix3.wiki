@@ -36,7 +36,7 @@ All the input tracks will be included into the same output MRtrix track file.
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

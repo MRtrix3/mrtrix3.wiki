@@ -2,7 +2,7 @@
 
     mrmath [ options ]  input [ input ... ] operation output
 
-- *input*: the input image.
+- *input*: the input image(s).
 - *operation*: the operation to apply, one of: mean, median, sum, product, rms, var, std, min, max, absmax, magmax.
 - *output*: the output image.
 
@@ -39,7 +39,7 @@ See also 'mrcalc' to compute per-voxel operations.
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

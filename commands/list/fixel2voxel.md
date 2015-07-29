@@ -3,12 +3,12 @@
     fixel2voxel [ options ]  fixel_in operation image_out
 
 - *fixel_in*: the input sparse fixel image.
-- *operation*: the operation to apply, one of: mean, sum, product, rms, var, std, min, max, absmax, magmax, count, complexity, sf, dec_unit, dec_scaled, split.
+- *operation*: the operation to apply, one of: mean, sum, product, rms, var, std, min, max, absmax, magmax, count, complexity, sf, dec_unit, dec_scaled, split_size, split_value, split_dir.
 - *image_out*: the output scalar image.
 
 ## Description
 
-convert a fixel-based sparse-data image into some form of scalar image. This could be: <br>- Some statistic computed across all fixel values within a voxel: mean, sum, product, rms, var, std, min, max, absmax, magmax<br>- The number of fixels in each voxel: count<br>- Some measure of crossing-fibre organisation: complexity, sf ('single-fibre')<br>- A 4D directionally-encoded colour image: dec_unit, dec_scaled<br>- A 4D scalar image with one 3D volume per fixel value: split
+convert a fixel-based sparse-data image into some form of scalar image. This could be: <br>- Some statistic computed across all fixel values within a voxel: mean, sum, product, rms, var, std, min, max, absmax, magmax<br>- The number of fixels in each voxel: count<br>- Some measure of crossing-fibre organisation: complexity, sf ('single-fibre')<br>- A 4D directionally-encoded colour image: dec_unit, dec_scaled<br>- A 4D scalar image with one 3D volume per fixel: split_size, split_value<br>- A 4D image with three 3D volumes per fixel direction: split_dir
 
 
 ## Options
@@ -39,7 +39,7 @@ Reference for 'complexity' operation:<br>Riffert, T. W.; Schreiber, J.; Anwander
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

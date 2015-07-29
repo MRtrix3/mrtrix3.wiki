@@ -20,7 +20,7 @@ If a DW scheme is contained in the header (or specified separately), and the num
 
 #### Affine transformation options
 
-+ **-linear transform**<br>specify a 4x4 linear transform to apply, in the form of a 4x4 ascii file. Note the standard 'reverse' convention is used, where the transform maps points in the template image to the moving image.
++ **-linear transform**<br>specify a 4x4 linear transform to apply, in the form of a 4x4 ascii file. Note the standard 'reverse' convention is used, where the transform maps points in the template image to the moving image. Note that the reverse convention is still assumed even if no -template image is supplied
 
 + **-flip axes**<br>flip the specified axes, provided as a comma-separated list of indices (0:x, 1:y, 2:z).
 
@@ -38,7 +38,7 @@ If a DW scheme is contained in the header (or specified separately), and the num
 
 #### Non-linear transformation options
 
-+ **-warp image**<br>apply a non-linear transform to the input image. If no template image is supplied, then the input warp will define the output image dimensions.
++ **-warp_df image**<br>apply a non-linear deformation field to the input image. If no template image is supplied, then the input warp will define the output image dimensions.
 
 #### Fibre orientation distribution handling options
 
@@ -84,7 +84,7 @@ If FOD reorientation is being performed:<br>Raffelt, D.; Tournier, J.-D.; Crozie
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

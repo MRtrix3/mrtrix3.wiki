@@ -59,7 +59,7 @@ The command can also write the diffusion gradient table from a single input imag
 
 + **-bvalue_scaling mode**<br>specifies whether the b-values should be scaled by the square of the corresponding DW gradient norm, as often required for multi-shell or DSI DW acquisition schemes. The default action can also be set in the MRtrix config file, under the BValueScaling entry. Valid choices are yes/no, true/false, 0/1 (default: true).
 
-+ **-validate**<br>verify that DW scheme matches the image, and sanitise the information as would normally be done within an MRtrix application (i.e. scaling of b-value by gradient norm, normalisation of gradient vectors)
++ **-raw_dwgrad**<br>do not modify the gradient table from what was found in the image headers. This skips the validation steps normally performed within MRtrix applications (i.e. do not verify that the number of entries in the gradient table matches the number of volumes in the image, do not scale b-values by gradient norms, do not normalise gradient vectors)
 
 #### DW gradient table export options
 
@@ -87,7 +87,7 @@ The command can also write the diffusion gradient table from a single input imag
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

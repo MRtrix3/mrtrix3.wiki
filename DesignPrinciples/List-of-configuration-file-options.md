@@ -1,5 +1,5 @@
 - **AmbientIntensity**<br>
-    _default: 0.4_<br>
+    _default: 0.6_<br>
     The default intensity for the ambient light in OpenGL renders 
 
 - **Analyse.LeftToRight**<br>
@@ -22,8 +22,120 @@
     _default: 1,1,1 (white)_<br>
     The default colour to use for the background in OpenGL panels, notably the SH viewer. 
 
+- **ConnectomeEdgeAssociatedAlphaMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the transparency of edges connected to one selected node 
+
+- **ConnectomeEdgeAssociatedColour**<br>
+    _default: 0.0,0.0,0.0_<br>
+    The colour mixed in to edges connected to one currently selected node 
+
+- **ConnectomeEdgeAssociatedColourFade**<br>
+    _default: 0.5_<br>
+    The fraction of the colour of an edge connected to one selected node determined by the fixed colour 
+
+- **ConnectomeEdgeAssociatedSizeMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the size of edges connected to one selected node 
+
+- **ConnectomeEdgeOtherAlphaMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the transparency of edges not connected to any selected node 
+
+- **ConnectomeEdgeOtherColour**<br>
+    _default: 0.0,0.0,0.0_<br>
+    The colour mixed in to edges not connected to any currently selected node 
+
+- **ConnectomeEdgeOtherColourFade**<br>
+    _default: 0.75_<br>
+    The fraction of the colour of an edge not connected to any selected node determined by the fixed colour 
+
+- **ConnectomeEdgeOtherSizeMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the size of edges not connected to any selected node 
+
+- **ConnectomeEdgeOtherVisibilityOverride**<br>
+    _default: true_<br>
+    Whether or not to force invisibility of edges not connected to any selected node 
+
+- **ConnectomeEdgeSelectedAlphaMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the transparency of edges connected to two selected nodes 
+
+- **ConnectomeEdgeSelectedColour**<br>
+    _default: 0.9,0.9,1.0_<br>
+    The colour used to highlight the edges connected to two currently selected nodes 
+
+- **ConnectomeEdgeSelectedColourFade**<br>
+    _default: 0.5_<br>
+    The fraction of the colour of an edge connected to two selected nodes determined by the fixed selection highlight colour 
+
+- **ConnectomeEdgeSelectedSizeMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the size of edges connected to two selected nodes 
+
+- **ConnectomeEdgeSelectedVisibilityOverride**<br>
+    _default: false_<br>
+    Whether or not to force visibility of edges connected to two selected nodes 
+
+- **ConnectomeNodeAssociatedAlphaMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the transparency of nodes associated with a selected node 
+
+- **ConnectomeNodeAssociatedColour**<br>
+    _default: 0.0,0.0,0.0_<br>
+    The colour mixed in to those nodes associated with any selected node 
+
+- **ConnectomeNodeAssociatedColourFade**<br>
+    _default: 0.5_<br>
+    The fraction of the colour of an associated node determined by the fixed associated highlight colour 
+
+- **ConnectomeNodeAssociatedSizeMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the size of nodes associated with a selected node 
+
+- **ConnectomeNodeOtherAlphaMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the transparency of nodes not currently selected nor associated with a selected node 
+
+- **ConnectomeNodeOtherColour**<br>
+    _default: 0.0,0.0,0.0_<br>
+    The colour mixed in to those nodes currently not selected nor associated with any selected node 
+
+- **ConnectomeNodeOtherColourFade**<br>
+    _default: 0.75_<br>
+    The fraction of the colour of an unselected, non-associated node determined by the fixed not-selected highlight colour 
+
+- **ConnectomeNodeOtherSizeMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the size of nodes not currently selected nor associated with a selected node 
+
+- **ConnectomeNodeOtherVisibilityOverride**<br>
+    _default: false_<br>
+    Whether or not nodes are forced to be invisible when not selected or associated with any selected node 
+
+- **ConnectomeNodeSelectedAlphaMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the transparency of selected nodes 
+
+- **ConnectomeNodeSelectedColour**<br>
+    _default: 1.0,1.0,1.0_<br>
+    The colour used to highlight those nodes currently selected 
+
+- **ConnectomeNodeSelectedColourFade**<br>
+    _default: 0.75_<br>
+    The fraction of the colour of a selected node determined by the fixed selection highlight colour 
+
+- **ConnectomeNodeSelectedSizeMultiplier**<br>
+    _default: 1.0_<br>
+    The multiplicative factor to apply to the size of selected nodes 
+
+- **ConnectomeNodeSelectedVisibilityOverride**<br>
+    _default: true_<br>
+    Whether or not nodes are forced to be visible when selected 
+
 - **DiffuseIntensity**<br>
-    _default: 0.7_<br>
+    _default: 0.3_<br>
     The default intensity for the diffuse light in OpenGL renders 
 
 - **FailOnWarn**<br>
@@ -37,6 +149,10 @@
 - **IconSize**<br>
     _default: 24_<br>
     The size of the icons in the main MRView toolbar. 
+
+- **ImageBackgroundColour**<br>
+    _default: 0,0,0 (black)_<br>
+    
 
 - **InitialToolBarPosition**<br>
     _default: top_<br>
@@ -66,13 +182,21 @@
     _default: 20_<br>
     The width of the colourbar in MRView, in pixels. 
 
+- **MRViewColourHorizontalPadding**<br>
+    _default: 100_<br>
+    The width in pixels between horizontally adjacent colour bars 
+
 - **MRViewDockFloating**<br>
     _default: 0 (false)_<br>
     Whether Tools should start docked in the main window, or floating (detached from the main window). 
 
 - **MRViewFocusModifierKey**<br>
-    _default: alt (cmd on MacOSX)_<br>
+    _default: meta (cmd on MacOSX)_<br>
     modifier key to select focus mode in MRView. Valid choices include shift, alt, ctrl, meta (on MacOSX: shift, alt, ctrl, cmd). 
+
+- **MRViewMaxNumColourmapRows**<br>
+    _default: 3_<br>
+    The maximal number of rows used to layout a collection of rendered colourbars Note, that all tool-specific colourbars will form a single collection. 
 
 - **MRViewMoveModifierKey**<br>
     _default: shift_<br>
@@ -86,6 +210,10 @@
     _default: 2 points less than the standard system font_<br>
     The point size for the font to use in MRView Tools. 
 
+- **MRViewToolsColourBarPosition**<br>
+    _default: topright_<br>
+    The position of all visible tool colourbars within the main window in MRView. Valid values are: bottomleft, bottomright, topleft, topright. 
+
 - **MSAA**<br>
     _default: 0 (false)_<br>
     How many samples to use for multi-sample anti-aliasing (to improve display quality). 
@@ -95,7 +223,7 @@
     A boolean value to indicate whether bitwise storage of binary data is permitted (most 3rd party software packages don't support bitwise data). If false (the default), data will be stored using more widely supported unsigned 8-bit integers. 
 
 - **NeedOpenGLCoreProfile**<br>
-    _default: 0 (true on MacOSX, false otherwise)_<br>
+    _default: 1 (true)_<br>
     Whether the creation of an OpenGL 3.3 context requires it to be a core profile (needed on newer versions of the ATI drivers on Linux, for instance). 
 
 - **NumberOfThreads**<br>
@@ -104,7 +232,7 @@
 
 - **NumberOfUndos**<br>
     _default: 16_<br>
-    The number of undo operations permitted in the MRView ROI analysis tool 
+    The number of undo operations permitted in the MRView ROI editor tool 
 
 - **ObjectColor**<br>
     _default: 1,1,0 (yellow)_<br>
@@ -115,7 +243,7 @@
     initial buffer size for data in MRtrix sparse image format file (in bytes). 
 
 - **SpecularExponent**<br>
-    _default: 8_<br>
+    _default: 1_<br>
     The default exponent for the specular light in OpenGL renders 
 
 - **SpecularIntensity**<br>

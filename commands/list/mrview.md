@@ -47,9 +47,13 @@ the MRtrix image viewer.
 
 + **-exit**<br>quit MRView
 
-#### ROI Analysis tool options
+#### Debugging options
 
-+ **-roi.load image**<br>Loads the specified image on the overlay tool.
++ **-fps**<br>Display frames per second, averaged over the last 10 frames. The maximum over the last 3 seconds is also displayed.
+
+#### ROI editor tool options
+
++ **-roi.load image**<br>Loads the specified image on the ROI editor tool.
 
 + **-roi.opacity value**<br>Sets the overlay opacity to floating value [0-1].
 
@@ -65,9 +69,17 @@ the MRtrix image viewer.
 
 + **-tractography.load tracks**<br>Load the specified tracks file into the tractography tool.
 
-#### Vector Plot tool options
+#### ODF tool options
+
++ **-odf.load image**<br>Loads the specified image on the ODF tool.
+
+#### Vector plot tool options
 
 + **-vector.load image**<br>Load the specified MRtrix sparse image file (.msf) into the fixel tool.
+
+#### Connectome tool options
+
++ **-connectome.load image**<br>Loads the specified parcellation image on the connectome tool.
 
 #### Screen Capture tool options
 
@@ -101,11 +113,11 @@ Tournier, J.-D.; Calamante, F. & Connelly, A. MRtrix: Diffusion tractography in 
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 
-**Author:** J-Donald Tournier (d.tournier@brain.org.au) & Dave Raffelt (d.raffelt@brain.org.au)
+**Author:** J-Donald Tournier (d.tournier@brain.org.au), Dave Raffelt (d.raffelt@brain.org.au) and Robert E. Smith (r.smith@brain.org.au)
 
 **Copyright:** Copyright (C) 2008 Brain Research Institute, Melbourne, Australia.
 This is free software; see the source for copying conditions.

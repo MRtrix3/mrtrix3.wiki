@@ -35,7 +35,7 @@ concatenate segmentation results from FSL FAST and FIRST into the 5TT format req
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

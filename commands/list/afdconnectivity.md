@@ -48,7 +48,7 @@ Note that the sum of the AFD is normalised by streamline length to account for s
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

@@ -56,7 +56,7 @@ perform streamlines tractography.
 
 + **-stop**<br>stop propagating a streamline once it has traversed all include regions
 
-+ **-downsample factor**<br>downsample the generated streamlines to reduce output file size
++ **-downsample factor**<br>downsample the generated streamlines to reduce output file size (default is (samples-1) for iFOD2, 1 for all other algorithms)
 
 #### Anatomically-Constrained Tractography options
 
@@ -134,11 +134,11 @@ References based on command-line options:
 
 * -act, -backtrack, -seed_gmwmi:<br>Smith, R. E.; Tournier, J.-D.; Calamante, F. & Connelly, A. Anatomically-constrained tractography: Improved diffusion MRI streamlines tractography through effective use of anatomical information. NeuroImage, 2012, 62, 1924-1938
 
-* -seed_dynamic:<br>Smith, R. E.; Tournier, J.-D.; Calamante, F. & Connelly, A. SIFT: Spherical-deconvolution informed filtering of tractograms. NeuroImage, 2013, 67, 298-312
+* -seed_dynamic:<br>Smith, R. E.; Tournier, J.-D.; Calamante, F. & Connelly, A. SIFT2: Enabling dense quantitative assessment of brain white matter connectivity using streamlines tractography. NeuroImage, 2015, 119, 338-351
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

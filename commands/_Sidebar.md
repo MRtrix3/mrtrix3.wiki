@@ -10,6 +10,7 @@
 [[5ttgen]]<br>
 [[afdconnectivity]]<br>
 [[amp2sh]]<br>
+[[connectome2tck]]<br>
 [[dcmedit]]<br>
 [[dcminfo]]<br>
 [[dirflip]]<br>
@@ -33,9 +34,12 @@
 [[fod2fixel]]<br>
 [[gen_planar_ROI]]<br>
 [[label2colour]]<br>
+[[label2mesh]]<br>
 [[labelconfig]]<br>
 [[maskfilter]]<br>
 [[mesh2pve]]<br>
+[[meshconvert]]<br>
+[[meshfilter]]<br>
 [[mrcalc]]<br>
 [[mrcat]]<br>
 [[mrclusterstats]]<br>
@@ -45,6 +49,7 @@
 [[mrfilter]]<br>
 [[mrinfo]]<br>
 [[mrmath]]<br>
+[[mrmesh]]<br>
 [[mrresize]]<br>
 [[mrstats]]<br>
 [[mrthreshold]]<br>
@@ -66,13 +71,12 @@
 [[tckimport]]<br>
 [[tckinfo]]<br>
 [[tckmap]]<br>
-[[tcknodeextract]]<br>
 [[tcknormalise]]<br>
+[[tcksample]]<br>
 [[tcksift]]<br>
+[[tcksift2]]<br>
 [[tckstats]]<br>
 [[tensor2metric]]<br>
-[[testing_diff_data]]<br>
-[[testing_gen_data]]<br>
 [[transformcalc]]<br>
 [[tsfdivide]]<br>
 [[tsfinfo]]<br>

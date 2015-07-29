@@ -32,6 +32,8 @@ perform various editing operations on track files.
 
 + **-downsample ratio**<br>increase the density of points along the length of the streamline by some factor (decreases required storage space)
 
++ **-out_ends_only**<br>only output the two endpoints of each streamline
+
 #### Streamline count truncation options
 
 + **-number count**<br>set the desired number of selected streamlines to be propagated to the output file
@@ -45,6 +47,8 @@ perform various editing operations on track files.
 + **-minweight value**<br>set the minimum weight of any streamline
 
 + **-inverse**<br>output the inverse selection of streamlines based on the criteria provided, i.e. only those streamlines that fail at least one criterion will be written to file.
+
++ **-test_ends_only**<br>only test the ends of each streamline against the provided include/exclude ROIs
 
 + **-tck_weights_in path**<br>specify a text scalar file containing the streamline weights
 
@@ -70,7 +74,7 @@ perform various editing operations on track files.
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

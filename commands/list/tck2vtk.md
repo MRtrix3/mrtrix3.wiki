@@ -36,7 +36,7 @@ convert a track file to a vtk format, cave: coordinates are in XYZ coordinates n
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

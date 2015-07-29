@@ -1,17 +1,18 @@
 ## Synopsis
 
-    testing_diff_data [ options ]  data1 data2 tolerance
+    label2mesh [ options ]  nodes_in mesh_out
 
-- *data1*: the output image.
-- *data2*: the output image.
-- *tolerance*: the amount of signal difference to consider acceptable
+- *nodes_in*: the input node parcellation image
+- *mesh_out*: the output mesh file
 
 ## Description
 
-compare two images for differences, within specified tolerance.
+generate meshes from a label image.
 
 
 ## Options
+
++ **-blocky**<br>generate 'blocky' meshes with precise delineation of voxel edges, rather than the default Marching Cubes approach
 
 #### Standard options
 
@@ -33,11 +34,11 @@ compare two images for differences, within specified tolerance.
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 
-**Author:** J-Donald Tournier (jdtournier@gmail.com)
+**Author:** Robert E. Smith (r.smith@brain.org.au)
 
 **Copyright:** Copyright (C) 2008 Brain Research Institute, Melbourne, Australia.
 This is free software; see the source for copying conditions.

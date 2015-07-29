@@ -2,7 +2,7 @@
 
     mesh2pve [ options ]  source template output
 
-- *source*: the mesh file (currently only .vtk files are supported)
+- *source*: the mesh file; note vertices must be defined in realspace coordinates
 - *template*: the template image
 - *output*: the output image
 
@@ -12,8 +12,6 @@ convert a mesh surface to a partial volume estimation image.
 
 
 ## Options
-
-+ **-first source_image**<br>indicates that the mesh file is provided by FSL FIRST, so the vertex locations need to be transformed accordingly (must provide the input image to FIRST)
 
 #### Standard options
 
@@ -39,7 +37,7 @@ Smith, R. E.; Tournier, J.-D.; Calamante, F. & Connelly, A. Anatomically-constra
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

@@ -8,7 +8,7 @@
 
 ## Description
 
-prepare a parcellated image for connectome construction by modifying the image values; typically this involves making the parcellation intensities increment from 1 to coincide with rows and columns of a matrix. The configuration file passed as the second argument specifies the indices that should be assigned to different structures; examples of such configuration files are provided in src//dwi//tractography//connectomics//example_configs//
+prepare a parcellated image for connectome construction by modifying the image values; typically this involves making the parcellation intensities increment from 1 to coincide with rows and columns of a matrix. The configuration file passed as the second argument specifies the indices that should be assigned to different structures; examples of such configuration files are provided in src//connectome//config//
 
 
 ## Options
@@ -45,7 +45,7 @@ prepare a parcellated image for connectome construction by modifying the image v
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 

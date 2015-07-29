@@ -33,6 +33,8 @@ generate a connectome matrix from a streamlines file and a node parcellation ima
 
 + **-keep_unassigned**<br>By default, the program discards the information regarding those streamlines that are not successfully assigned to a node pair. Set this option to keep these values (will be the first row/column in the output matrix)
 
++ **-assignments path**<br>write the node assignments of each streamline to a file
+
 + **-zero_diagonal**<br>set all diagonal entries in the matrix to zero <br>(these represent streamlines that connect to the same node at both ends)
 
 #### Standard options
@@ -55,7 +57,7 @@ generate a connectome matrix from a streamlines file and a node parcellation ima
 
 ---
 
-MRtrix 0.3.12-365-ged27dfbe, built Apr 27 2015
+MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
 
 
 
