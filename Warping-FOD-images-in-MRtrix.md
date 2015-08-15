@@ -2,20 +2,22 @@ Registration tools in MRtrix are under development. However, you can currently w
 
 Please note that image warping and FOD reorientation are currently only available in the [updated_syntax](https://github.com/MRtrix3/mrtrix3/tree/updated_syntax) branch. Also note that branch is under development and therefore only some MRtrix commands are available. 
 
-**To change the git branch**:
+
+###To change the git branch:
 
 1. `git fetch`
 2. `git checkout updated_syntax`
 3. `./configure && ./build`
 
-**To warp a FOD image using transformations generated from another package:**
 
-1. Generate an identity warp using the input moving image (i.e. the image you wish to warp):
+###To warp a FOD image using transformations generated from another package:
+
+1. **Generate an identity warp** using the input moving image (i.e. the image you wish to warp):
     ```
 warpinit input_fod_image.mif identity_warp[].nii
 ````
 
-2. Transform the identity warp using your registration of choice to compute a MRtrix compatible deformation field. For example if you are using the ANTs registration package:
+2. **Compute a MRtrix compatible warp** by transforming the identity warp using your registration of choice. For example if you are using the ANTs registration package:
    ```bash
 for i in {0..2}; 
   do
@@ -23,9 +25,14 @@ for i in {0..2};
 done
 ```
 
-3. Warp the FOD image using MRtrix. Note that FOD reorientation will automatically be applied if the number of volumes in the 4th dimension equals the number of coefficients in an antipodally symmetric spherical harmonic series (i.e. 6, 15, 28 etc). Also note that [FOD modulation](http://www.ncbi.nlm.nih.gov/pubmed/22036682) can be applied using the `-modulation`. This preserves the total apparent fibre density across the width of each bundle before and after warping.
+3. **Correct the mrtrix warp**. When transforming `identity_warp.nii` and producing the mrtrix_warp images, most registration packages will output 0.0 as the default value when the transformation maps outside the input image. This will result in many voxels in the output mrtrix_warp (which is a deformation field) pointing to the origin (0.0, 0.0, 0,0), particularly around the edge of the warp if an affine registration was performed. To correct this and convert all voxels with 0.0,0.0,0.0 to nan,nan,nan (suitable for `mrtransform`):
     ```
-mrtransform input_fod_image.mif -warp mrtrix_warp[].nii warped_fod_image.mif
+warpcorrect mrtrix_warp[].nii mrtrix_warp_corrected.mif
+```
+
+4. **Warp the FOD image**. Note that FOD reorientation will automatically be applied if the number of volumes in the 4th dimension equals the number of coefficients in an antipodally symmetric spherical harmonic series (i.e. 6, 15, 28 etc). Also note that [FOD modulation](http://www.ncbi.nlm.nih.gov/pubmed/22036682) can be applied using the `-modulation`. This preserves the total apparent fibre density across the width of each bundle before and after warping.
+    ```
+mrtransform input_fod_image.mif -warp mrtrix_warp_corrected.mif warped_fod_image.mif
 ```
 
  
