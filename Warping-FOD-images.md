@@ -20,9 +20,9 @@ warpinit input_fod_image.mif identity_warp[].nii
 2. **Compute a MRtrix compatible warp** by transforming the identity warp using your registration of choice. For example if you are using the ANTs registration package:
    ```bash
 for i in {0..2}; 
-  do
+  do;
     WarpImageMultiTransform 3 identity_warp${i}.nii mrtrix_warp{i}.nii -R template.nii ants_warp.nii ants_affine.txt;
-done
+done;
 ```
 
 3. **Correct the mrtrix warp**. When transforming `identity_warp.nii` and producing the mrtrix_warp images, most registration packages will output 0.0 as the default value when the transformation maps outside the input image. This will result in many voxels in the output mrtrix_warp (which is a deformation field) pointing to the origin (0.0, 0.0, 0,0), particularly around the edge of the warp if an affine registration was performed. To correct this and convert all voxels with 0.0,0.0,0.0 to nan,nan,nan (suitable for `mrtransform`):
