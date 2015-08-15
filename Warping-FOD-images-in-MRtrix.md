@@ -3,14 +3,14 @@ Registration tools in MRtrix are under development. However, you can currently w
 Please note that image warping and FOD reorientation are currently only available in the [updated_syntax](https://github.com/MRtrix3/mrtrix3/tree/updated_syntax) branch. Also note that branch is under development and therefore only some MRtrix commands are available. 
 
 
-###To change the git branch:
+**To change the git branch:**
 
 1. `git fetch`
 2. `git checkout updated_syntax`
 3. `./configure && ./build`
 
 
-###To warp a FOD image using transformations generated from another package:
+**To warp a FOD image using transformations generated from another package:**
 
 1. **Generate an identity warp** using the input moving image (i.e. the image you wish to warp):
     ```
