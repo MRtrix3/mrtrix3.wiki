@@ -1,5 +1,3 @@
-## Warping FOD images in MRtrix
-
 Registration tools in MRtrix are under development. However, you can currently warp images using non-linear transformations generated from any other registration package using `mrtransform`. This can be useful if you wish to spatially normalise FOD images that require reorientation of each FOD. Reorientation is currently performed in `mrtransform` using [apodised point spread reorientation](http://www.ncbi.nlm.nih.gov/pubmed/22183751).
 
 Please note that image warping and FOD reorientation are currently only available in the [updated_syntax](https://github.com/MRtrix3/mrtrix3/tree/updated_syntax) branch. Also note that branch is under development and therefore only some MRtrix commands are available. 
