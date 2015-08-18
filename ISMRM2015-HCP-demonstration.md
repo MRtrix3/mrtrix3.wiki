@@ -73,7 +73,7 @@ The actual files within these compressed downloads that we will make use of are:
 
    `labelconfig aparc+aseg.nii.gz fs_default.txt nodes.mif -lut_freesurfer FreeSurferColorLUT.txt`
    
-   The configuration file (`fs_default.txt` in this case) is also a handy text file that provides a structure name for every row / column of the connectome matrix. It is provided as part of MRtrix3, and located at `src/dwi/tractography/connectomics/example_configs/fs_default.txt` within the MRtrix3 folder.
+   The configuration file (`fs_default.txt` in this case) is also a handy text file that provides a structure name for every row / column of the connectome matrix. It is provided as part of MRtrix3, and located at `src/connectome/config/fs_default.txt` within the MRtrix3 folder.
 
 4. Replace FreeSurfer's estimates of sub-cortical grey matter structures with estimates from FSL's FIRST tool:
 
