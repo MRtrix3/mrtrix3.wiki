@@ -66,7 +66,7 @@ As manual selection applies to nodes only, the behaviour for edges is as follows
 
 ### Node visualisation using matrices
 
-When using external data files to control the visual properties of the connectome, mmost commonly _vector files_ will be used to determine visual properties of nodes, and _matrix files_ will be used to determine visual properties of edges. These provide precisely one scalar value per connectome element, and therefore provide a static visual configuration.
+When using external data files to control the visual properties of the connectome, most commonly _vector files_ will be used to determine visual properties of nodes, and _matrix files_ will be used to determine visual properties of edges. These provide precisely one scalar value per connectome element, and therefore provide a static visual configuration.
 
 It is however also possible to set any visual property of the connectome nodes based on a _matrix file_. In this scenario, the values to be drawn from the matrix - and hence their influence on the relevant visual property of the nodes - depends on the _current node selection_. That is: once you select a node of interest, the software extracts the relevant row from the matrix, and uses only that row to influence the node visual property to which it has been assigned. In the case where multiple nodes of interest are selected, an additional drop-down menu is provided, that allows you to prescribe how those multiple rows of matrix data are combined in order to produce a single scalar value per node, which can then be used to influence its relevant visual property.
 
