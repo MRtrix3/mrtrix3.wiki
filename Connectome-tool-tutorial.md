@@ -42,7 +42,7 @@ Rather than drawing a straight line between connected nodes to represent an edge
 
 ### Visualising nodes as triangulated meshes
 
-Although the node parcellations are represented as volumetric segmentations, and we do not yet have support for importing mesh-based parcellations, it is still possible to visualise the conectome nodes using a mesh-based representation. This is done by explicitly converting the vollume of each parcel to a triangulated mesh. The process is as follows:
+Although the node parcellations are represented as volumetric segmentations, and we do not yet have support for importing mesh-based parcellations, it is still possible to visualise the conectome nodes using a mesh-based representation. This is done by explicitly converting the volume of each parcel to a triangulated mesh. The process is as follows:
 
 * Compute a triangular mesh for each node, and store the results in a single file. The command is called `label2mesh`. Note that the output file _must_ be in the `.obj` file format: this is the only format currently supported that is capable of storing multiple mesh objects in a single file.
 
