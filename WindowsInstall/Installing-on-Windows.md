@@ -91,12 +91,18 @@ Note: all of these dependencies are included in the Qt installation, apart from 
 1. Set your PATH in the shell startup file:
 
         echo PATH=$(pwd)/bin:$(pwd)/lib:$QTDIR/bin:$GSLDIR/bin:\$PATH >> ~/.bashrc
-
+        
 2. Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
+
+    If, for whatever reason, this file is not being executed when you open a new terminal, you will need to find the location of your Git install, and add the following to the etc/profile file:
+    
+        if [ -f ~/.bashrc ]; then
+          . ~/.bashrc;
+        fi
 
 3. type `mrview` to check that everything works
 
-4. You may also want to have a look through the [MRtrix configuration options](MRtrix-configuration-file), and set anything you think might be required on your system.  
+4. You may also want to have a look through the [MRtrix configuration options](MRtrix-configuration-file), and set anything you think might be required on your system.
 
 ## Keeping MRtrix3 up to date
 
