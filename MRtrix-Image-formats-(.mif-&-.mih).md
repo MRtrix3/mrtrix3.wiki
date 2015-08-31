@@ -51,6 +51,9 @@ All following lines are in the format `key: value`, with the value entry extendi
 
     used to add generic comments to the header. Multiple such entries can be provided. For example: `comment: some information`
 
+- **scaling** [optional] 
+
+    used to specify how intensity values should be scaled, provided as an offset and scale. Voxel values will be read as value_returned = offset + scale * value_read. For example: `scaling: -1,2`. Default is `0,1` (no modification).
 
 ## Tracks file format (.tck)
 
