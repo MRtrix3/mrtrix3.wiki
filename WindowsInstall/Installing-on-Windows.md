@@ -19,7 +19,7 @@ Note: all of these dependencies are included in the Qt installation, apart from 
 ## Install dependencies
 
 1. Download the required dependencies. To extract these archives, you'll need to use a suitable utility, such as [IZArc](http://www.izarc.org/), the [7-zip utility](http://www.7-zip.org/), or its command-line equivalent [p7zip](http://p7zip.sourceforge.net/):
-      * [a 64-bit build of Qt 5.2](http://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/Qt-Builds/x64-Qt-5.2.0%2BQtCreator-3.0.0-%28gcc-4.8.2-seh%29.7z/download) - note this conveniently also includes some of the other required dependencies: the MinGW64 compiler, the pthreads library, zlib, and Python 2.7.
+      * [a 64-bit build of Qt 5.2](http://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/Qt-Builds/x64-Qt-5.2.1%2BQtCreator-3.0.1-%28gcc-4.8.2-seh%29.7z/download) - note this conveniently also includes some of the other required dependencies: the MinGW64 compiler, the pthreads library, zlib, and Python 2.7.
       * [the GNU Scientific Library](http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/Binaries%20%2864-bit%29/gsl-1.15-x64.7z/download)
       
 2. Extract these dependencies into the same folder, for example YourDesktop\MRtrix3. 
