@@ -1,4 +1,4 @@
-These instructions should allow you to set up a 64-bit install of MRtrix on Windows using MSYS2.
+These instructions should allow you to set up a 64-bit install of MRtrix on Windows using [MSYS2](http://sourceforge.net/p/msys2/wiki/MSYS2%20introduction/).
 
 ## Install and update MSYS2
 
