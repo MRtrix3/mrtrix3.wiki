@@ -57,7 +57,7 @@ Note: all of these dependencies are included in the Qt installation, apart from 
 1. Update the Qt libraries to use their new path - this is necessary for Qt to find its plugins/ and other folders, without which it simply won't work (note you'll need to run this again if you ever move the Qt folder anywhere else). From the same Git Bash terminal, type (or copy/paste) the following:
 
         cd Qt-5.2.0-x86_64
-        qtbinpatcher --verbose --nobackup
+        ./qtbinpatcher --verbose --nobackup
 
 
 
