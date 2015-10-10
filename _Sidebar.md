@@ -10,6 +10,7 @@
 - [[Tutorial DWI processing]]
 - [[ISMRM2015 HCP demonstration]]
 - [[Connectome tool tutorial]]
+- [[Advanced debugging]]
 
 **Advanced Workflows**
 - [[Anatomically Constrained Tractography (ACT)]]
@@ -25,8 +26,6 @@
 - [[Data Types supported in MRtrix]]
 - [[MRtrix Image formats (.mif & .mih)]]
 - [[MRtrix Sparse image formats (.msf & .msh)]]
-
-
 
 **Discussion topics**
 - [Spherical Harmonic basis is now orthonormal](Orthonormal-SH-basis)
