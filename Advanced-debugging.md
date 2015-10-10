@@ -3,22 +3,17 @@
 On rare occasions, a user may encounter a critical error (e.g. "Segmentation fault") within an MRtrix command that does not give sufficient information to identify the cause of the problem, and that the developers are unable to reproduce. In these cases, we will often ask to be provided with example data that can consistently reproduce the problem in order to localise the issue. An alternative is for the user to perform an initial debugging experiment, and provide us with the resulting information. The instructions for doing so are below.
 
 1. If required, install `gdb`; the GNU Debugging Tool
-
 (specific instructions for this installation will depend on the operating system)
 
 2. Configure and compile MRtrix in debug mode:
-
 ```
 ./configure -debug debug
 ./build debug
 ```
-
 Note that this compilation will reside _alongside_ your existing MRtrix installation, but will not interfere with it in any way. Commands that are compiled in debug mode will have the `__debug` suffix added.
 
 3. Execute the problematic command within `gdb`:
-
 `gdb --args command__debug (arguments) (-options)`
-
 From the command that is causing a problem, add `gdb --args` to the beginning of the line, and add `__debug` to the name of the MRtrix command. Include all of the file paths, options etc. that you used previously when the problem occurred.
 
 4. Type `r` and hit ENTER to run the command.
