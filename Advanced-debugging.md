@@ -5,11 +5,9 @@ On rare occasions, a user may encounter a critical error (e.g. "Segmentation fau
 1. If required, install `gdb`; the GNU Debugging Tool
 (specific instructions for this installation will depend on the operating system)
 
-2. Configure and compile MRtrix in debug mode:
-```
-./configure -debug debug
-./build debug
-```
+2. _Make sure_ you are using the most up-to-date MRtrix code! (`git pull`)
+
+2. Configure and compile MRtrix in debug mode: `./configure -debug debug; ./build debug`
 Note that this compilation will reside _alongside_ your existing MRtrix installation, but will not interfere with it in any way. Commands that are compiled in debug mode will have the `__debug` suffix added.
 
 3. Execute the problematic command within `gdb`:
