@@ -53,7 +53,7 @@ These instructions should allow you to set up a 64-bit install of MRtrix on Wind
 
 1. Set your PATH in the shell startup file:
 
-        echo PATH=$(pwd)/bin:$(pwd)/lib:$PATH >> ~/.bashrc
+        echo "export PATH=$(pwd)/bin:$(pwd)/lib:\$PATH" >> ~/.bashrc
         
 2. Close the terminal and start another one to ensure the startup file is read
 
