@@ -20,9 +20,9 @@ To install MRtrix3, you will need the following:
 
 - Install XCode from the Apple Store
 
-- Install the GNU Scientific Library - the simplest way is probably via [MacPorts](http://www.macports.org/), although [Homebrew](http://brew.sh/) is another possibility. Alternatively, you can [download the GSL source code and compile it yourself](http://www.brianomeara.info/tutorials/brownie/gsl), it's a fairly quick process. 
+- Install the GNU Scientific Library - the simplest way is probably via [MacPorts](http://www.macports.org/), although [Homebrew](http://brew.sh/) is another possibility: `brew install gsl`. Alternatively, you can [download the GSL source code and compile it yourself](http://www.brianomeara.info/tutorials/brownie/gsl), it's a fairly quick process. 
 
-- Download and install [the latest version of Qt5](http://download.qt.io/official_releases/qt/) - you need to select the file labelled `qt-opensource-mac-x64-clang-5.X.X.dmg`. Note that you need to use at least Qt 5.1, since earlier versions don't support OpenGL 3.3. We advise you to use the latest version (5.5.0 as of the last update). You can choose to install it system-wide or just in your home folder, whichever suits - just remember where you installed it.
+- Download and install [the latest version of Qt5](http://download.qt.io/official_releases/qt/) - you need to select the file labelled `qt-opensource-mac-x64-clang-5.X.X.dmg`. Note that you need to use at least Qt 5.1, since earlier versions don't support OpenGL 3.3. We advise you to use the latest version (5.5.0 as of the last update). You can choose to install it system-wide or just in your home folder, whichever suits - just remember where you installed it. If you installed Qt via homebrew (`brew install qt5`) you should find the Qt5 tools in `/usr/local/Cellar/qt5/5.X.X/bin`. 
 
 
 ## Git setup
@@ -44,7 +44,7 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
 2. Make sure the Qt5 tools are in your PATH, and also the GSL ones if not in a standard location (edit as appropriate):
 
-        export PATH=/path/to/Qt5/5.4.1/clang_64/bin:$PATH
+        export PATH=/path/to/Qt5/5.X.X/clang_64/bin:$PATH
 
 3. Configure the MRtrix install:
 
