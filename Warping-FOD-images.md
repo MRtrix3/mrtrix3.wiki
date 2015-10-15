@@ -1,13 +1,13 @@
 Registration tools in MRtrix are under development. However, you can currently warp images using non-linear transformations generated from any other registration package using `mrtransform`. This can be useful if you wish to spatially normalise FOD images that require reorientation of each FOD. Reorientation is currently performed in `mrtransform` using [apodised point spread reorientation](http://www.ncbi.nlm.nih.gov/pubmed/22183751).
 
-Please note that image warping and FOD reorientation are currently only available in the [updated_syntax](https://github.com/MRtrix3/mrtrix3/tree/updated_syntax) branch. Also note that branch is under development and therefore only some MRtrix commands are available. 
+Please note that image warping and FOD reorientation are currently only available in the [updated_syntax](https://github.com/MRtrix3/mrtrix3/tree/updated_syntax) branch. Also note that this branch is currently under development and has not yet been tested thoroughly on Windows or Mac. The updated_syntax will branch will be merged with master in the near future, however for now we recommend cloning this branch into a separate folder. 
 
+**Clone the git branch:**
 
-**To change the git branch:**
-
-1. `git fetch`
-2. `git checkout updated_syntax`
-3. `./configure && ./build`
+1. Install [Eigen](http://eigen.tuxfamily.org/) dependency: `sudo apt-get install libeigen3-dev` (Ubuntu)
+2. `git clone -b updated_syntax https://github.com/MRtrix3/mrtrix3.git mrtrix3_updated`
+3. `cd mrtrix3_updated`
+4. `./configure && ./build`
 
 
 **To warp a FOD image using transformations generated from another package:**
