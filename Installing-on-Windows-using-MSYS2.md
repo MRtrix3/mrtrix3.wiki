@@ -10,7 +10,7 @@ To install MRtrix3, you will need the following:
 - The [GNU Scientific Library (GSL)](http://www.gnu.org/software/gsl/)
 - [Qt](http://www.qt.io/) version >= 4.7 _[GUI components only]_
 
-**Note: all of these dependencies are installed below by the MSYS2 package manager. **
+**Note: all of these dependencies are installed below by the MSYS2 package manager.**
 
 **IMPORTANT:** to run the GUI components of MRtrix3 (`mrview` & `shview`), you will also need:
 
