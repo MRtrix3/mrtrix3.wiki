@@ -1,5 +1,21 @@
 These instructions should allow you to set up a 64-bit install of MRtrix on Windows using [MSYS2](http://sourceforge.net/p/msys2/wiki/MSYS2%20introduction/).
 
+## Check requirements
+
+To install MRtrix3, you will need the following: 
+
+- a [C++11](https://en.wikipedia.org/wiki/C%2B%2B11) compliant compiler
+- [Python](https://www.python.org/) version >= 2.6
+- The [zlib](http://www.zlib.net/) compression library
+- The [GNU Scientific Library (GSL)](http://www.gnu.org/software/gsl/)
+- [Qt](http://www.qt.io/) version >= 4.7 _[GUI components only]_
+
+Note: all of these dependencies are installed below by the MSYS2 package manager. 
+
+**IMPORTANT:** to run the GUI components of MRtrix3 (`mrview` & `shview`), you will also need:
+
+- an [OpenGL](https://en.wikipedia.org/wiki/OpenGL) 3.3 compliant graphics card and corresponding software driver
+
 ## Install and update MSYS2
 
 1. Download and install the most recent 64-bit MSYS2 installer from http://msys2.github.io/ (msys2-x86_64-*.exe).
