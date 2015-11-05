@@ -89,3 +89,13 @@ To install MRtrix3, you will need the following:
         ./configure
 
     and re-run step 1 again.
+
+## Compiling external projects with `msys2`
+
+In `msys2`, the `ln -s` command actually creates a _copy_ of the target, _not_ a symbolic link. By doing so, the build script is unable to identify the location of the MRtrix libraries when trying to compile an external module.
+
+My solution was to use a standard Windows command prompt, with Administrator priveleges: In the file explorer, go to `C:\Windows\system32`, locate the file `cmd.exe`, right-click and select 'Run as administrator'. Within this prompt, use the `mklink` command (note that the argument order passed to `mklink` is reversed with respect to `ln -s`; i.e. provide the location of the link, _then_ the target). Make sure that you provide the _full path_ to both link and target, e.g.:
+
+        mklink C:\msys64\home\username\src\my_project\build C:\msys64\home\username\src\MRtrix3\build
+
+, and `msys64` should be able to interpret the softlink path correctly (confirm with `ls -la`).
