@@ -54,6 +54,14 @@ Firstly, if you are having issues with `dwi2response` or have been under-whelmed
 
 3. Try tweaking the relevant threshold in `dwi2response` and see if you can get the kind of results you're looking for, without resorting to manual ROI editing or tensor-based heuristics.
 
+If you want to see precisely what the FODs look like at any particular iteration, you can also do the following:
+
+1. Run `dwi2response` with the `-info` option.
+
+2. From the terminal, copy the RF coefficients at the start of the iteration of interest, and save them into a text file.
+
+3. Run `dwi2fod` using the response function from step 2.
+
 ## The manual alternative
 
 Since `dwi2response` isn't a one-size-fits-all solution, we have also provided a second command, `sh2response`, that allows users to experiment with their own heuristics for SF mask derivation. As a toy example, here's one way that it could be used in a similar manner to the old FA-based heuristic approach:
@@ -65,4 +73,12 @@ Since `dwi2response` isn't a one-size-fits-all solution, we have also provided a
 * Generate a vector direction image using the tensor model: `tensor2metric tensor.mif -vector dirs.mif`
 
 * Generate a response function: `sh2response dwiSH.mif sf.mif dirs.mif response.txt`
+
+## dwi2response on multi-shell data
+
+`dwi2response` is not designed to operate on multi-shell data; it uses single-shell CSD internally to estimate FODs and reject single-fibre voxels, and will prompt an initial warning if you provide multi-shell data and do not manually specify your shell of interest.
+
+If you are looking to use `dwi2response` to get per-shell response functions _within a single session_ (that is, the shells contain data from the same subject and are sampled on the same voxel grid), then it is not necessarily optimal to just run `dwi2response` separately on each individual shell. It is important here to understand that `dwi2response` is in fact encapsulating two separate steps: _single-fibre voxel selection_, and _DWI signal averaging_ of those single-fibre voxels. From this logic, if it is possible to identify (using any method) a set of voxels believed to each contain a single fibre population, then there is no reason why this set of voxels should be any different from one _b_-value shell to the next. The fact that `dwi2response` gives a different set of voxels when using different _b_-value shells to optimise the single-fibre voxel selection is due to `dwi2response` being imperfect. The number of underlying fibre populations in a given volume of biological WM doesn't magically change when you apply a different _b_-value!
+
+Therefore, in this scenario, I would recommend using whichever shell `dwi2response` works best with (either the highest _b_-value, or around _b_=3000 if the SNR at higher _b_-values is too low) to obtain the single-fibre voxel mask (using the `-sf` option in `dwi2response`), then use the manual approach outlined above to estimate a response function for each shell. In the future, when multi-shell, multi-tissue CSD is released, this process will likely be encapsulated into a convenience script.
 
