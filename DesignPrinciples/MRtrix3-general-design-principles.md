@@ -74,7 +74,7 @@ Options can typically occur anywhere on the command-line, in any order - they do
 
 Options often expect arguments in the form of _number sequences_ or _floating-point lists of numbers_. The former consists or a series of integers separated by commas or colons (no spaces), with colons indicating a range, optionally with an increment (if different from 1). For example:
 
-- `1,4,8` &#8658; [ 1 5 8 ]
+- `1,4,8` &#8658; [ 1 4 8 ]
 - `3,6:12,2` &#8658; [ 3 6 7 8 9 10 11 12 2 ]
 - `1:3:10,8:2:0` &#8658; [ 1 4 7 10 8 6 4 2 0 ]
    
