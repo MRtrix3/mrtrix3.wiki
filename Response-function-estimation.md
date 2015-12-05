@@ -64,9 +64,9 @@ If you want to see precisely what the FODs look like at any particular iteration
 
 ## The manual alternative
 
-Since `dwi2response` isn't a one-size-fits-all solution, we have also provided a second command, `sh2response`, that allows users to experiment with their own heuristics for SF mask derivation. As a toy example, here's one way that it could be used in a similar manner to the old FA-based heuristic approach:
+Since `dwi2response` isn't a one-size-fits-all solution, we have also provided a second command, `sh2response`, that allows users to experiment with their own heuristics for defining both the single-fibre mask, and the fibre directions within those voxels. As a toy example, here's one way that it could be used in a similar manner to the old FA-based heuristic approach:
 
-* Generate an SH representation of your DWI data: `dwi2sh dwi.mif dwiSH.mif`
+* Generate an SH representation of your DWI data: `amp2sh dwi.mif dwiSH.mif`
 
 * Generate a SF mask based on an FA threshold: `maskfilter mask.mif erode - -npass 3 | dwi2tensor dwi.mif tensor.mif -mask -; tensor2metric tensor.mif -fa - | mrthreshold - sf.mif -abs 0.7`
 
