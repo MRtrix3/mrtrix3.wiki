@@ -22,6 +22,7 @@
 - [Design principles and usage](MRtrix3-general-design-principles)
 - [[Frequently asked questions (FAQ)]]
 - [Full list of MRtrix3 commands](MRtrix3-commands)
+- [MRtrix3 python scripts](MRtrix3-scripts)
 - [The MRtrix configuration file](MRtrix-configuration-file)
 - [[Data Types supported in MRtrix]]
 - [[MRtrix Image formats (.mif & .mih)]]
