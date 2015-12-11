@@ -1,24 +1,17 @@
 ## Synopsis
 
-    mrconnect [ options ]  image_in image_out
+    fixeldivide [ options ]  input1 input2 output
 
-- *image_in*: the binary image to be labelled
-- *image_out*: the labelled output image
+- *input1*: the input fixel image.
+- *input2*: the input fixel image.
+- *output*: the output fixel image.
 
 ## Description
 
-Connected component labelling of a binary input image. Each connected component is labelled with a unique integer in order of component size.
-
-Note that if the input image is 4D then the default behaviour is to connect components within each 3D volume (see the -axes option to change this behaviour). 
+Divide two fixel images
 
 
 ## Options
-
-+ **-axes axes**<br>specify which axes should be included in the connected components. By default only the first 3 axes are included. The axes should be provided as a comma-separated list of values.
-
-+ **-largest**<br>only retain the largest component
-
-+ **-connectivity**<br>use 26 neighbourhood connectivity (Default: 6)
 
 #### Standard options
 
@@ -40,7 +33,7 @@ Note that if the input image is 4D then the default behaviour is to connect comp
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

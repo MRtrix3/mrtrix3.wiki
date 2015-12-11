@@ -20,6 +20,8 @@ If used correctly, this program can be a very useful workhorse. In addition to c
 
 + **-axes axes**<br>specify the axes from the input image that will be used to form the output image. This allows the permutation, ommission, or addition of axes into the output image. The axes should be supplied as a comma-separated list of axes. Any ommitted axes must have dimension 1. Axes can be inserted by supplying -1 at the corresponding position in the list.
 
++ **-scaling values**<br>specify the data scaling parameters used to rescale the intensity values. These take the form of a comma-separated 2-vector of floating-point values, corresponding to offset & scale, with final intensity values being given by offset + scale * stored_value. By default, the values in the input image header are passed through to the output image header when writing to an integer image, and reset to 0,1 (no scaling) for floating-point and binary images. Note that his option has no effect for floating-point and binary images.
+
 #### Stride options
 
 + **-stride spec**<br>specify the strides of the output data in memory, as a comma-separated list. The actual strides produced will depend on whether the output image format can support it.
@@ -60,7 +62,7 @@ If used correctly, this program can be a very useful workhorse. In addition to c
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

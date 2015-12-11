@@ -18,6 +18,8 @@ convert meshes between different formats, and apply transformations.
 
 + **-transform_first2real image**<br>transform vertices from FSL FIRST's native corrdinate space to real space
 
++ **-transform_real2first image**<br>transform vertices from FSL real space to FIRST's native corrdinate space
+
 + **-transform_voxel2real image**<br>transform vertices from voxel space to real space
 
 + **-transform_real2voxel image**<br>transform vertices from real space to voxel space
@@ -42,7 +44,7 @@ convert meshes between different formats, and apply transformations.
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

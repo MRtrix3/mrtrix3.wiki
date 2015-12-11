@@ -1,6 +1,6 @@
 ## Synopsis
 
-    gen_planar_ROI [ options ]  point1 point2 point3 template ROI
+    roigen [ options ]  point1 point2 point3 template ROI
 
 - *point1*: a point on the plane, supplied as comma-separated 3-vector of floating-point values, corresponding to the real/scanner coordinates of the point in mm.
 - *point2*: a point on the plane, supplied as comma-separated 3-vector of floating-point values, corresponding to the real/scanner coordinates of the point in mm.
@@ -37,7 +37,7 @@ generate a planar ROI.
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

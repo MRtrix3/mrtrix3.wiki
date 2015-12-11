@@ -21,6 +21,8 @@ The values are written to the output file as ASCII text, in the same order as th
 
 + **-waypoint point**<br>[only used with -resample] together with the start and end points, this defines an arc of a circle passing through all points, along which resampling is to occur.
 
++ **-locations file**<br>[only used with -resample] output a new track file with vertices at the locations resampled by the algorithm.
+
 + **-warp image**<br>[only used with -resample] specify an image containing the warp field to the space in which the resampling is to take place. The tracks will be resampled as per their locations in the warped space, with sampling itself taking place in the original space
 
 #### Standard options
@@ -43,7 +45,7 @@ The values are written to the output file as ASCII text, in the same order as th
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

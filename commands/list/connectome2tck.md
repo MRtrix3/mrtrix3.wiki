@@ -17,7 +17,7 @@ extract streamlines from a tractogram based on their assignment to parcellated n
 
 + **-nodes list**<br>only select tracks that involve a set of nodes of interest
 
-+ **-exclusive**<br>only select tracks that exclusively connect nodes of interest at both ends
++ **-exclusive**<br>only select tracks that exclusively connect nodes from within the list of nodes of interest
 
 + **-files option**<br>select how the resulting streamlines will be grouped in output files. Options are: per_edge, per_node, single (default: per_edge)
 
@@ -51,7 +51,7 @@ extract streamlines from a tractogram based on their assignment to parcellated n
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

@@ -10,20 +10,24 @@
 
 Perform filtering operations on 3D / 4D mask images.
 
-The available filters are: dilate, erode, lcc, median.
+The available filters are: connect, dilate, erode, median.
 
 Each filter has its own unique set of optional parameters.
 
 
 ## Options
 
+#### Options for connected-component filter
+
++ **-axes axes**<br>specify which axes should be included in the connected components. By default only the first 3 axes are included. The axes should be provided as a comma-separated list of values.
+
++ **-largest**<br>only retain the largest connected component
+
++ **-connectivity**<br>use 26 neighbourhood connectivity (Default: 6)
+
 #### Options for dilate / erode filters
 
 + **-npass value**<br>the number of times to repeatedly apply the filter
-
-#### Options for largest connected-component filter
-
-+ **-neighbour26**<br>use 26 adjacent voxels for determining connectivity rather than 6
 
 #### Options for median filter
 
@@ -53,7 +57,7 @@ Each filter has its own unique set of optional parameters.
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

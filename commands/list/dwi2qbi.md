@@ -58,7 +58,7 @@ Hess, C. P.; Mukherjee, P.; Han, E. T.; Xu, D. & Vigneron, D. B. Q-ball reconstr
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

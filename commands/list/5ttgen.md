@@ -12,6 +12,8 @@
 
 concatenate segmentation results from FSL FAST and FIRST into the 5TT format required for ACT
 
+Note: if you need to add a pathological tissue mask, use the 5ttedit command.
+
 
 ## Options
 
@@ -35,7 +37,7 @@ concatenate segmentation results from FSL FAST and FIRST into the 5TT format req
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

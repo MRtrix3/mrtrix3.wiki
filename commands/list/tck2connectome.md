@@ -15,13 +15,15 @@ generate a connectome matrix from a streamlines file and a node parcellation ima
 
 #### Structural connectome streamline assignment option
 
-+ **-assignment_voxel_lookup**<br>use a simple voxel lookup value at each streamline endpoint
++ **-assignment_end_voxels**<br>use a simple voxel lookup value at each streamline endpoint
 
 + **-assignment_radial_search radius**<br>perform a radial search from each streamline endpoint to locate the nearest node.<br>Argument is the maximum radius in mm; if no node is found within this radius, the streamline endpoint is not assigned to any node. 
 
 + **-assignment_reverse_search max_dist**<br>traverse from each streamline endpoint inwards along the streamline, in search of the last node traversed by the streamline. Argument is the maximum traversal length in mm (set to 0 to allow search to continue to the streamline midpoint).
 
 + **-assignment_forward_search max_dist**<br>project the streamline forwards from the endpoint in search of a parcellation node voxel. Argument is the maximum traversal length in mm.
+
++ **-assignment_all_voxels**<br>assign the streamline to all nodes it intersects along its length (note that this means a streamline may be assigned to more than two nodes, or indeed none at all)
 
 #### Structural connectome metric option
 
@@ -33,9 +35,11 @@ generate a connectome matrix from a streamlines file and a node parcellation ima
 
 + **-keep_unassigned**<br>By default, the program discards the information regarding those streamlines that are not successfully assigned to a node pair. Set this option to keep these values (will be the first row/column in the output matrix)
 
-+ **-assignments path**<br>write the node assignments of each streamline to a file
++ **-out_assignments path**<br>output the node assignments of each streamline to a file
 
 + **-zero_diagonal**<br>set all diagonal entries in the matrix to zero <br>(these represent streamlines that connect to the same node at both ends)
+
++ **-vector**<br>output a vector representing connectivities from a given seed point to target nodes, rather than a matrix of node-node connectivities
 
 #### Standard options
 
@@ -57,7 +61,7 @@ generate a connectome matrix from a streamlines file and a node parcellation ima
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

@@ -79,7 +79,9 @@ the MRtrix image viewer.
 
 #### Connectome tool options
 
-+ **-connectome.load image**<br>Loads the specified parcellation image on the connectome tool.
++ **-connectome.init image**<br>Initialise the connectome tool using a parcellation image.
+
++ **-connectome.load path**<br>Load a matrix file into the connectome tool.
 
 #### Screen Capture tool options
 
@@ -113,7 +115,7 @@ Tournier, J.-D.; Calamante, F. & Connelly, A. MRtrix: Diffusion tractography in 
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 

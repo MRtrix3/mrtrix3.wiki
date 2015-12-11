@@ -1,10 +1,10 @@
 ## Synopsis
 
-    fixelthreshold [ options ]  fixel_in threshold fixel
+    fixelthreshold [ options ]  fixel_in threshold fixel_out
 
 - *fixel_in*: the input fixel image.
 - *threshold*: the input threshold
-- *fixel*: the output fixel image
+- *fixel_out*: the output fixel image
 
 ## Description
 
@@ -35,7 +35,7 @@ Threshold the values in a fixel image
 
 ---
 
-MRtrix 0.3.12-732-g65ed7a3c, built Jul 29 2015
+MRtrix 0.3.12-1056-g72603c8e, built Dec 11 2015
 
 
 
