@@ -1,36 +1,13 @@
 [[Home]]
+  
+**[[MRtrix3 general design principles]]**
 
-**Installation**
-- [[Installing on Linux]]
-- [[Installing on MacOSX]]
-- [[Installing on Windows]]
-- [[Installing on HPC clusters]]
+- [Command-line usage](MRtrix3-general-design-principles#command-line-usage)
+- [Coordinate system](MRtrix3-general-design-principles#coordinate-system)
+- [[Unix pipelines]]
 
-**Tutorials & Examples**
-- [[Tutorial DWI processing]]
-- [[ISMRM2015 HCP demonstration]]
-- [[Connectome tool tutorial]]
-- [[Advanced debugging]]
+**[[Supported image file formats]]**
 
-**Advanced Workflows**
-- [[Anatomically Constrained Tractography (ACT)]]
-- [[SIFT]]
-- [[Structural connectome construction]]
-    - [[labelconfig worked example]]
-- [[Global Tractography]]
+**[The MRtrix configuration file](MRtrix-configuration-file)**
 
-**General Information**
-- [Design principles and usage](MRtrix3-general-design-principles)
-- [[Frequently asked questions (FAQ)]]
-- [Full list of MRtrix3 commands](MRtrix3-commands)
-- [MRtrix3 python scripts](MRtrix3-scripts)
-- [The MRtrix configuration file](MRtrix-configuration-file)
-- [[Data Types supported in MRtrix]]
-- [[MRtrix Image formats (.mif & .mih)]]
-- [[MRtrix Sparse image formats (.msf & .msh)]]
-
-**Discussion topics**
-- [Spherical Harmonic basis is now orthonormal](Orthonormal-SH-basis)
-- [[Dixels and Fixels]]
-- [[afdconnectivity discussion]]
-- [[Response function estimation]]
+- [Full list of configuration options](List-of-configuration-file-options)
