@@ -40,7 +40,7 @@ Input response functions for (single fibre) white matter, grey matter, and CSF c
 
 1. D. Christiaens, M. Reisert, T. Dhollander, S. Sunaert, P. Suetens, and F. Maes. _Global tractography of multi-shell diffusion-weighted imaging data using a multi-tissue model._ NeuroImage, 123 (2015) pp. 89–101
 
-2. M. Reisert, I. Mader, C. Anastasopoulosb, M. Weigela, S. Schnella, and V. Kiseleva. _Global fiber reconstruction becomes practical._ NeuroImage, 54 (2011) pp. 955–962
+2. M. Reisert, I. Mader, C. Anastasopoulos, M. Weigel, S. Schnell, and V. Kiselev. _Global fiber reconstruction becomes practical._ NeuroImage, 54 (2011) pp. 955–962
 
 3. B. Jeurissen, J.D. Tournier, T. Dhollander, A. Connelly, and J. Sijbers. _Multi-tissue constrained spherical deconvolution for improved analysis of multi-shell diffusion MRI data._ NeuroImage, 103 (2014), pp. 411–426
 
