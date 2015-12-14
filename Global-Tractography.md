@@ -43,7 +43,17 @@ msdwi2response dwi.mif csf_iso.mif 0,0,0,0 csfr.txt
 
 ### Parameters
 
-(refer to the command help docs)
+`-niter`: The number of iterations in the optimization. Although the default value is deliberately kept low, a full brain reconstruction will require at least 100 million iterations.
+
+`-lmax`: Maximal order of the spherical harmonics basis.
+
+`-length`: Length of each track segment (particle), which determines the resolution of the reconstruction.
+
+`-weight`: Weight of each particle. Decreasing its value by a factor of two will roughly double the number of reconstructed tracks, albeit at increased computation time.
+
+Particle potential `-ppot`: The particle potential essentially associates a _cost_ to each particle, relative to its weight. As such, we are in fact trying to reconstruct the data as good as possible, with as little particles as needed. This ensures that there is sufficient _proof_ for each individual particle, and hence avoids that a bit of noise in the data spurs generation of new (random) particles. Think of it as a parameter that balances sensitivity versus specificity. A higher particle potential requires more _proof_ in the data and therefore leads to higher specificity; a smaller value increases sensitivity.
+
+Connection potential `-cpot`: The connection potential is the driving force for connecting segments and hence building tracks. Higher values increase connectivity, at the cost of increased invalid connections.
 
 
 ### Ancillary outputs
