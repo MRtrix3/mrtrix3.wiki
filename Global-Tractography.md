@@ -18,8 +18,28 @@ In this example, `dwi.mif` is the input dataset, including the gradient table, a
 
 ### Input response functions
 
-Input response functions for (single fibre) white matter, grey matter, and CSF can be estimated from the data in prior tissue segmentations, as described in [Jeurissen et al. (2014)](http://www.sciencedirect.com/science/article/pii/S1053811914006442) and [Christiaens et al. (2015)](http://www.sciencedirect.com/science/article/pii/S1053811915007168). MRtrix provides a script `msdwi2response` which implements the response estimation.
+Input response functions for (single fibre) white matter, grey matter, and CSF can be estimated from the data in prior tissue segmentations, as described in [Jeurissen et al. (2014)](http://www.sciencedirect.com/science/article/pii/S1053811914006442) and [Christiaens et al. (2015)](http://www.sciencedirect.com/science/article/pii/S1053811915007168). MRtrix provides the script `msdwi2response` for this.
 
+For example, given T<sub>1</sub>-data and 4-shell DWI data, the WM fibre response function can be obtained with:
+```
+dwi2tensor dwi.mif -mask mask.mif - | tensor2metric - -fa fa.mif
+act_anat_prepare_fsl T1.mif 5tt.mif
+
+mrconvert 5tt.mif -coord 3 2 wm_pve.mif
+mrcalc wm_pve.mif 0.95 -ge fa.mif 0.75 -ge -mult wm_sf.mif
+msdwi2response dwi.mif wm_sf.mif 0,8,8,8 wmr.txt
+```
+
+Similarly, isotropic response functions for GM and CSF can be obtained with:
+```
+mrconvert 5tt.mif -coord 3 0 gm_pve.mif
+mrcalc gm_pve.mif 0.95 -ge fa.mif 0.1 -le -mult gm_iso.mif
+msdwi2response dwi.mif gm_iso.mif 0,0,0,0 gmr.txt
+
+mrconvert 5tt.mif -coord 3 3 csf_pve.mif
+mrcalc csf_pve.mif 0.95 -ge fa.mif 0.1 -le -mult csf_iso.mif
+msdwi2response dwi.mif csf_iso.mif 0,0,0,0 csfr.txt
+```
 
 ### Parameters
 
