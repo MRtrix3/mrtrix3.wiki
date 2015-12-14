@@ -17,6 +17,7 @@
 - [[SIFT]]
 - [[Structural connectome construction]]
     - [[labelconfig worked example]]
+- [[Global Tractography]]
 
 **General Information**
 - [Design principles and usage](MRtrix3-general-design-principles)
