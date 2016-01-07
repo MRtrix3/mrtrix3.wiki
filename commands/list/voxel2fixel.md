@@ -8,7 +8,7 @@
 
 ## Description
 
-map the scalar value in each voxel to all fixels within that voxelThis could be used to enable connectivity-based smoothing and enhancement to be performed on voxel-wise measures
+map the scalar value in each voxel to all fixels within that voxel. This could be used to enable connectivity-based smoothing and enhancement to be performed on voxel-wise measures
 
 
 ## Options
