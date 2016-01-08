@@ -92,7 +92,9 @@ Note: all of these dependencies are included in the Qt installation, apart from 
 
 1. Set your PATH in the shell startup file:
 
-        echo PATH=$(pwd)/bin:$(pwd)/lib:$QTDIR/bin:$GSLDIR/bin:\$PATH >> ~/.bashrc
+        echo PATH=$(pwd)/bin:$(pwd)/lib:$(pwd)/scripts:$QTDIR/bin:$GSLDIR/bin:\$PATH >> ~/.bashrc
+        
+    Note that although the scripts provided with MRtrix will appear in your path, many of these will not work on a Windows installation due to their dependency on FSL; a virtual machine with both MRtrix3 and FSL installed would be required to run these scripts in this scenario.
         
 2. Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
 

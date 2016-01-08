@@ -63,7 +63,7 @@ Set up your git environment as per the [Git instructions page](getting-started-w
 
 1. Set your PATH in the shell startup file:
 
-        echo PATH=$(pwd)/bin:\$PATH >> ~/.bashrc
+        echo PATH=$(pwd)/bin:$(pwd)/scripts:\$PATH >> ~/.bashrc
 
 2. Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
 

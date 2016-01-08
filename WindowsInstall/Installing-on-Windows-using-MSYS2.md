@@ -69,7 +69,9 @@ To install MRtrix3, you will need the following:
 
 1. Set your PATH in the shell startup file:
 
-        echo "export PATH=$(pwd)/bin:$(pwd)/lib:\$PATH" >> ~/.bashrc
+        echo "export PATH=$(pwd)/bin:$(pwd)/lib:$(pwd)/scripts:\$PATH" >> ~/.bashrc
+        
+    Note that although the scripts provided with MRtrix will appear in your path, many of these will not work on a Windows installation due to their dependency on FSL; a virtual machine with both MRtrix3 and FSL installed would be required to run these scripts in this scenario.
         
 2. Close the terminal and start another one to ensure the startup file is read
 

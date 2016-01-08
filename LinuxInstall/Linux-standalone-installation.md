@@ -60,8 +60,8 @@ First, obtain the code and extract or clone it on a modern distribution (Arch, U
 
 Then copy the resulting `_package/mrtrix3` folder to the desired location on the target system (maybe your own home folder). To make the MRtrix3 command available on the command-line, the `bin/` folder needs to be added to your PATH (note this assumes that you're running the BASH shell):
 
-    export PATH=$(pwd)/mrtrix3/bin:$PATH
+    export PATH=$(pwd)/mrtrix3/bin:$(pwd)/mrtrix3/scripts:$PATH
 
 The above will only set your PATH for the current session. To make this the default for new sessions, you should add the relevant line to your `~/.bashrc` file:
 
-    echo export PATH=$(pwd)/mrtrix3/bin:\$PATH >> ~/.bashrc
+    echo export PATH=$(pwd)/mrtrix3/bin:$(pwd)/mrtrix3/scripts:\$PATH >> ~/.bashrc
