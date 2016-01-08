@@ -1,6 +1,6 @@
 ## Per-streamline weighting with SIFT2
 
-With the original [tcksift] command, the output is a new track file, which can subsequently be used as input to any command independently of the fact that SIFT has been applied. SIFT2 is a little trickier: the output of the [tcksift2] command is a _text file_. This text file contains one line for every streamline, and each line contains a number; these are the weights of the individual streamlines. Importantly, the track file that was used as input to the [tcksift2] command is _unaffected_.
+With the original [[tcksift]] command, the output is a new track file, which can subsequently be used as input to any command independently of the fact that SIFT has been applied. SIFT2 is a little trickier: the output of the [[tcksift2]] command is a _text file_. This text file contains one line for every streamline, and each line contains a number; these are the weights of the individual streamlines. Importantly, the track file that was used as input to the `tcksift2` command is _unaffected_.
 
 There are therefore two important questions to arise from this:
 
