@@ -24,7 +24,7 @@ To install MRtrix3, you will need the following:
 
 3. Update the system packages:
 
-        pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime
+        update-core
 
 4. Close 'MinGW-w64 Win64 Shell' and start it again from the start menu.
 
