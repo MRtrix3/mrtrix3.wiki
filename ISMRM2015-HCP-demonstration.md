@@ -1,5 +1,7 @@
 This document duplicates the information provided during the MRtrix demonstration at ISMRM 2015 in Toronto. We will generate a structural connectome for quintessential Human Connectome Project subject 100307. Some of these instructions will be specific to HCP data, others will be more general recommendations.
 
+Note that this tutorial includes commands and scripts for which there are relevant journal articles for citation. Please examine the help page (`-help` option) of each command/script for details.
+
 ## Necessary files
 
 To duplicate our methods and results, you will need to download the appropriate files:

@@ -1,6 +1,6 @@
 This tutorial will hopefully provide enough information for a novice user to get from the raw DW image data to performing some streamlines tractography. It may also be useful for experienced MRtrix users in terms of identifying some of the new command names.
 
-For all MRtrix commands, additional information on the command usage and available command-line options can be found by invoking the command with the `-help` option.
+For all MRtrix scripts and commands, additional information on the command usage and available command-line options can be found by invoking the command with the `-help` option. Note that this tutorial includes commands and scripts for which there are relevant journal articles for citation; these are listed on the help pages also.
 
 ### DWI geometric distortion correction
 
