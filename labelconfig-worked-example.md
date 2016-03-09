@@ -20,7 +20,7 @@ Now looking at the file FreeSurferColorLUT.txt provided with FreeSurfer, we see 
 ```
 This gives us a _meaningful name_ for this structure based on the integer index. It also gives us some colour information, but let's not worry about that for now.
 
-Our goal then is to determine a _new integer index_ for this structure, that will determine the row/column of our connectome matrix that this structure corresponds to. This is dealt with using a _connectome configuration file_. For this example, let's imagine that we're using the default MRtrix connectome configuration file for the FreeSurfer Desikan-Killiany atlas segmentation: this is provided at `src/dwi/tractography/connectomics/example_configs/fs_default.txt`. Examining this file in detail, we see the following:
+Our goal then is to determine a _new integer index_ for this structure, that will determine the row/column of our connectome matrix that this structure corresponds to. This is dealt with using a _connectome configuration file_. For this example, let's imagine that we're using the default MRtrix connectome configuration file for the FreeSurfer Desikan-Killiany atlas segmentation: this is provided at `src/connectome/config/fs_default.txt`. Examining this file in detail, we see the following:
 ```
 ...
 74 ctx-rh-rostralanteriorcingulate
@@ -44,7 +44,7 @@ The following is what the `labelconfig` command is actually going to do under th
 
 This is what the actual command call looks like:
 
-`labelconfig $FREESURFER_HOME/subjects/bert/mri/aparc+aseg.mgz ~/mrtrix3/src/dwi/tractography/connectomics/example_configs/fs_default.txt bert_parcels.mif -lut_freesurfer $FREESURFER_HOME/FreeSurferColorLUT.txt`
+`labelconfig $FREESURFER_HOME/subjects/bert/mri/aparc+aseg.mgz ~/mrtrix3/src/connectome/config/fs_default.txt bert_parcels.mif -lut_freesurfer $FREESURFER_HOME/FreeSurferColorLUT.txt`
 
 And this is what the resulting image looks like:
 ![labelconfig_after](https://cloud.githubusercontent.com/assets/5637955/3505537/dd15fe80-0660-11e4-92d6-cd9cc94d1acd.png)
