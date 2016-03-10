@@ -36,7 +36,7 @@ To install MRtrix3, you will need the following:
 
 1. From the 'MinGW-w64 Win64 Shell' run:
 
-        pacman -S git python pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-gsl mingw-w64-x86_64-qt4
+        pacman -S git python pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-gsl mingw-w64-x86_64-qt5
 
 
 ## Set up git and download MRtrix3 sources
