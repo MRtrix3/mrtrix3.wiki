@@ -1,0 +1,3 @@
+# Home
+
+[All pages](/pages)
