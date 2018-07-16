@@ -8,4 +8,3 @@ If you want to add a new entry, please create a new page for it using the button
 
 If you come across bad or outdated information, please consider editing the entry to correct the information, or add additional information or clarifications where necessary. 
 
-[All pages](/pages)
