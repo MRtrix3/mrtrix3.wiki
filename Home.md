@@ -1,10 +1,7 @@
-# Frequently Asked Questions
+# *MRtrix3* Wiki
 
-[Please click here if you're after the official MRtrix3 documentation](http://mrtrix.readthedocs.io/en/latest/).
+This Wiki section of the GitHub *MRtrix3* repository will be used primarily for the creation and revision of documentation regarding compilation and distribution mechanisms for the software package upon its official release.
 
-This wiki holds the MRtrix3 FAQ section, and is contributed to by users and MRtrix3 members alike. It is minimally curated, but will hopefully contain information that users will find useful. If you come across an interesting trick or find a solution to a thorny problem, please consider contributing to this wiki so others can benefit from your experience!
+The [*MRtrix3* documentation](http://mrtrix.readthedocs.io/en/latest/) contains information on many common issues facing users, including basic installation instructions.
 
-If you want to add a new entry, please create a new page for it using the button on the right above. Make sure it is named clearly with an obvious title: this line will show up on the sidebar to the right, and is the main way for users to find information relevant to them. 
-
-If you come across bad or outdated information, please consider editing the entry to correct the information, or add additional information or clarifications where necessary. 
-
+For public discussion regarding *MRtrix3*, and posing of novel questions, please visit the [community forum](community.mrtrix.org). A Wiki section will be opened on that forum imminently in order to facilitate more polished user documentation contributions to the research community.
