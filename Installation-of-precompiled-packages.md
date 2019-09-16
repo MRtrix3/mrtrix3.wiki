@@ -12,7 +12,7 @@ MRtrix3 now provides pre-compiled versions for installation on Windows and macOS
    ```
    Note that you may need to type this in several times (closing the terminal as instructed each time), until the command reports that it is up to date.
 
-4. download and install the MSYS2 _MRtrix3_ package using the `pacman` package manager provided by MSYS2. This will also install all required dependencies (warning: this is a big download). This can be achieved by typing the following commands into the 'MSYS2 MinGW 64-bit' terminal window:
+4. download and install the MSYS2 _MRtrix3_ package using the `pacman` package manager provided by MSYS2. This will also install all required dependencies (warning: this is a big download). This can be achieved by copying the following commands into the 'MSYS2 MinGW 64-bit' terminal window:
    ```
    wget https://github.com/MRtrix3/mrtrix3/releases/download/3.0_RC3_latest/mingw-w64-x86_64-mrtrix3-3.0_RC3_latest-1-x86_64.pkg.tar.xz
    pacman -U mingw-w64-x86_64-mrtrix3-3.0_RC3_latest-1-x86_64.pkg.tar.xz
