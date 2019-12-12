@@ -56,7 +56,8 @@ One thing to watch out for is that due to Windows filesystem limitations (260 ch
 NOTE: it's likely that the symbolic link might end up in a mess on MSYS2. You may need to clone the repo onto a Unix system that supports symbolic links, and fix up the links. If you look like this:
 ```
 mingw-w64-x86_64-mrtrix3-3.0_RC3_latest-1-x86_64.pkg.tar.xz
-mingw-w64-x86_64-qt5-mrtrix-5.13.2-1-any.pkg.tar.xzmrtrix3.db -> mrtrix3.db.tar.gz
+mingw-w64-x86_64-qt5-mrtrix-5.13.2-1-any.pkg.tar.xz
+mrtrix3.db -> mrtrix3.db.tar.gz
 mrtrix3.db.tar.gz
 mrtrix3.files -> mrtrix3.files.tar.gz
 mrtrix3.files.tar.gz
