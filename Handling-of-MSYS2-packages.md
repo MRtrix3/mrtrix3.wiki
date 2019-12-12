@@ -1,6 +1,6 @@
 ## For users
 
-MSYS2 packages are available from a repository hosted on the mrtrix.org website. This includes a lightweight packages for Qt5 (only 19MB compared to the 1.3GB of the standard package), and pre-compiled packages for MRtrix3 itself. 
+MSYS2 packages are available from a repository hosted on the [mrtrix.org](https://www.mrtrix.org/) website. This includes a lightweight packages for Qt5 (only 19MB compared to the 1.3GB of the standard package), and pre-compiled packages for _MRtrix3_ itself. 
 
 To use these packages, you need to add the repository to the package manager's list (`pacman`). This is done by adding these lines at the end of the `/etc/pacman.conf` file:
 ```
