@@ -44,4 +44,3 @@ From an up to date MSYS2 installation, clone this repo, `cd` into it, and type `
 4. `cd ..` to go back to parent folder, and `git commit -a` to commit these changes
 
 5. upload to repo with a `git push`, and wait a few minutes for GitHub's servers to update the website (using Jekyll). 
-4. git commit these changes, adding the new file
