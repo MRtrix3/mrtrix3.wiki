@@ -20,13 +20,12 @@ EOD
 
 After this, you can install the packages using `pacman`:
 ```
-pacman -Syu mingw-w64-x86_64-qt5-mrtrix 
-pacman -Syu mingw-w64-x86_64-mrtrix3 
+pacman -Syu mingw-w64-x86_64-qt5-mrtrix mingw-w64-x86_64-mrtrix3 
 ```
 
 > You can use the default Qt5 package provided by the MSYS2 project if you wish, rather than our stripped-down version. Note however that it requires a 1.3GB download, and takes up more than 7GB of disk space once installed. The version we supply is sufficient to run _MRtrix3_ or develop your own applications if you wish.
 >
-> To install the official MSYS2-supplied version of Qt5, just strip out the trailing `-mrtrix` from the first command above.
+> To install the official MSYS2-supplied version of Qt5, just strip out the trailing `-mrtrix` from the first (qt) package name above.
 
 ### Updating already installed packages
 
