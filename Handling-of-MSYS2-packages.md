@@ -73,3 +73,4 @@ mrtrix3.db.tar.gz
 mrtrix3.files -> mrtrix3.files.tar.gz
 mrtrix3.files.tar.gz
 ```
+Alternatively, make sure you _don't_ add `mrtrix3.db` and `mrtrix3.files` to your commit, which will leave the symbolic links as they are on the parent repo.
