@@ -9,7 +9,7 @@ SigLevel = Optional TrustAll
 Server = https://www.mrtrix.org/msys2
 ```
 
-This can be done as a one-liner from the MSYS2 command-line:
+This can be done in one go by copy/pasting this into the MSYS2 command-line:
 ```
 cat <<EOD >> /etc/pacman.conf
 [mrtrix3]
