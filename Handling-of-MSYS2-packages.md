@@ -28,7 +28,15 @@ pacman -Syu mingw-w64-x86_64-qt5-mrtrix mingw-w64-x86_64-mrtrix3
 
 ### Building the MRtrix3 package
 
-From an up to date MSYS2 installation, clone this repo, `cd` into it, and type `./run.sh`. This should create the pacakge (suffix `.tar.xz`). 
+From an up to date MSYS2 installation, clone this repo, `cd` into it, and type `./run.sh`. This should create the package (suffix `.tar.xz`). 
+
+### Building the Qt5 package
+
+From an up to date MSYS2 installation, clone this repo, `cd` into its qt5 folder, then issue the following command:
+```
+MINGW_INSTALLS=mingw64 makepkg-mingw -sCLf
+```
+One thing to watch out for is that due to Windows filesystem limitations (260 character maximum for the full path), the build may fail if you start it from a folder whose full path is already quite long... You may need to move this close to the filesystem root and avoid long folder names.
 
 ### Uploading the package to the repo
 
