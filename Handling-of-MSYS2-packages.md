@@ -53,7 +53,7 @@ One thing to watch out for is that due to Windows filesystem limitations (260 ch
 
 5. upload to repo with a `git push`, and wait a few minutes for GitHub's servers to update the website (using Jekyll). 
 
-NOTE: it's likely that the symbolic link might end up in a mess on MSYS2. You may need to clone the repo onto a Unix system that supports symbolic links, and fix up the links. If you look like this:
+NOTE: it's likely that the symbolic link might end up in a mess on MSYS2. You may need to clone the repo onto a Unix system that supports symbolic links, and fix up the links. It should look like this:
 ```
 mingw-w64-x86_64-mrtrix3-3.0_RC3_latest-1-x86_64.pkg.tar.xz
 mingw-w64-x86_64-qt5-mrtrix-5.13.2-1-any.pkg.tar.xz
