@@ -1,0 +1,47 @@
+## For users
+
+MSYS2 packages are available from a repository hosted on the mrtrix.org website. This includes a lightweight packages for Qt5 (only 19MB compared to the 1.3GB of the standard package), and pre-compiled packages for MRtrix3 itself. 
+
+To use these packages, you need to add the repository to the package manager's list (`pacman`). This is done by adding these lines at the end of the `/etc/pacman.conf` file:
+```
+[mrtrix3]
+SigLevel = Optional TrustAll
+Server = https://www.mrtrix.org/msys2
+```
+
+This can be done as a one-liner from the MSYS2 command-line:
+```
+cat <<EOD >> /etc/pacman.conf
+[mrtrix3]
+SigLevel = Optional TrustAll
+Server = https://www.mrtrix.org/msys2
+EOD
+```
+
+After this, you can install the packages using `pacman`:
+```
+pacman -Syu mingw-w64-x86_64-qt5-mrtrix mingw-w64-x86_64-mrtrix3 
+```
+
+
+## For package maintainers
+
+### Building the MRtrix3 package
+
+From an up to date MSYS2 installation, clone this repo, `cd` into it, and type `./run.sh`. This should create the pacakge (suffix `.tar.xz`). 
+
+### Uploading the package to the repo
+
+1. clone the `MRtrix3.github.io` repo from the `MRtrix3` GitHub organisation, and `cd` into it. If you've already cloned the repo, make sure it's up to date with a `git pull`.
+
+2. copy the package file into the `msys2/` folder, and add it to the git staging area with a `git add msys2/<package_file>`
+
+3. `cd msys2/` into that folder, and add the file to the repo with this command:
+   ```
+   repo-add mrtrix3.db.tar.gz <package_file>
+   ```
+
+4. `cd ..` to go back to parent folder, and `git commit -a` to commit these changes
+
+5. upload to repo with a `git push`, and wait a few minutes for GitHub's servers to update the website (using Jekyll). 
+4. git commit these changes, adding the new file
