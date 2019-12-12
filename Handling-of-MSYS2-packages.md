@@ -44,7 +44,7 @@ From an up to date MSYS2 installation, clone this repo, `cd` into it, and type `
 
 ### Building the Qt5 package
 
-From an up to date MSYS2 installation, clone this repo, `cd` into its qt5 folder, then issue the following command:
+From an up to date MSYS2 installation, clone this repo, `cd` into its `qt5` folder, then issue the following command:
 ```
 MINGW_INSTALLS=mingw64 makepkg-mingw -sCLf
 ```
