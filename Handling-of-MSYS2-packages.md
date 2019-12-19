@@ -11,11 +11,7 @@ Server = https://www.mrtrix.org/msys2
 
 This can be done in one go by copy/pasting this into the MSYS2 command-line:
 ```
-cat <<EOD >> /etc/pacman.conf
-[mrtrix3]
-SigLevel = Optional TrustAll
-Server = https://www.mrtrix.org/msys2
-EOD
+printf "\n[mrtrix3]\nSigLevel = Optional TrustAll\nServer = https://www.mrtrix.org/msys2\n" >> /etc/pacman.conf
 ```
 
 After this, you can install the packages using `pacman`:
