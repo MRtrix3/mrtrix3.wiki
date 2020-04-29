@@ -97,10 +97,10 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    Hopefully this won't generate any merge conflicts - these should have been resolved well in advance of reaching this point...
 
 6. Delete the previous tag, and re-create a signed tag with the same label on the merge commit from the previous step, e.g. (edit as appropriate):
-  ```
-  git tag -d 3.0.0
-  git tag -s 3.0.0 -m "tagged version 3.0.0"
-  ```
+   ```
+   git tag -d 3.0.0
+   git tag -s 3.0.0 -m "tagged version 3.0.0"
+   ```
 
 7. merge `master` back onto `dev`, ready to push for a final round of CI. 
    ```
