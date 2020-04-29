@@ -125,7 +125,7 @@ Getting all this right is tricky. This is the approach I recommend - note that i
 
 This needs to be done on the [GitHub releases page](https://github.com/MRtrix3/mrtrix3/releases). The tag you pushed in the previous steps should already show up. Edit this tag, give it a name and description (you can draw some inspiration from previous releases), and make sure it is _not_ marked as pre-release. 
 
-Once created, the relevant GitHub Actions should be triggered to generate the packages. You can [check progress on this page](https://github.com/MRtrix3/mrtrix3/actions).  
+Once created, the relevant GitHub Actions should trigger automatically to generate the packages. You can [check progress on this page](https://github.com/MRtrix3/mrtrix3/actions).  
 
 
 # After release is published
