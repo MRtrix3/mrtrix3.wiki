@@ -179,14 +179,14 @@ If everything looks OK, activate the new version in the [builds section of readt
 
 - Close both the announcement and changelog topics (prevents further comments), and pin them globally.
 
-- Make sure that community forum announcement appears on website as most recent announcement post. This script runs once a day, but can be run manually by logging onto the DigitalOcean instance that hosts the forum, and running the website update script:
+- Make sure that the community forum announcement appears on the website as most recent announcement post. The script that does this runs once a day, but can be run manually by logging onto the DigitalOcean instance that hosts the forum, and running the website update script:
   ```
   ssh root@community.mrtrix.org
   /etc/cron.daily/auto_gen_blog_post
   ```
   You'll obviously need to right credentials to do this... 
 
-- Verify that announcement shows up correctly on website, and fix up any issues with images and/or emojis, etc. 
+- Verify that the announcement shows up correctly on website, and fix up any issues with images and/or emojis, etc. 
 
 
 #### Post on social media, etc. 
