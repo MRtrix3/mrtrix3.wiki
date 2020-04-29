@@ -1,0 +1,195 @@
+Quick summary of steps:
+
+- [In the lead-up to release](#in-the-lead-up-to-release)  
+      - [Generate changelog](#generate-changelog)  
+      - [Prepare announcement post for community forum](#prepare-announcement-post-for-community-forum)  
+      - [Ensure there are no merge conflicts](#ensure-there-are-no-merge-conflicts)  
+- [Merge to master](#merge-to-master)  
+- [Publish the release](#publish-the-release)  
+- [After release is published](#after-release-is-published)  
+      - [Check generation of binary packages](#check-generation-of-binary-packages)  
+      - [Upload anaconda packages](#upload-anaconda-packages)  
+      - [Add and upload MSYS2 package to MRtrix3 repo](#add-and-upload-msys2-package-to-mrtrix3-repo)  
+      - [Verify binary installers](#verify-binary-installers)  
+      - [Verify updated docs on the documentation site](#verify-updated-docs-on-the-documentation-site)  
+- [Once everything checks out](#once-everything-checks-out)  
+      - [Post release announcement on community forum](#post-release-announcement-on-community-forum)  
+      - [Post on social media, etc. ](#post-on-social-media-etc-)  
+
+---
+
+# In the lead-up to release
+
+#### Generate changelog
+
+Use the [fetch_changelog](https://github.com/MRtrix3/fetch_changelog) script to automate the process. This produces a first cut of the changelog based on the merge commits from the last tag on the branch currently checked out on your repo. 
+
+To use this:
+
+- _[on initial setup]_ clone the [fetch_changelog repo](https://github.com/MRtrix3/fetch_changelog)
+- navigate the top-level folder of your main local MRtrix3 repo (from where you will be generating the changelog)
+- _[on initial setup]_ create the `fetch_changelog_settings` file with the following content, edited as appropriate (you'll need to generate your own [GitHub personal authentication token](https://github.com/settings/tokens):
+  ```
+  repo = 'MRtrix3/mrtrix3'
+  user = 'jdtournier'
+  password = 'gngkasgndfgknldsafnfknxgkjd'
+  ```
+- invoke `fetch_changelog` and redirect the output to file
+  ```
+  ../fetch_changelog/fetch_changelog > changelog.txt
+  ```
+- copy/paste the contents of the file to the community forum (or any other markdown editor), and edit as appropriate. 
+
+#### Prepare announcement post for community forum
+
+- Create a post in the staff category of the forum, to ensure the formatting is as it will be when published, and for other developers to comment on and edit as required. 
+
+- insert link to changelog post in the announcement (the URL will need to be updated when released, since the changelog will likely be copy/pasted into a new post to clean up its history). 
+
+#### Ensure there are no merge conflicts
+
+Make sure `dev` can be merged to `master` without having to resolve merge conflicts. This is typically done by merging `master` into `dev` on the command-line, resolving any conflicts that may arise, pushing to a separate branch, and creating a pull request to merge into `dev` on GitHub. 
+
+
+# Merge to master
+
+This is very fiddly given the number of interactions that need to be handled properly. The main issues to deal with are:
+
+- the version number in [core/version.h](https://github.com/MRtrix3/mrtrix3/blob/master/core/version.h) needs to be updated (this is the version number that the `build` script falls back to in case no `git` history is available).
+- the most recent tag name needs to be updated to match - the build script will fail if they do not match (if the `git` history is available). 
+- the tag needs to correspond to the actual merge commit on `master` that will constitute the release.
+- the documentation needs to be updated since the help page of some commands will make reference to the online documentation, and the release version will be substituted in these help pages (to ensure no broken links, etc). 
+
+Getting all this right is tricky. This is the approach I recommend - note that it **requires admin access** for the final push:
+
+1. Make sure everything is up to date:
+   ```
+   git fetch --all
+   git checkout dev
+   git pull
+   ```
+
+2. Edit `core/version.h` with desired version information and commit - but do _not_ push:
+   ```
+   vim core/version.h
+   git add core/version.h
+   git commit -m "updated version information"
+   ```
+
+3. Tag the resulting commit with the same version information using a signed or annotated commit (so that this is what shows up with `git describe`), e.g. (edit as appropriate):
+   ```
+   git tag -s 3.0.0 -m "tagged version 3.0.0"
+   ```
+4. Build and update the docs, then commit the changes:
+   ```
+   ./build
+   ./docs/generate_user_docs.sh
+   git add docs
+   git commit -m "updated documentation to match version change"
+   ```
+
+5. Merge `dev` into `master`:
+   ```
+   git checkout master
+   git pull
+   git merge dev
+   ```
+   Hopefully this won't generate any merge conflicts - these should have been resolved well in advance of reaching this point...
+
+6. Delete the previous tag, and re-create a signed tag with the same label on the merge commit from the previous step, e.g. (edit as appropriate):
+  ```
+  git tag -d 3.0.0
+  git tag -s 3.0.0 -m "tagged version 3.0.0"
+  ```
+
+7. merge `master` back onto `dev`, ready to push for a final round of CI. 
+   ```
+   git checkout dev
+   git merge master
+   ```
+   The `git merge` operation should result in a fast-forward merge that leave the commit SHA unmodified. You should find that `HEAD`, `master`, `dev`, `origin/dev`, and your tag all point to exactly the same commit - but not `origin/master` (check with `git log --decorate`). 
+
+8. Push `dev` to GitHub for a final round of CI. This is important since it can catch issues introduced by the previous steps, and highlight any omissions, etc. Best to make sure everything builds correctly before pushing out a release that immediately fails...
+   ```
+   git push --follow-tags
+   ```
+   and wait until the CI completes. Note that you need to push the tag as well, otherwise the CI builds will fail.
+
+9. Once all checks have passed, push the same commit directly to `master` (this can only be done by admin users). You can't merge using the GitHub interface since it'll create a merge commit, which would mean the tag will not longer point to the tip of `master`:
+  ```
+  git checkout master
+  git push --follow-tags
+  ```
+
+# Publish the release
+
+This needs to be done on the [GitHub releases page](https://github.com/MRtrix3/mrtrix3/releases). The tag you pushed in the previous steps should already show up. Edit this tag, give it a name and description (you can draw some inspiration from previous releases), and make sure it is _not_ marked as pre-release. 
+
+Once created, the relevant GitHub Actions should be triggered to generate the packages. You can [check progress on this page](https://github.com/MRtrix3/mrtrix3/actions).  
+
+
+# After release is published
+
+#### Check generation of binary packages
+
+- GitHub Actions should generate 4 assets (at the time of writing) that will be [uploaded to the release](https://github.com/MRtrix3/mrtrix3/releases/latest):
+  - macOS application package installer
+  - conda package for macOS
+  - conda package for Linux
+  - MSYS2 package for MSYS2
+
+  If any of these fail, this will need to be investigated and fixed.
+
+#### Upload anaconda packages
+
+The macOS and Linux conda packages will need to be pushed to the [MRtrix3 channel](https://anaconda.org/MRtrix3/mrtrix3). This is not trivial, and needs to be done using the `anaconda` tool, within a working `conda` install:
+
+- _[on initial setup]_ `conda install anaconda-client`
+- _[on initial setup, or as required]_ `anaconda login`  
+  This assumes that you have an account with [anaconda](https://anaconda.org/), and that you are a member of the [MRtrix3 organisation](https://anaconda.org/MRtrix3). 
+- download the two conda package files (`conda-linux-mrtrix3-XXX-XXX_0.tar.bz2` and `conda-macos-XXX-XXX_0.tar.bz2`)
+- strip the `conda-linux-` and `conda-macos-` prefixes from the files.  
+  _This is important_: the next step will not work if the filenames are not of the form 'package-version-checksum_num.tar.bz2', and the command provide _no information_ at all about the failure (or indeed that there even was a failure...). 
+- upload both packages one at a time:
+  ```
+  anaconda upload -u MRtrix3 mrtrix3-XXX-XXX_0.tar.bz2
+  ```
+
+Hopefully that should work OK. 
+
+#### Add and upload MSYS2 package to MRtrix3 repo
+
+We host a `pacman` repo on the [main website](https://www.mrtrix.org). You'll find instructions for the upload on the [MRtrix3/MinGW repo](https://github.com/MRtrix3/MinGW), in the [relevant section of the README](https://github.com/MRtrix3/MinGW#uploading-the-packages-to-the-repo). Note that we won't be uploading Qt packages for now, since the main MSYS2 project now provides much more reasonably sized packages than they used to. 
+
+#### Verify binary installers
+
+This requires as many users and developers as possible to try installing the packages according to our own instructions, both on existing installs and on pristine environments if possible (although realistically we're not going to be able to check all of these scenarios). The main thing is to check that the packages install when they should, and that they work on the different platforms. 
+
+#### Verify updated docs on the [documentation site](https://mrtrix.readthedocs.io/en/latest/) 
+
+If everything looks OK, activate the new version in the [builds section of readthedocs](https://readthedocs.org/projects/mrtrix/versions/), to make sure it appears in the list of available versions (not just as `latest`)
+
+# Once everything checks out
+
+#### Post release announcement on community forum
+
+- Copy/paste the contents of the changelog into a fresh topic in the staff section, and once satisfied that it's good to go, re-categorise it to the 'uncategorised' section. This makes it available to view, but won't send notifications to users. 
+
+- Copy/paste the contents of the announcement into a fresh topic in the Announcements section, and make sure the URL to the changelog points to the updated changelog created in the previous step.
+
+- Close both the announcement and changelog topics (prevents further comments), and pin them globally.
+
+- Make sure that community forum announcement appears on website as most recent announcement post. This script runs once a day, but can be run manually by logging onto the DigitalOcean instance that hosts the forum, and running the website update script:
+  ```
+  ssh root@community.mrtrix.org
+  /etc/cron.daily/auto_gen_blog_post
+  ```
+  You'll obviously need to right credentials to do this... 
+
+- Verify that announcement shows up correctly on website, and fix up any issues with images and/or emojis, etc. 
+
+
+#### Post on social media, etc. 
+
+
+:beers:
