@@ -116,10 +116,10 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    and wait until the CI completes. Note that you need to push the tag as well, otherwise the CI builds will fail.
 
 9. Once all checks have passed, push the same commit directly to `master` (this can only be done by admin users). You can't merge using the GitHub interface since it'll create a merge commit, which would mean the tag will not longer point to the tip of `master`:
-  ```
-  git checkout master
-  git push --follow-tags
-  ```
+   ```
+   git checkout master
+   git push --follow-tags
+   ```
 
 # Publish the release
 
