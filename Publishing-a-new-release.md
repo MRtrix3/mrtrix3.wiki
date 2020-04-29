@@ -149,7 +149,7 @@ The macOS and Linux conda packages will need to be pushed to the [MRtrix3 channe
   This assumes that you have an account with [anaconda](https://anaconda.org/), and that you are a member of the [MRtrix3 organisation](https://anaconda.org/MRtrix3). 
 - download the two conda package files (`conda-linux-mrtrix3-XXX-XXX_0.tar.bz2` and `conda-macos-XXX-XXX_0.tar.bz2`)
 - strip the `conda-linux-` and `conda-macos-` prefixes from the files.  
-  _This is important_: the next step will not work if the filenames are not of the form 'package-version-checksum_num.tar.bz2', and the command provide _no information_ at all about the failure (or indeed that there even was a failure...). 
+  _This is important_: the next step will not work if the filenames are not of the form 'package-version-checksum_num.tar.bz2', and the command provides _no information_ at all about the failure (or indeed that there even was a failure...). 
 - upload both packages one at a time:
   ```
   anaconda upload -u MRtrix3 mrtrix3-XXX-XXX_0.tar.bz2
