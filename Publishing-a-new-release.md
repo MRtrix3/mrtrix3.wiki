@@ -165,10 +165,6 @@ The macOS and Linux conda packages will need to be pushed to the [MRtrix3 channe
 
 Hopefully that should work OK. 
 
-#### Add and upload MSYS2 package to MRtrix3 repo
-
-We host a `pacman` repo on the [main website](https://www.mrtrix.org). You'll find instructions for the upload on the [MRtrix3/MinGW repo](https://github.com/MRtrix3/MinGW), in the [relevant section of the README](https://github.com/MRtrix3/MinGW#uploading-the-packages-to-the-repo). Note that we won't be uploading Qt packages for now, since the main MSYS2 project now provides much more reasonably sized packages than they used to. 
-
 #### Verify binary installers
 
 This requires as many users and developers as possible to try installing the packages according to our own instructions, both on existing installs and on pristine environments if possible (although realistically we're not going to be able to check all of these scenarios). The main thing is to check that the packages install when they should, and that they work on the different platforms. 
