@@ -188,7 +188,7 @@ If everything looks OK, activate the new version in the [builds section of readt
   ssh root@community.mrtrix.org
   /etc/cron.daily/auto_gen_blog_post
   ```
-  You'll obviously need to right credentials to do this... 
+  You'll obviously need the right credentials to do this... 
 
 - Verify that the announcement shows up correctly on website, and fix up any issues with images and/or emojis, etc. 
 
