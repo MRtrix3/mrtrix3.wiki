@@ -152,7 +152,7 @@ Once created, the relevant GitHub Actions should trigger automatically to genera
 The macOS and Linux conda packages will need to be pushed to the [MRtrix3 channel](https://anaconda.org/MRtrix3/mrtrix3). This is not trivial, and needs to be done using the `anaconda` tool, within a working `conda` install:
 
 - _[on initial setup]_ `conda install anaconda-client`
-- _[on initial setup, or as required]_ `conda environment`
+- _[on initial setup, or as required]_ `conda activate`
 - _[on initial setup, or as required]_ `anaconda login`  
   This assumes that you have an account with [anaconda](https://anaconda.org/), and that you are a member of the [MRtrix3 organisation](https://anaconda.org/MRtrix3). 
 - download the two conda package files (`conda-linux-mrtrix3-XXX-XXX_0.tar.bz2` and `conda-macos-XXX-XXX_0.tar.bz2`)
