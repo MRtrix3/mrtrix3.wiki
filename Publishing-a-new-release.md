@@ -42,14 +42,21 @@ To use this:
 
 #### Prepare announcement post for community forum
 
-- Create a post in the staff category of the forum, to ensure the formatting is as it will be when published, and for other developers to comment on and edit as required. 
+- create a post in the staff category of the forum, to ensure the formatting is as it will be when published, and for other developers to comment on and edit as required. 
 
-- insert link to changelog post in the announcement (the URL will need to be updated when released, since the changelog will likely be copy/pasted into a new post to clean up its history). 
+- if the changelog is sufficiently long to warrant a separate post rather than a reply to the announcement, insert link to changelog post in the announcement (the URL will need to be updated when released, since the changelog will likely be copy/pasted into a new post to clean up its history). 
 
 #### Ensure there are no merge conflicts
 
-Make sure `dev` can be merged to `master` without having to resolve merge conflicts. This is typically done by merging `master` into `dev` on the command-line, resolving any conflicts that may arise, pushing to a separate branch, and creating a pull request to merge into `dev` on GitHub. 
+Make sure `dev` can be merged to `master` without having to resolve merge conflicts. Attempting to create a pull request on GitHub to merge from `dev` to `master` should show this information both prior to, and after, creation of the request. If such conflicts exist, this is typically resolved by:
 
+1. create new branch at the command-line based on `dev`;
+2. merge `master` into this new branch;
+3. manually resolve any conflicts that arise;
+4. push that new branch to GitHub;
+5. create a new pull request on GitHub, requesting to merge this new branch into `dev`.
+
+Once this is done, 
 
 # Merge to master
 
@@ -69,7 +76,7 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    git pull
    ```
 
-2. Edit `core/version.h` with desired version information and commit - but do _not_ push:
+2. Edit `core/version.h` with desired version information and commit - but do _not_ push (indeed _none_ of the steps below are pushed to GitHub until step 8):
    ```
    vim core/version.h
    git add core/version.h
@@ -80,6 +87,7 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    ```
    git tag -s 3.0.0 -m "tagged version 3.0.0"
    ```
+
 4. Build and update the docs, then commit the changes:
    ```
    ./build
@@ -102,14 +110,14 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    git tag -s 3.0.0 -m "tagged version 3.0.0"
    ```
 
-7. merge `master` back onto `dev`, ready to push for a final round of CI. 
+7. merge `master` back onto `dev`, ready to push for a final round of CI:
    ```
    git checkout dev
    git merge master
    ```
    The `git merge` operation should result in a fast-forward merge that leave the commit SHA unmodified. You should find that `HEAD`, `master`, `dev`, `origin/dev`, and your tag all point to exactly the same commit - but not `origin/master` (check with `git log --decorate`). 
 
-8. Push `dev` to GitHub for a final round of CI. This is important since it can catch issues introduced by the previous steps, and highlight any omissions, etc. Best to make sure everything builds correctly before pushing out a release that immediately fails...
+8. Push `dev` to GitHub for a final round of CI. This is important since it can catch issues introduced by the previous steps, and highlight any omissions, etc.. Best to make sure everything builds correctly before pushing out a release that immediately fails...
    ```
    git push --follow-tags
    ```
@@ -126,7 +134,6 @@ Getting all this right is tricky. This is the approach I recommend - note that i
 This needs to be done on the [GitHub releases page](https://github.com/MRtrix3/mrtrix3/releases). The tag you pushed in the previous steps should already show up. Edit this tag, give it a name and description (you can draw some inspiration from previous releases), and make sure it is _not_ marked as pre-release. 
 
 Once created, the relevant GitHub Actions should trigger automatically to generate the packages. You can [check progress on this page](https://github.com/MRtrix3/mrtrix3/actions).  
-
 
 # After release is published
 
@@ -145,6 +152,7 @@ Once created, the relevant GitHub Actions should trigger automatically to genera
 The macOS and Linux conda packages will need to be pushed to the [MRtrix3 channel](https://anaconda.org/MRtrix3/mrtrix3). This is not trivial, and needs to be done using the `anaconda` tool, within a working `conda` install:
 
 - _[on initial setup]_ `conda install anaconda-client`
+- _[on initial setup, or as required]_ `conda environment`
 - _[on initial setup, or as required]_ `anaconda login`  
   This assumes that you have an account with [anaconda](https://anaconda.org/), and that you are a member of the [MRtrix3 organisation](https://anaconda.org/MRtrix3). 
 - download the two conda package files (`conda-linux-mrtrix3-XXX-XXX_0.tar.bz2` and `conda-macos-XXX-XXX_0.tar.bz2`)
@@ -173,9 +181,9 @@ If everything looks OK, activate the new version in the [builds section of readt
 
 #### Post release announcement on community forum
 
-- Copy/paste the contents of the changelog into a fresh topic in the staff section, and once satisfied that it's good to go, re-categorise it to the 'uncategorised' section. This makes it available to view, but won't send notifications to users. 
+- If the changelog is sufficiently long to warrant a standalone post, copy/paste the contents of the changelog into a fresh topic in the staff section, and once satisfied that it's good to go, re-categorise it to the 'uncategorised' section. This makes it available to view, but won't send notifications to users. 
 
-- Copy/paste the contents of the announcement into a fresh topic in the Announcements section, and make sure the URL to the changelog points to the updated changelog created in the previous step.
+- Copy/paste the contents of the announcement into a fresh topic in the Announcements section, and make sure the URL to the changelog points to the updated changelog created in the previous step. If the changelog is short, it can be posted as a reply to this topic.
 
 - Close both the announcement and changelog topics (prevents further comments), and pin them globally.
 
