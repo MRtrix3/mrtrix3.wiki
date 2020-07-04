@@ -192,6 +192,7 @@ If everything looks OK, activate the new version in the [builds section of readt
 
 - Verify that the announcement shows up correctly on website, and fix up any issues with images and/or emojis, etc. 
 
+- Add links to announcement and changelog on forum to the GitHub release description.
 
 #### Post on social media, etc. 
 
