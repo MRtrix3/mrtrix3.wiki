@@ -76,10 +76,12 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    git pull
    ```
 
-2. Edit `core/version.h` with desired version information and commit - but do _not_ push (indeed _none_ of the steps below are pushed to GitHub until step 8):
+2. Edit files `core/version.h`, `Dockerfile` and `Singularity` with desired version information and commit - but do _not_ push (indeed _none_ of the steps below are pushed to GitHub until step 8):
    ```
    vim core/version.h
-   git add core/version.h
+   vim Dockerfile
+   vim Singularity
+   git add core/version.h Dockerfile Singularity
    git commit -m "updated version information"
    ```
 
