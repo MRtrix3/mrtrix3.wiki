@@ -63,6 +63,7 @@ Once this is done,
 This is very fiddly given the number of interactions that need to be handled properly. The main issues to deal with are:
 
 - the version number in [core/version.h](https://github.com/MRtrix3/mrtrix3/blob/master/core/version.h) needs to be updated (this is the version number that the `build` script falls back to in case no `git` history is available).
+- the version number checked out by the container recipes needs to correspond to the new tag, so that containers built based on the code at a particular tag will contain code compiled from that same tag.
 - the most recent tag name needs to be updated to match - the build script will fail if they do not match (if the `git` history is available). 
 - the tag needs to correspond to the actual merge commit on `master` that will constitute the release.
 - the documentation needs to be updated since the help page of some commands will make reference to the online documentation, and the release version will be substituted in these help pages (to ensure no broken links, etc). 
