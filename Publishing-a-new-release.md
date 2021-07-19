@@ -27,7 +27,7 @@ Use the [fetch_changelog](https://github.com/MRtrix3/fetch_changelog) script to 
 To use this:
 
 - _[on initial setup]_ clone the [fetch_changelog repo](https://github.com/MRtrix3/fetch_changelog)
-- navigate the top-level folder of your main local MRtrix3 repo (from where you will be generating the changelog)
+- navigate the top-level folder of your main local *MRtrix3* repo (from where you will be generating the changelog)
 - _[on initial setup]_ create the `fetch_changelog_settings` file with the following content, edited as appropriate (you'll need to generate your own [GitHub personal authentication token](https://github.com/settings/tokens):
   ```
   repo = 'MRtrix3/mrtrix3'
@@ -46,42 +46,49 @@ To use this:
 
 - if the changelog is sufficiently long to warrant a separate post rather than a reply to the announcement, insert link to changelog post in the announcement (the URL will need to be updated when released, since the changelog will likely be copy/pasted into a new post to clean up its history). 
 
+#### Determine the branch from which to merge to `master`
+
+You will need to generate a new `git` branch, within which the version information will be updated (more on this below). The construction of this branch will depend on the nature of the release:
+
+- If publishing a *macro* update (e.g. `3.0.x`), containing only bug fixes, then create a new branch based off of `master`;
+
+- If publishing a *micro* update (e.g. `3.x.0`), containing feature additions and/or changes to behavior, then create a new branch based off of `dev`.
+
+For the rest of this document, this new branch will be referred to as "`next_release`"; but any non-reserved branch name can be used.
+
 #### Ensure there are no merge conflicts
 
-Make sure `dev` can be merged to `master` without having to resolve merge conflicts. Attempting to create a pull request on GitHub to merge from `dev` to `master` should show this information both prior to, and after, creation of the request. If such conflicts exist, this is typically resolved by:
+For a *micro* update, make sure that `next_release` can be merged to `master` without having to resolve merge conflicts. Attempting to create a pull request on GitHub to merge from `next_release` to `master` should show this information both prior to, and after, creation of the request. If such conflicts exist, this is typically resolved by:
 
-1. create new branch at the command-line based on `dev`;
-2. merge `master` into this new branch;
-3. manually resolve any conflicts that arise;
-4. push that new branch to GitHub;
-5. create a new pull request on GitHub, requesting to merge this new branch into `dev`.
+1. Merge `master` into `next_release`;
+2. Manually resolve any conflicts that arise;
+3. Push the updated branch to GitHub.
 
-Once this is done, 
+# Merge to `master`
 
-# Merge to master
+This is very fiddly given the number of interactions that need to be handled properly.
+The main issues to deal with are:
 
-This is very fiddly given the number of interactions that need to be handled properly. The main issues to deal with are:
-
-- the version number in [core/version.h](https://github.com/MRtrix3/mrtrix3/blob/master/core/version.h) needs to be updated (this is the version number that the `build` script falls back to in case no `git` history is available).
-- the version number checked out by the container recipes needs to correspond to the new tag, so that containers built based on the code at a particular tag will contain code compiled from that same tag.
-- the most recent tag name needs to be updated to match - the build script will fail if they do not match (if the `git` history is available). 
+- the version number in [`core/version.h`](https://github.com/MRtrix3/mrtrix3/blob/master/core/version.h) needs to be updated (this is the version number that the `build` script falls back to in case no `git` history is available).
+- the version of the code checked out during container building needs to correspond to the new tag, so that containers built based on the code at a particular tag will contain code compiled from that same tag.
+- the most recent tag name needs to be updated to match: the build script will fail if they do not match (if the `git` history is available). 
 - the tag needs to correspond to the actual merge commit on `master` that will constitute the release.
-- the documentation needs to be updated since the help page of some commands will make reference to the online documentation, and the release version will be substituted in these help pages (to ensure no broken links, etc). 
+- the documentation needs to be updated since the help page of some commands will make reference to the online documentation, and the release version will be substituted in these help pages (to ensure no broken links, etc.). 
 
 Getting all this right is tricky. This is the approach I recommend - note that it **requires admin access** for the final push:
 
 1. Make sure everything is up to date:
    ```
    git fetch --all
-   git checkout dev
+   git checkout next_release
    git pull
    ```
 
 2. Edit files `core/version.h`, `Dockerfile` and `Singularity` with desired version information and commit - but do _not_ push (indeed _none_ of the steps below are pushed to GitHub until step 8):
    ```
    vim core/version.h
-   vim Dockerfile
-   vim Singularity
+   vim Dockerfile # Update content of environment variable "MRTRIX3_GIT_COMMITISH"
+   vim Singularity # Update "git clone" call
    git add core/version.h Dockerfile Singularity
    git commit -m "updated version information"
    ```
@@ -99,11 +106,11 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    git commit -m "updated documentation to match version change"
    ```
 
-5. Merge `dev` into `master`:
+5. Merge `next_release` into `master`:
    ```
    git checkout master
    git pull
-   git merge dev
+   git merge next_release
    ```
    Hopefully this won't generate any merge conflicts - these should have been resolved well in advance of reaching this point...
 
@@ -113,14 +120,14 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    git tag -s 3.0.0 -m "tagged version 3.0.0"
    ```
 
-7. merge `master` back onto `dev`, ready to push for a final round of CI:
+7. Merge `master` back onto `next_release`, ready to push for a final round of CI:
    ```
-   git checkout dev
+   git checkout next_release
    git merge master
    ```
-   The `git merge` operation should result in a fast-forward merge that leave the commit SHA unmodified. You should find that `HEAD`, `master`, `dev`, `origin/dev`, and your tag all point to exactly the same commit - but not `origin/master` (check with `git log --decorate`). 
+   The `git merge` operation should result in a fast-forward merge that leave the commit SHA unmodified. You should find that `HEAD`, `master`, `next_release`, `origin/next_release`, and your tag all point to exactly the same commit - but not `origin/master` (check with `git log --decorate`). 
 
-8. Push `dev` to GitHub for a final round of CI. This is important since it can catch issues introduced by the previous steps, and highlight any omissions, etc.. Best to make sure everything builds correctly before pushing out a release that immediately fails...
+8. Push `next_release` to GitHub for a final round of CI. This is important since it can catch issues introduced by the previous steps, and highlight any omissions, etc.. Best to make sure everything builds correctly before pushing out a release that immediately fails...
    ```
    git push --follow-tags
    ```
@@ -198,6 +205,20 @@ If everything looks OK, activate the new version in the [builds section of readt
 - Add links to announcement and changelog on forum to the GitHub release description.
 
 #### Post on social media, etc. 
+
+#### Revert container recipes
+
+While it is important for consistency of container builds over time that those recipes pull the exact tagged version of code corresponding to the version of the recipe, anyone who clones the `master` branch and builds a container from one of the recipe files would expect the code compiled within the container to correspond to the current contents of `master`. As such, following a tag, it is recommended to revert the container recipes back to pulling code from the `master` branch:
+   ```
+   git checkout master
+   git checkout -b revert_recipes_to_master
+   vim Dockerfile # Set content of environment variable "MRTRIX3_GIT_COMMITISH" back to "master"
+   vim Singularity # Revert "git clone" call to clone "master" only
+   git add Dockerfile Singularity
+   git commit --author="MRtrixBot <gitbot@mrtrix.org>" -m "Revert container recipes to pull master"
+   git push --set-upstream origin revert_recipes_to_master
+   ```
+Then generate a Pull Request to merge this change into `master`.
 
 
 :beers:
