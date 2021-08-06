@@ -183,6 +183,28 @@ This requires as many users and developers as possible to try installing the pac
 
 If everything looks OK, activate the new version in the [builds section of readthedocs](https://readthedocs.org/projects/mrtrix/versions/), to make sure it appears in the list of available versions (not just as `latest`)
 
+#### Upload new container to DockerHub 
+
+1. Access the code corresponding to the new tag:
+
+    ```
+    git checkout 3.#.#
+    ```
+
+2. Locally build the Docker container:
+
+    ```
+    docker build . -t mrtrix3
+    ```
+
+3. Push the container to DockerHub with the corresponding tag:
+
+    ```
+    docker tag mrtrix3 mrtrix3/mrtrix3:3.#.#
+    docker login
+    docker push mrtrix3/mrtrix3:3.#.#
+    ```
+
 # Once everything checks out
 
 #### Post release announcement on community forum
