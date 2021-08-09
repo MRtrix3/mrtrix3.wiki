@@ -12,6 +12,7 @@ Quick summary of steps:
       - [Add and upload MSYS2 package to MRtrix3 repo](#add-and-upload-msys2-package-to-mrtrix3-repo)  
       - [Verify binary installers](#verify-binary-installers)  
       - [Verify updated docs on the documentation site](#verify-updated-docs-on-the-documentation-site)  
+      - [Upload new container to DockerHub](#upload-new-container-todockerHub)
 - [Once everything checks out](#once-everything-checks-out)  
       - [Post release announcement on community forum](#post-release-announcement-on-community-forum)  
       - [Post on social media, etc. ](#post-on-social-media-etc-)  
