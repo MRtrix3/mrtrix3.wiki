@@ -88,8 +88,14 @@ Getting all this right is tricky. This is the approach I recommend - note that i
 2. Edit files `core/version.h`, `Dockerfile` and `Singularity` with desired version information and commit - but do _not_ push (indeed _none_ of the steps below are pushed to GitHub until step 8):
    ```
    vim core/version.h
+   ```
+   The `Dockerfile` and `Singularity` files will normally point to `master`, but need to be hard-coded to the exact tag name for that commit to make sure the release recipes always build the release version. Make sure to change these from `master` to the release tag — and don't forget to revert them back to `master` immediately after release!
+   ```
    vim Dockerfile # Update content of environment variable "MRTRIX3_GIT_COMMITISH"
    vim Singularity # Update "git clone" call
+   ```
+   Then commit the changes:
+   ```
    git add core/version.h Dockerfile Singularity
    git commit -m "updated version information"
    ```
