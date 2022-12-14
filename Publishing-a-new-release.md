@@ -89,7 +89,7 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    ```
    vim core/version.h
    ```
-   The `Dockerfile` and `Singularity` files will normally point to `master`, but need to be hard-coded to the exact tag name for that commit to make sure the release recipes always build the release version. Make sure to change these from `master` to the release tag — and don't forget to revert them back to `master` immediately after release!
+   The `Dockerfile` and `Singularity` files will normally point to `master`, but need to be hard-coded to the exact tag name for that commit to make sure the release recipes always build the release version. Make sure to change these from `master` to the release tag; these will be reverted back to `master` immediately after release.
    ```
    vim Dockerfile # Update content of environment variable "MRTRIX3_GIT_COMMITISH"
    vim Singularity # Update "git clone" call
@@ -144,6 +144,14 @@ Getting all this right is tricky. This is the approach I recommend - note that i
    ```
    git checkout master
    git push --follow-tags
+   ```
+
+10. Revert changes to files `Dockerfile` and `Singularity` made in step 2 to refer back to the `master` branch. This is so that any images built off of the recipe files on the `master` branch will pull code from the current state of the `master` branch at the point of image construction.
+   ```
+   vim Dockerfile # Revert content of environment variable "MRTRIX3_GIT_COMMITISH" to "master"
+   vim Singularity # Revert "git clone" call to pull code from master
+   git add Dockerfile Singularity
+   git commit -m "Revert container recipes to master"
    ```
 
 # Publish the release
