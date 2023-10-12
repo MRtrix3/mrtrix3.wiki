@@ -83,7 +83,7 @@ See [official documentation for using CTest](https://cmake.org/cmake/help/latest
 ## Known issues
 
 ### Compilation failure due to not using system compiler.
-MRtrix may fail to compile if you're not using your system's provided compiler. This is likely caused by your `PATH` pointing to a folder which contains other compiler executables. This is usually due to the installation of other packages (e.g. FSL) which ship a compiler in their installation directory. To deal with this problem, we recommend removing the offending compiler from your `PATH`. You can do this temporarily in your current terminal session; for example, to remove all FSL directories from your `PATH`, you can use the following command: 
+MRtrix may fail to compile if you're not using your system's provided compiler. This is likely caused by your `PATH` pointing to a folder which contains other compiler executables and may happen due the installation of other packages (e.g. FSL), which ship a compiler in their installation directory. To deal with this problem, we recommend removing the offending compiler from your `PATH`. You can do this temporarily in your current terminal session; for example, to remove all FSL directories from your `PATH`, you can use the following command: 
 
         $ export PATH=`echo $PATH | tr ":" "\n" | grep -v "fsl" | tr "\n" ":"`
 
