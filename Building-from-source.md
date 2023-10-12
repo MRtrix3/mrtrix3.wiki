@@ -27,7 +27,8 @@ For example, on Ubuntu, you can add the following line to your `~/.bashrc`:
     If all the required dependencies are installed, `CMake` should correctly configure the project.
     It's **highly** recommended that you use `Ninja` and `ccache` (or `sccache`) to configure the project,
     to do this run `cmake -G Ninja -B build mrtrix3` instead of
-    second step above. This will provide you faster compilations speeds. You can install `Ninja` and 
+    second step above (the script will automatically detect and use `ccache` if installed).
+    You can install `Ninja` and 
     `ccache` using your system's package manager (e.g. `brew install ninja ccache` or `apt install ninja ccache`).
     The project will automatically detect if `ccache` (or `sccache`) is installed on your system. You can also specify your own custom compiler caching tool by setting the `CACHE_OPTION` variable
     (by specifying `-DCACHE_OPTION=custom_cache_tool`).
