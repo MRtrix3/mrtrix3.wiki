@@ -180,7 +180,13 @@ The macOS and Linux conda packages will need to be pushed to the [MRtrix3 channe
   anaconda upload -u MRtrix3 mrtrix3-XXX-XXX_0.tar.bz2
   ```
 
-Hopefully that should work OK. 
+Hopefully that should work OK.
+
+#### Check Bioconda package
+
+A Bioconda package was added in https://github.com/MRtrix3/mrtrix3/issues/2988.
+At time of writing there has not yet been a tagged release pushed subsequent to this creation.
+We will need to check to ensure that this occurs as intended, and see whether anything is needed from us regarding the created PR.
 
 #### Verify binary installers
 
