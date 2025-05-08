@@ -51,9 +51,9 @@ To use this:
 
 You will need to generate a new `git` branch, within which the version information will be updated (more on this below). The construction of this branch will depend on the nature of the release:
 
-- If publishing a *macro* update (e.g. `3.0.x`), containing only bug fixes, then create a new branch based off of `master`;
+- If publishing a *micro* update (e.g. `3.0.x`), containing only bug fixes, then create a new branch based off of `master`;
 
-- If publishing a *micro* update (e.g. `3.x.0`), containing feature additions and/or changes to behavior, then create a new branch based off of `dev`.
+- If publishing a *minor* update (e.g. `3.x.0`), containing feature additions and/or changes to behavior, then create a new branch based off of `dev`.
 
 For the rest of this document, this new branch will be referred to as "`next_release`"; but any non-reserved branch name can be used.
 
