@@ -214,8 +214,10 @@ If everything looks OK, activate the new version in the [builds section of readt
 
     ```
     docker tag mrtrix3 mrtrix3/mrtrix3:3.#.#
+    docker tag mrtrix3 mrtrix3/mrtrix3:latest
     docker login
     docker push mrtrix3/mrtrix3:3.#.#
+    docker push mrtrix3/mrtrix3:latest
     ```
 
 # Once everything checks out
