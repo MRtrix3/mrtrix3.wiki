@@ -1,6 +1,7 @@
 Quick summary of steps:
 
 - [In the lead-up to release](#in-the-lead-up-to-release)  
+      - [Run Python command tests](#Python-tests)
       - [Generate changelog](#generate-changelog)  
       - [Prepare announcement post for community forum](#prepare-announcement-post-for-community-forum)  
       - [Ensure there are no merge conflicts](#ensure-there-are-no-merge-conflicts)  
@@ -20,6 +21,11 @@ Quick summary of steps:
 ---
 
 # In the lead-up to release
+
+#### Python tests
+
+Testing of the Python commands is not performed as part of CI, due to their computational expense and external dependencies.
+Manual execution of these tests should however be considered a requisite step prior to creation of a new tag.
 
 #### Generate changelog
 
